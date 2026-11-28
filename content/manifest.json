@@ -76,6 +76,36 @@
           "key": "fizyoloji-sinir-5",
           "version": 1,
           "file": "fizyoloji-sinir-5.json"
+        },
+        {
+          "key": "fizyoloji-solunum-1",
+          "version": 1,
+          "file": "fizyoloji-solunum-1.json"
+        },
+        {
+          "key": "fizyoloji-solunum-2",
+          "version": 1,
+          "file": "fizyoloji-solunum-2.json"
+        },
+        {
+          "key": "fizyoloji-solunum-3",
+          "version": 1,
+          "file": "fizyoloji-solunum-3.json"
+        },
+        {
+          "key": "fizyoloji-solunum-4",
+          "version": 1,
+          "file": "fizyoloji-solunum-4.json"
+        },
+        {
+          "key": "fizyoloji-solunum-5",
+          "version": 1,
+          "file": "fizyoloji-solunum-5.json"
+        },
+        {
+          "key": "fizyoloji-solunum-6",
+          "version": 1,
+          "file": "fizyoloji-solunum-6.json"
         }
       ]
     }

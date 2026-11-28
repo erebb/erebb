@@ -41,6 +41,7 @@ const TOTAL_CARDS = H7_CARDS + count(H8, 'card');
 const TOPO_SETS = ['damarlar', 'lenf', 'sinirler', 'govde', 'klinik'].map((k) => readJson(`../content/topografik-${k}.json`));
 const TOPO_DAMAR = TOPO_SETS[0];
 const FIZ_SETS = [1, 2, 3, 4, 5].map((k) => readJson(`../content/fizyoloji-sinir-${k}.json`));
+const SOL_SETS = [1, 2, 3, 4, 5, 6].map((k) => readJson(`../content/fizyoloji-solunum-${k}.json`));
 const MANIFEST = readJson('../content/manifest.json');
 const PKG_VERSION = readJson('../package.json').version;
 const H8_ITEMS = H8.items.length;
@@ -585,6 +586,24 @@ try {
       (await page.locator('[data-lesson-section] table').count()) >= 5 &&
       ansText.some((t) => t.includes('Ejaculation') && t.includes('Erection')),
     `${ansText.length} bölüm`
+  );
+  await page.keyboard.press('Escape');
+  await page.getByRole('heading', { name: 'Fizyoloji 1' }).waitFor();
+  check(
+    'Fizyoloji 1: 6 Solunum seti hazır, her birinde konu anlatımı',
+    (
+      await Promise.all(
+        SOL_SETS.map((x) => setCard(page, x.name).getByRole('button', { name: /Konu anlatımı/ }).count())
+      )
+    ).every((n) => n === 1)
+  );
+  await studySet(page, 'Solunum 2', 'Konu anlatımı');
+  await page.getByText('İçindekiler').first().waitFor();
+  const solText = await page.locator('[data-lesson-section]').allInnerTexts();
+  check(
+    'Fizyoloji 1: solunum anlatımında akciğer hacim ve kapasiteleri tablosu',
+    solText.length === SOL_SETS[1].lesson.length && solText.some((t) => t.includes('5900 ml') && t.includes('2400 ml')),
+    `${solText.length} bölüm`
   );
   await page.keyboard.press('Escape');
   await page.getByRole('heading', { name: 'Fizyoloji 1' }).waitFor();

@@ -1,0 +1,529 @@
+{
+  "name": "Solunum 2 · Siklus, solunum tipleri, hacimler ve akciğer sesleri",
+  "lesson": [
+    {
+      "title": "Solunum siklusu",
+      "body": "- Solunum siklusu **inspiratuvar (inspiratory)** ve onu izleyen **ekspiratuvar (expiratory)** fazdan oluşur.\n- **İnspirasyon:** havanın içeri alınması için toraks ve akciğerlerin genişlemesi.\n- **Toraks, diyafram ve interkostal kasların kontraksiyonuyla genişler.** Genişleme **diyaframla kaudal** yönde, **interkostal kaslarla kraniyal ve dışa** doğrudur.\n- Normal solunumda **inspirasyon ekspirasyondan daha büyük çaba** gerektirir.\n- **Ekspirasyon genelde pasiftir**; solunum hızı arttığında ve havayı vermek zorlaştığında **aktif** olabilir. İlgili interkostal kaslar ve abdominal kaslar yardım eder.",
+      "source": "Slayt 20"
+    },
+    {
+      "title": "Solunum tipleri",
+      "body": "| Tip | Özellik |\n|---|---|\n| **Abdominal solunum** | Abdomenin görünür hareketi; inspirasyonda abdomen dışarı çıkar. **Baskın** solunum tipi |\n| **Kostal solunum** | Kaburga hareketleri; **peritonit gibi abdomenin ağrılı durumlarında** baskın hale geçer |\n\n| Terim | Anlamı |\n|---|---|\n| **Öpne (eupnea)** | İstirahatte yapılan normal solunum |\n| **Dispne (dyspnea)** | Nefes almak için bariz çaba; hayvan **farkındadır** (Slayt 24: Fransız Bulldog'da şiddetli dispnea) |\n| **Hiperpne (hyperpnea)** | Derinlik, frekans ya da ikisi artar; fiziksel egzersiz sonrası; hayvan akut olarak **farkında değildir** |\n| **Polipne (polypnea)** | **Hızlı ve yüzeysel** solunum; köpeklerdeki **panting**'e benzer; hiperpneden farkı **derinliğin olmaması**. **Köpekler için karakteristik** (Slayt 25) |\n| **Apne (apnea)** | Solunumun geçici olarak durması |\n| **Taşipne (tachypnea)** | Solunumun hızlıca artması |\n| **Bradipne (bradypnea)** | Solunumun anormal yavaşlaması |\n\n- Slayt 33 (solunum eğrileri): a) normal solunum eğrisi, b) yutkunma etkisi, c) istemli apnea, d) hiperpnea ve **hiperpnea sonu apnea**.",
+      "source": "Slayt 21–26, 33"
+    },
+    {
+      "title": "Akciğer volüm ve kapasiteleri",
+      "body": "| Volüm | Tanım | Şekildeki değer (Slayt 30–31) |\n|---|---|---|\n| **Tidal volüm** | Bir siklusta akciğerlere giren ve çıkan hava (ihtiyaca göre değişir) | **500 ml** |\n| **İnspirasyon yedek volümü** | Normal soluk alındıktan sonra maksimal inspirasyonla hâlâ alınabilen hava | **3000 ml** |\n| **Ekspirasyon yedek volümü** | Normal soluk verildikten sonra maksimal ekspirasyonla hâlâ verilebilen hava | **1200 ml** |\n| **Rezidüel volüm** | En kuvvetli ekspirasyondan sonra akciğerde kalan hava | **1200 ml** |\n\n| Kapasite | Tanım | Değer |\n|---|---|---|\n| **Total akciğer kapasitesi** | Bütün volümlerin toplamı | **5900 ml** |\n| **Vital kapasite** | Rezidüel volüm **hariç** tüm volümler; en kuvvetli ekspirasyondan sonra alınabilen maksimum hava | **4700 ml** |\n| **İnspirasyon kapasitesi** | Tidal volüm + inspirasyon yedek volümü | **3500 ml** |\n| **Fonksiyonel rezidüel kapasite** | Ekspirasyon yedek volümü + rezidüel volüm | **2400 ml** |\n\n- **Rezidüel volümün bir kısmı** kesimde ya da postmortem muayenede akciğer torakstan çıkarıldıktan sonra da kalır: kesilen akciğer parçası **suda yüzer**; **pnömonide** olduğu gibi sertleşmiş akciğer dokusu **batar**.\n- **Fonksiyonel rezidüel kapasite** tidal volümün ventile ettiği akciğer volümüdür; hava için **depo** görevi görür ve alınan gazların kan konsantrasyonunu **sabit tutmaya** yardım eder.\n\n! Hesap soruları: IC = TV + IRV = 3500; FRC = ERV + RV = 2400; VC = IRV + TV + ERV = 4700; TLC = VC + RV = 5900.",
+      "source": "Slayt 27–32"
+    },
+    {
+      "title": "Solunum frekansı",
+      "body": "- **Solunum frekansı (sıklığı)** dakikadaki solunum siklusu sayısıdır; **sağlık durumunun iyi bir göstergesidir**.\n- Türler arası farklara ek olarak frekansı değiştiren faktörler: **1) vücut ölçüsü, 2) yaş, 3) egzersiz, 4) heyecan, 5) çevresel ısı, 6) gebelik, 7) sindirim kanalı doluluk derecesi, 8) sağlık durumu**.\n- Gebelik ve sindirim kanalının dolgunluğu akciğerin genişlemesini sınırlar (**sığırlarda yatma pozisyonunda rumenin diyaframı itmesi**), diyaframın hareketini kısıtlar → **frekans artar**.\n- **Solunum sıklığı genellikle hastalıklarda artar** ve tanıda yardımcı semptomdur; bu yüzden türlere özgü **istirahat** değerleri bilinmelidir.",
+      "source": "Slayt 35, 36"
+    },
+    {
+      "title": "Akciğer sesleri",
+      "body": "- **Alt dallar ana dallardan daha küçük çaplı ama toplam kesit alanları daha fazladır** → trakeadan bronşiollere doğru **hava akım hızı azalır**.\n- **Oskültasyon (auscultation):** steteskopla dinleme. Normal hayvanlarda akciğer sesleri **hızlı ve türbülanslı hava akımı** sayesinde duyulur. (Slaytta bu akım için “trakea ve bronşiollerin” yazıyor, ama aynı slayt bronşiollerde akımın laminar olduğunu söylüyor; bu yüzden yer sorulmuyor.)\n- **Bronşiollerde laminar, düşük hızlı akım ses doğurmaz.**\n- **Sesleri güçlendirmek için** solunum derinleştirilir: hayvanın burun ucundaki etli kısım (**muzzle**) üzerine **gevşek naylon torba** konur.\n- **Solunum sesleri**: trakeobronşiyal yapı boyunca hava hareketine eşlik eden her ses.\n- **Dış sesler:** normal mekanizma dışındaki, solunum seslerine eklenen **anormal** sesler.\n  - **Krepitasyonlar (çıtırtı)** ve **hırıltılar** diye sınıflanır.\n  - Hava yolunda **ödem ya da eksudat** → **çıtırtı**; **hırıltı** → hava yolu **daralması** (örn. bronkokonstriksiyon).\n- Bronşiollerdeki laminar akım hariç, **steteskopta solunum seslerinin yokluğu fonksiyonel olmayan akciğer dokusunu** gösterir.",
+      "source": "Slayt 37–39"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Solunum siklusu hangi fazlardan oluşur?",
+      "options": [
+        "İnspiratuvar (inspiratory) ve onu izleyen ekspiratuvar (expiratory) faz",
+        "Yalnız inspiratuvar faz",
+        "Depolarizasyon ve repolarizasyon",
+        "Sistol ve diyastol"
+      ],
+      "answer": "İnspiratuvar (inspiratory) ve onu izleyen ekspiratuvar (expiratory) faz",
+      "explanation": "Slayt 20 (kırmızı 'Solunum Siklusları'): inspiratuvar ve onu izleyen ekspiratuvar fazdan meydana gelir.",
+      "source": "Slayt 20 · solunum siklusu"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Toraksın genişlemesi için hangisi doğrudur?",
+      "options": [
+        "Diyafram ile kaudal yönde, interkostal kaslarla kraniyal ve dışa doğru genişler",
+        "Diyafram ile kraniyal yönde genişler",
+        "Yalnız abdominal kaslarla genişler",
+        "İnterkostal kaslarla kaudal yönde genişler"
+      ],
+      "answer": "Diyafram ile kaudal yönde, interkostal kaslarla kraniyal ve dışa doğru genişler",
+      "explanation": "Slayt 20 (sarı kutu): 'Toraks, diyaframın ve interkostal kasların kontraksiyonuyla genişlemektedir. Genişleme diyafram ile kaudal yönde olurken, interkostal kaslar ile kraniyal ve dışa doğrudur.'",
+      "source": "Slayt 20 · inspirasyon"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Normal solunum şartlarında inspirasyon ve ekspirasyon için hangisi doğrudur?",
+      "options": [
+        "İnspirasyon daha büyük çaba ister; ekspirasyon genelde pasiftir",
+        "Ekspirasyon her zaman aktiftir",
+        "İkisi de pasiftir",
+        "Ekspirasyon inspirasyondan daha büyük çaba ister"
+      ],
+      "answer": "İnspirasyon daha büyük çaba ister; ekspirasyon genelde pasiftir",
+      "explanation": "Slayt 20: normal şartlarda inspirasyon ekspirasyondan daha büyük çaba gerektirir; genelde pasif olan ekspirasyon, solunum hızı arttığında ve havayı vermek zorlaştığında aktif olabilir.",
+      "source": "Slayt 20 · ekspirasyon"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Baskın olan solunum tipi hangisidir?",
+      "options": [
+        "Abdominal solunum",
+        "Kostal solunum",
+        "Polipne",
+        "Apne"
+      ],
+      "answer": "Abdominal solunum",
+      "explanation": "Slayt 21: abdominal solunum abdomenin görünür hareketiyle karakterizedir ve baskın olan solunum tipidir.",
+      "source": "Slayt 21 · solunum tipleri"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Kostal solunum hangi durumda baskın hale geçer?",
+      "options": [
+        "Peritonit gibi abdomenin ağrılı durumlarında",
+        "İstirahatte",
+        "Egzersiz sonrası",
+        "Gebeliğin ilk döneminde"
+      ],
+      "answer": "Peritonit gibi abdomenin ağrılı durumlarında",
+      "explanation": "Slayt 21 (sarı): kostal solunum kaburga hareketleriyle karakterizedir; 'Peritonit gibi abdomenin ağrılı durumlarında' iç organların hareketi ağrıyı artırdığı için baskın hale geçer.",
+      "source": "Slayt 21 · kostal solunum"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Nefes almak için bariz bir çabanın gerektiği ve hayvanın bunun farkında olduğu solunum hangisidir?",
+      "options": [
+        "Dispne (dyspnea)",
+        "Hiperpne (hyperpnea)",
+        "Öpne (eupnea)",
+        "Polipne (polypnea)"
+      ],
+      "answer": "Dispne (dyspnea)",
+      "explanation": "Slayt 22: Dispne (Dyspnea) — nefes almak için bariz bir çabaya gereksinim duyulur; hayvanlar bunun farkındadır. Slayt 24: Fransız Bulldog'da şiddetli dispnea.",
+      "source": "Slayt 22, 24 · dispne"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Hiperpne (hyperpnea) için hangisi doğrudur?",
+      "options": [
+        "Derinlik, frekans ya da ikisi artar; egzersiz sonrası görülür; hayvan akut olarak farkında değildir",
+        "Solunumun geçici olarak durmasıdır",
+        "Hızlı ve yüzeysel solunumdur, derinliği yoktur",
+        "Solunumun anormal yavaşlamasıdır"
+      ],
+      "answer": "Derinlik, frekans ya da ikisi artar; egzersiz sonrası görülür; hayvan akut olarak farkında değildir",
+      "explanation": "Slayt 22: Hiperpne — solunumun derinliğinin, frekansının veya her ikisinin artması; fiziksel egzersizden sonra dikkat çekicidir; hayvanlar akut olarak bunun farkında değildir.",
+      "source": "Slayt 22 · hiperpne"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Köpekler için karakteristik olan, hızlı ve yüzeysel solunum hangisidir?",
+      "options": [
+        "Polipne (polypnea)",
+        "Bradipne (bradypnea)",
+        "Dispne (dyspnea)",
+        "Apne (apnea)"
+      ],
+      "answer": "Polipne (polypnea)",
+      "explanation": "Slayt 22 ve 25 (farklı fontla 'Polipnea Köpekler için karateristik solunum'): polipne hızlı ve yüzeysel solunumdur, köpeklerdeki panting'e benzer; hiperpneye benzer ama derinliği yoktur.",
+      "source": "Slayt 22, 25 · polipne"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Solunum tipi tanımlarından hangisi YANLIŞTIR?",
+      "options": [
+        "Taşipne — solunumun anormal yavaşlaması",
+        "Apne — solunumun geçici olarak durması",
+        "Öpne — istirahatte yapılan solunum",
+        "Bradipne — solunumun anormal yavaşlaması"
+      ],
+      "answer": "Taşipne — solunumun anormal yavaşlaması",
+      "explanation": "Slayt 22: taşipne (tachypnea) solunumun hızlıca artmasıdır; bradipne anormal yavaşlama, apne geçici durma, öpne istirahat solunumu.",
+      "source": "Slayt 22 · terimler"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Slayt 33'teki solunum eğrilerinde hiperpneden hemen sonra görülen durum hangisidir?",
+      "options": [
+        "Hiperpnea sonu apnea",
+        "Yutkunma etkisi",
+        "İstemli apnea",
+        "Normal solunum eğrisi"
+      ],
+      "answer": "Hiperpnea sonu apnea",
+      "explanation": "Slayt 33 (Mekanik Solunum Hareketlerinin Yazdırılması, Şekil 3): a normal solunum eğrisi, b yutkunma etkisi, c istemli apnea, d hiperpnea ve hiperpnea sonu apnea.",
+      "source": "Slayt 33, 34 · solunum eğrileri"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Bir solunum siklusu ile akciğerlere girip çıkan hava miktarına ne denir ve şekildeki değeri nedir?",
+      "options": [
+        "Tidal volüm; 500 ml",
+        "Rezidüel volüm; 1200 ml",
+        "Vital kapasite; 4700 ml",
+        "İnspirasyon yedek volümü; 3000 ml"
+      ],
+      "answer": "Tidal volüm; 500 ml",
+      "explanation": "Slayt 27 (kırmızı 'Akciğer Volümleri (Hacim)'): tidal volüm bir solunum siklusunda içeri ve dışarı solunan hava (ihtiyaca göre değişir); Slayt 31 şeklinde TIDAL VOLUME (500 ml).",
+      "source": "Slayt 27, 31 · akciğer volümleri"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Normal soluk alındıktan sonra maksimal inspirasyonla hâlâ alınabilen hava ve şekildeki değeri hangisidir?",
+      "options": [
+        "İnspirasyon yedek volümü; 3000 ml",
+        "Ekspirasyon yedek volümü; 1200 ml",
+        "İnspirasyon kapasitesi; 3500 ml",
+        "Tidal volüm; 500 ml"
+      ],
+      "answer": "İnspirasyon yedek volümü; 3000 ml",
+      "explanation": "Slayt 27: inspirasyon yedek volümü; Slayt 31: INSPIRATORY RESERVE VOLUME (3000 ml).",
+      "source": "Slayt 27, 31 · akciğer volümleri"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "En kuvvetli ekspirasyondan sonra akciğerlerde kalan hava hangisidir?",
+      "options": [
+        "Rezidüel volüm (1200 ml)",
+        "Ekspirasyon yedek volümü (1200 ml)",
+        "Fonksiyonel rezidüel kapasite (2400 ml)",
+        "Tidal volüm (500 ml)"
+      ],
+      "answer": "Rezidüel volüm (1200 ml)",
+      "explanation": "Slayt 27: rezidüel volüm en kuvvetli ekspirasyondan sonra akciğerlerde kalan havadır; Slayt 31: REZIDUAL VOLUME (1200 ml).",
+      "source": "Slayt 27, 31 · akciğer volümleri"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Kesimde torakstan çıkarılan sağlıklı akciğer parçasının suda yüzmesinin nedeni nedir?",
+      "options": [
+        "Rezidüel volümün bir kısmının akciğerde kalması",
+        "Tidal volümün artması",
+        "Sürfektanın yokluğu",
+        "Pnömoni"
+      ],
+      "answer": "Rezidüel volümün bir kısmının akciğerde kalması",
+      "explanation": "Slayt 27 (koyu mavi): rezidüel volümün bir kısmı kesimde ya da postmortem muayenede torakstan çıkarıldıktan sonra akciğerlerde kalır; kesilen bölüm suda yüzer, pnömonideki gibi sertleşme ise organın batmasına sebep olur.",
+      "source": "Slayt 27 · rezidüel volüm"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Vital kapasite nasıl tanımlanır ve şekildeki değeri nedir?",
+      "options": [
+        "Rezidüel volüm hariç tüm volümlerin toplamı; 4700 ml",
+        "Bütün volümlerin toplamı; 5900 ml",
+        "Tidal volüm + inspirasyon yedek volümü; 3500 ml",
+        "Ekspirasyon yedek volümü + rezidüel volüm; 2400 ml"
+      ],
+      "answer": "Rezidüel volüm hariç tüm volümlerin toplamı; 4700 ml",
+      "explanation": "Slayt 28 (kırmızı 'Akciğer Kapasiteleri'): vital kapasite rezidüel volüm hariç diğer tüm volümlerin toplamı, en kuvvetli ekspirasyondan sonra alınabilen maksimum hava; Slayt 31: VITAL CAPACITY (4700 ml).",
+      "source": "Slayt 28, 31 · akciğer kapasiteleri"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "İnspirasyon kapasitesi hangi volümlerin toplamıdır?",
+      "options": [
+        "Tidal volüm + inspirasyon yedek volümü (500 + 3000 = 3500 ml)",
+        "Ekspirasyon yedek volümü + rezidüel volüm",
+        "Tüm volümler",
+        "Tidal volüm + rezidüel volüm"
+      ],
+      "answer": "Tidal volüm + inspirasyon yedek volümü (500 + 3000 = 3500 ml)",
+      "explanation": "Slayt 28: inspirasyon kapasitesi tidal volüm ve inspirasyon yedek volümünün toplamıdır; Slayt 31: INSPIRATORY CAPACITY (3500 ml).",
+      "source": "Slayt 28, 31 · akciğer kapasiteleri"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Fonksiyonel rezidüel kapasite (FRC) hangi bileşenlerden oluşur ve değeri nedir?",
+      "options": [
+        "Ekspirasyon yedek volümü + rezidüel volüm; 2400 ml",
+        "Tidal volüm + inspirasyon yedek volümü; 3500 ml",
+        "Rezidüel volüm hariç tüm volümler; 4700 ml",
+        "Tüm volümler; 5900 ml"
+      ],
+      "answer": "Ekspirasyon yedek volümü + rezidüel volüm; 2400 ml",
+      "explanation": "Slayt 28: fonksiyonel rezidüel kapasite ekspirasyon yedek volümü ve rezidüel volümün bileşenidir; Slayt 31: FUNCTIONAL REZIDUAL CAPACITY (2400 ml).",
+      "source": "Slayt 28, 31 · akciğer kapasiteleri"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Fonksiyonel rezidüel kapasitenin işlevi slayta göre hangisidir?",
+      "options": [
+        "Hava için depo görevi görür ve alınan gazların kan konsantrasyonunu sabit tutar",
+        "Ses üretimini sağlar",
+        "Akciğerin kollapsına yol açar",
+        "Yalnız egzersizde kullanılır"
+      ],
+      "answer": "Hava için depo görevi görür ve alınan gazların kan konsantrasyonunu sabit tutar",
+      "explanation": "Slayt 28 (koyu mavi): 'Bu tidal volüm tarafından ventile edilen akciğer volümüdür. Bu kapasite hava için depo görevi görmekte ve alınan gazların kan konsantrasyonunu sabit tutmaya yardımcı olmaktadır.'",
+      "source": "Slayt 28 · FRC"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Slayt 31 değerleriyle total akciğer kapasitesi kaç ml'dir?",
+      "options": [
+        "5900 ml",
+        "4700 ml",
+        "3500 ml",
+        "2400 ml"
+      ],
+      "answer": "5900 ml",
+      "explanation": "Slayt 31 (gri şekil): TOTAL LUNG CAPACITY (5900 ml) = IRV 3000 + TV 500 + ERV 1200 + RV 1200. Slayt 28: total akciğer kapasitesi bütün hacimlerin toplamıdır.",
+      "source": "Slayt 28, 31 · akciğer kapasiteleri"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Slayt 31 şekline göre hangi eşleştirme YANLIŞTIR?",
+      "options": [
+        "Ekspirasyon yedek volümü — 3000 ml",
+        "Tidal volüm — 500 ml",
+        "Rezidüel volüm — 1200 ml",
+        "İnspirasyon kapasitesi — 3500 ml"
+      ],
+      "answer": "Ekspirasyon yedek volümü — 3000 ml",
+      "explanation": "Slayt 30–31: EXPIRATORY RESERVE VOLUME 1200 ml; 3000 ml inspirasyon yedek volümüdür.",
+      "source": "Slayt 30, 31 · şekil"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Solunum frekansı için hangisi doğrudur?",
+      "options": [
+        "Dakikadaki solunum siklusu sayısıdır ve sağlık durumunun iyi bir göstergesidir",
+        "Bir siklustaki hava miktarıdır",
+        "Yalnız egzersizde ölçülür",
+        "Türler arasında hiç değişmez"
+      ],
+      "answer": "Dakikadaki solunum siklusu sayısıdır ve sağlık durumunun iyi bir göstergesidir",
+      "explanation": "Slayt 35 (sarı): 'Solunum frekansı (sıklığı), dakika solunum siklusu sayısını vermektedir. Sağlık durumunun iyi bir göstergesidir.'",
+      "source": "Slayt 35 · solunum frekansı"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Solunum frekansını değiştiren faktörler arasında hangisi slaytta YOKTUR?",
+      "options": [
+        "Kan grubu",
+        "Vücut ölçüsü ve yaş",
+        "Çevresel ısı ve heyecan",
+        "Gebelik ve sindirim kanalı doluluk derecesi"
+      ],
+      "answer": "Kan grubu",
+      "explanation": "Slayt 35: 1) vücut ölçüsü, 2) yaş, 3) egzersiz, 4) heyecan, 5) çevresel ısı, 6) gebelik, 7) sindirim kanalı doluluk derecesi, 8) sağlık durumu.",
+      "source": "Slayt 35 · frekans faktörleri"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Sığırlarda yatma pozisyonu solunum sıklığını nasıl etkiler?",
+      "options": [
+        "Rumen diyaframı iterek inspirasyonu sınırlar ve sıklık artar",
+        "Sıklığı azaltır",
+        "Etkisi yoktur",
+        "Apneye yol açar"
+      ],
+      "answer": "Rumen diyaframı iterek inspirasyonu sınırlar ve sıklık artar",
+      "explanation": "Slayt 36 (sarı): gebelik ve sindirim kanalının dolgunluğu akciğerlerin genişlemesini sınırlar ('sığırlarda yatma pozisyonunda rumenin diyaframı itmesi'), diyafram hareketini kısıtlar ve solunum sıklığını arttırır.",
+      "source": "Slayt 36 · rumen"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Hayvan türlerine özgü istirahat solunum sıklığı değerlerinin bilinmesi neden gereklidir?",
+      "options": [
+        "Solunum sıklığı genellikle hastalıklarda artar ve tanıda yardımcı semptomdur",
+        "Sıklık hastalıkta değişmez",
+        "Yalnız gebelik tespiti için",
+        "Anestezide kullanılmaz"
+      ],
+      "answer": "Solunum sıklığı genellikle hastalıklarda artar ve tanıda yardımcı semptomdur",
+      "explanation": "Slayt 36 (koyu mavi): solunum sıklığı genellikle hastalıklar sebebiyle artar ve tanıda veteriner hekime yardımcı semptomlardan biridir; bu yüzden türlere özgü (istirahatte elde edilen) değerler bilinmelidir.",
+      "source": "Slayt 36 · tanı"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Trakeadan bronşiollere doğru hava akım hızı neden azalır?",
+      "options": [
+        "Alt dalların çapı küçük olsa da toplam kesit alanları daha fazladır",
+        "Alt dallar daha geniş çaplıdır",
+        "Bronşioller kıkırdakla kapalıdır",
+        "Hava sürfektanla yavaşlar"
+      ],
+      "answer": "Alt dalların çapı küçük olsa da toplam kesit alanları daha fazladır",
+      "explanation": "Slayt 37 (kırmızı 'Akciğer Sesleri'; mavi): alt dallar ana dallardan daha küçük çaplara sahip olmalarına karşın toplam kesit alanları daha fazladır; böylece trakeadan bronşiollere doğru hava akım hızı gittikçe azalır.",
+      "source": "Slayt 37 · akciğer sesleri"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Normal hayvanlarda oskültasyonda akciğer sesleri hangi tür hava akımı sayesinde duyulur?",
+      "options": [
+        "Hızlı ve türbülanslı hava akımı",
+        "Laminar, düşük hızlı hava akımı",
+        "Alveollerdeki gaz difüzyonu",
+        "Plevranın sürtünmesi"
+      ],
+      "answer": "Hızlı ve türbülanslı hava akımı",
+      "explanation": "Slayt 38 (sarı): normal hayvanlarda hızlı ve türbülanslı olan hava akımı sayesinde akciğer sesleri duyulmaktadır; (kırmızı) 'Bronşiollerde laminar, düşük hızlı akım ses doğurmaz.'",
+      "source": "Slayt 38 · oskültasyon"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Akciğer seslerini güçlendirmek için ne yapılır?",
+      "options": [
+        "Muzzle üzerine gevşek naylon torba yerleştirilip solunum derinleştirilir",
+        "Hayvan sırt üstü yatırılır",
+        "Hayvana oksijen verilir",
+        "Steteskop trakeaya bastırılır"
+      ],
+      "answer": "Muzzle üzerine gevşek naylon torba yerleştirilip solunum derinleştirilir",
+      "explanation": "Slayt 38 (mavi): sesleri güçlendirmek için solunum derinleştirilir; bunun için hayvanların burun ucundaki etli kısım (muzzle) üzerine gevşek naylon torbalar yerleştirilir.",
+      "source": "Slayt 38 · oskültasyon"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Dış seslerden 'hırıltı' neyi gösterir?",
+      "options": [
+        "Hava yolu daralmasını (örn. bronkokonstriksiyon)",
+        "Hava yolunda ödem ya da eksudatı",
+        "Normal akciğer dokusunu",
+        "Plevra sıvısının azalmasını"
+      ],
+      "answer": "Hava yolu daralmasını (örn. bronkokonstriksiyon)",
+      "explanation": "Slayt 39 (mavi): dış sesler krepitasyonlar (çıtırtı sesi) ve hırıltılar olarak sınıflandırılır; ödem ya da eksudat çıtırtıya yol açar; hırıltı hava yolu daralmasını gösterir (örn. bronkokonstriksiyon).",
+      "source": "Slayt 39 · dış sesler"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Hava yolunda ödem ya da eksudat oluşturan hastalıklarda hangi dış ses duyulur?",
+      "options": [
+        "Krepitasyon (çıtırtı)",
+        "Hırıltı",
+        "Ses duyulmaz",
+        "Laminar akım sesi"
+      ],
+      "answer": "Krepitasyon (çıtırtı)",
+      "explanation": "Slayt 39 (mavi): hava yolu içinde ödem ya da eksudatla sonuçlanan hastalıklar çıtırtı sesiyle sonuçlanabilir.",
+      "source": "Slayt 39 · dış sesler"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Steteskopta solunum seslerinin yokluğu (bronşiollerdeki laminar akım hariç) neyi gösterir?",
+      "options": [
+        "Fonksiyonel olmayan bir akciğer dokusunun varlığını",
+        "Normal bir bulguyu",
+        "Hiperpneyi",
+        "Sürfektan fazlalığını"
+      ],
+      "answer": "Fonksiyonel olmayan bir akciğer dokusunun varlığını",
+      "explanation": "Slayt 39 (kırmızı): 'steteskopta solunum seslerinin yokluğu fonksiyonel olmayan bir akciğer dokusunun varlığını gösterir.'",
+      "source": "Slayt 39 · ses yokluğu"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "İnspirasyon ↔ ekspirasyon",
+      "back": "İnspirasyon daha çok çaba ister; ekspirasyon genelde pasif",
+      "source": "Slayt 20"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Abdominal ↔ kostal solunum",
+      "back": "Abdominal baskın · kostal: peritonit gibi ağrılı durumlarda",
+      "source": "Slayt 21"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Dispne ↔ hiperpne",
+      "back": "Bariz çaba, hayvan farkında ↔ derinlik/frekans artar, farkında değil",
+      "source": "Slayt 22"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Polipne",
+      "back": "Hızlı ve yüzeysel; köpeklere karakteristik (panting benzeri)",
+      "source": "Slayt 22, 25"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Akciğer volümleri (ml)",
+      "back": "TV 500 · IRV 3000 · ERV 1200 · RV 1200",
+      "source": "Slayt 31"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Akciğer kapasiteleri (ml)",
+      "back": "IC 3500 · FRC 2400 · VC 4700 · TLC 5900",
+      "source": "Slayt 31"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Vital kapasite",
+      "back": "Rezidüel volüm hariç tüm volümler",
+      "source": "Slayt 28"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "FRC",
+      "back": "ERV + RV; hava deposu, kan gaz konsantrasyonunu sabit tutar",
+      "source": "Slayt 28"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Solunum frekansı",
+      "back": "Dakikadaki siklus; sağlık göstergesi; hastalıkta artar",
+      "source": "Slayt 35, 36"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Akciğer sesleri kaynağı",
+      "back": "Trakea ve bronşlarda türbülanslı akım; bronşiollerde laminar akım ses doğurmaz",
+      "source": "Slayt 38"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Krepitasyon ↔ hırıltı",
+      "back": "Ödem/eksudat ↔ hava yolu daralması",
+      "source": "Slayt 39"
+    }
+  ]
+}

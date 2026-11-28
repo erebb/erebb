@@ -37,6 +37,9 @@ başlarken **Hepsi / Çözülmemiş / Yanlışlarım** seçilebilir. Uygulamayı
   ve 40 bilgi kartı.
 - **Fizyoloji 1** — Sinir Sistemi slaytlarından 5 set (nöron–sinaps–glia, CNS ve PNS, otonom sinir sistemi,
   sinir impulsu ve iletim, refleksler–BOS–CNS metabolizması); konu anlatımı, 233 sınav sorusu ve 65 bilgi kartı.
+  **Solunum Fizyolojisi** slaytlarından 6 set (solunum yolları, siklus–hacimler–akciğer sesleri, basınçlar ve
+  ventilasyon, gazların difüzyonu ve taşınması, solunumun düzenlenmesi, klirens–patolojik durumlar–kanatlı
+  solunumu); konu anlatımı, 188 sınav sorusu ve 73 bilgi kartı.
   Slaytlarda rengi ya da yazı tipi farklı olan her ifade en az bir soruyla soruluyor; kafa sinirleri ve otonom
   etkiler tabloları anlatıma ve sorulara geçirildi.
 

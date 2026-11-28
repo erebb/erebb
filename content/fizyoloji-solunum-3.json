@@ -1,0 +1,541 @@
+{
+  "name": "Solunum 3 · Solunum basınçları ve pulmoner ventilasyon",
+  "lesson": [
+    {
+      "title": "Parsiyel (kısmi) basınç",
+      "body": "- **Parsiyel basınç:** bir gaz karışımında **her bir gazın oluşturduğu basınç**. Kısmi basınçların toplamı **total basınca** eşittir.\n- Fizyolojik işareti **P**; O₂'nin kısmi basıncı **PO₂**; arteriyel ve venöz kanda **PaO₂** ve **PvO₂** (a = arteriyel, v = venöz).\n- Hücreler O₂ tüketip CO₂ ürettiği için **venöz kanın PCO₂'si daha yüksek, PO₂'si daha düşük**tür.\n- Vücudun farklı yerlerinden alınan **arteriyel kan hemen hemen aynı** gaz içeriğindedir (henüz kapillerlere ulaşmamıştır).\n- **Venöz kan** ise o bölgenin **metabolizmasına göre değişir** (aktif bölge daha çok O₂ tüketir, daha çok CO₂ üretir).",
+      "source": "Slayt 40, 41"
+    },
+    {
+      "title": "Ölü aralık ventilasyonu",
+      "body": "- **Tidal volüm** yalnız alveolleri değil, alveollere giden **hava yollarını** da ventile eder.\n- Hava yollarının çoğunun membranında az ya da hiç gaz difüzyonu olmadığı için bunlar **ölü aralık ventilasyonu (ÖAV)**dur.\n- ÖAV'nin diğer kısmı: **azalmış kapiller perfüzyonlu alveoller**. **Fizyolojik ölü aralık** = perfüzyonsuz alveoller + hava yollarının ventilasyonu.\n- **Tidal volüm (VT) = ölü aralık (VD) + alveoler bileşim (VA)**.\n- **ÖAV tamamen atık değildir:** alveolleri havalandırmanın gerekli parçasıdır; alınan havayı **yumuşatır ve nemlendirir**, bazı koşullarda **vücudu serinletir**.\n\n### Slayt 43 tablosu (ölü boşluk 150 ml)\n| Kişi | Tidal volüm (ml) | Frekans (/dk) | Dakika ventilasyonu (ml/dk) | Ölü aralık ventilasyonu | Alveoler ventilasyon (ml/dk) |\n|---|---|---|---|---|---|\n| A (hızlı, yüzeysel) | 150 | 40 | 6000 | 150 × 40 = 6000 | **0** |\n| B (normal) | 500 | 12 | 6000 | 150 × 12 = 1800 | **4200** |\n| C (yavaş, derin) | 1000 | 6 | 6000 | 150 × 6 = 900 | **5100** |\n\n! Üçünün de dakika ventilasyonu aynı (6000 ml/dk), ama ölü boşluk yüzünden **alveoler ventilasyon** farklı: hızlı-yüzeysel solunum en verimsiz.",
+      "source": "Slayt 42, 43"
+    },
+    {
+      "title": "Ventilasyonu sağlayan basınçlar",
+      "body": "| Basınç | Tanım |\n|---|---|\n| **İntrapulmonik** | Akciğerlerin **içindeki** basınç |\n| **İntraplevral** | Akciğerlerin dışında ama **torasik boşluk içindeki** basınç |\n\n- **İnspirasyon:** akciğer hacmi artar → intrapulmonik basınç **atmosferikten düşük** → hava **içeri** girer. İntraplevral alanın hacmi diyafram ve interkostal kasların kasılmasıyla artar → **intraplevral basınç da azalır**.\n- İnspirasyon kasları gevşeyince ekspirasyon başlar.\n- **Ekspirasyon:** gerilen akciğerin eski haline dönme eğilimiyle intrapulmonik basınç **pozitif** olur, atmosferiği geçer → hava **dışarı** çıkar.\n- Slayt 46 grafiği: intrapulmonik basınç inspirasyonda ~−1, ekspirasyonda ~+1 mmHg; intraplevral basınç hep negatif, inspirasyonda daha da negatifleşir; soluk hacmi ~0,5 L.\n- **Geri çekilme (recoil) eğilimi**: akciğerdeki **elastik lifler** + alveolleri kaplayan sıvının **yüzey gerilimi**; ayrıca ekspiratuvar kaslar.\n- **Diyafram inspiratuvar bir kastır:** kasılması yalnız inspirasyona yardım eder; **gevşemesi ekspirasyona izin verir**.",
+      "source": "Slayt 44–47"
+    },
+    {
+      "title": "Sürfektan",
+      "body": "- **Sürfektanlar:** su moleküllerinin daha az çekim uyguladığı **yüzey-aktif** maddeler; yüzeyde birikip **yüzey gerilimini azaltırlar**.\n- Slayt 49: yüzeydeki su molekülleri aşağı doğru çekilir → yüzey gerilir → alveol **küçülmeye** zorlanır; yüzeyde biriken sürfektan bu gerilimi **düşürür**.\n- **Pulmoner sürfektan:** **%30 protein**, **%70 lipit** içeren bir **lipoprotein kompleksi**. Lipitin çoğu **dipalmitol lesitin** (fosfolipit).\n- Sentez yeri: **Tip II alveol epitel hücreleri** (sekresyon hücreleri).\n- İnsanlarda ve bazı hayvanlarda **nispeten geç** şekillenir.\n  - Prematüre bebekte eksikliği → **respiratorik distres** (dispne, siyanoz, ekspiratorik hırıltı).\n  - **Atlarda ve domuzlarda** benzer sendrom: **havlama sendromu**.\n  - Sendromun **prematüre tay ve domuz yavrularıyla bağlantısı yok**; sürfektan üretim bozukluğuyla ilişkili sanılıyor.",
+      "source": "Slayt 48–50"
+    },
+    {
+      "title": "Pnömotoraks ve mediastinal basınç",
+      "body": "- **Pnömotoraks:** intraplevral alanın **atmosfere açılması** (örn. bazı cerrahi işlemler). Diyafram kasılması intraplevral alanda vakum oluşturamaz ve **akciğerler hava ile şişmez**.\n  - Akciğeri yeniden doldurmak için **respiratör** gerekebilir; yoksa hayvan ölebilir.\n  - **Düzeltme:** akciğerler tamamen şişirilirken doğal olmayan açıklık **aynı anda kapatılır**.\n  - Normal akciğer retraksiyonu **negatif intraplevral basıncı** yeniden oluşturur.\n- **Mediastinal basınç:** inspirasyonda intraplevral basınçla birlikte **azalır**. Vena kava, torasik lenf kanalı, özofagus gibi yapılarda da basınç düşer → **kan ve lenfin kalbe dönüşü** kolaylaşır.\n- **Ruminantlarda regurgitasyon** sırasında özofagustaki düşük basınç (kapalı glottisle aşırı inspirasyon) bu sürece yardım eder.",
+      "source": "Slayt 51–54"
+    },
+    {
+      "title": "İnspirasyon–ekspirasyon havası ve solunum katsayısı",
+      "body": "| % | O₂ | CO₂ | N₂ | H₂O |\n|---|---|---|---|---|\n| İnspirasyon havası | 20,84 | 0,04 | 78,62 | 0,50 |\n| Ekspirasyon havası | 15,70 | 3,60 | 74,50 | 6,20 |\n| Fark | −5,14 | +3,56 | −4,12 | +5,70 |\n\n- **Solunum katsayısı (RQ)** = vücuttan atılan CO₂ miktarı ÷ vücuda alınan O₂ miktarı.\n- RQ, okside olan besin maddesinin türüne göre değişir; metabolizma çalışmalarında önemlidir.\n\n| Besin | RQ |\n|---|---|\n| **Karbonhidrat** | **1** |\n| **Yağ** | **0,7** |\n| **Protein** | **0,8** |\n| **Karma diyet** | **~0,8** (her 10 O₂ molekülüne karşı 8 molekül CO₂) |",
+      "source": "Slayt 55, 56"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Parsiyel (kısmi) basınç nasıl tanımlanır?",
+      "options": [
+        "Bir gaz karışımındaki her bir gazın oluşturduğu basınç; kısmi basınçların toplamı total basınca eşittir",
+        "Kandaki toplam gaz basıncı",
+        "Yalnız oksijenin basıncı",
+        "Atmosfer basıncının yarısı"
+      ],
+      "answer": "Bir gaz karışımındaki her bir gazın oluşturduğu basınç; kısmi basınçların toplamı total basınca eşittir",
+      "explanation": "Slayt 40 (sarı 'SOLUNUM BASINÇLARI', kırmızı 'Parsiyel (Kısmi) Basınç'): parsiyel basınç bir gaz karışımındaki her bir gaz tarafından oluşturulan basınçtır; karışımdaki gazların kısmi basınçları toplamı total basınca eşittir.",
+      "source": "Slayt 40 · parsiyel basınç"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Arteriyel ve venöz kandaki O₂ kısmi basınçları nasıl gösterilir?",
+      "options": [
+        "PaO₂ ve PvO₂",
+        "PO₂a ve PO₂v",
+        "SaO₂ ve SvO₂",
+        "CaO₂ ve CvO₂"
+      ],
+      "answer": "PaO₂ ve PvO₂",
+      "explanation": "Slayt 40: parsiyel basıncın işareti P; O₂'nin kısmi basıncı PO₂; arteriyel ve venöz kanda «a» ve «v» harfleriyle PaO₂ ve PvO₂.",
+      "source": "Slayt 40 · parsiyel basınç"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Venöz kanın arteriyel kana göre gaz basınçları nasıldır?",
+      "options": [
+        "PCO₂ daha yüksek, PO₂ daha düşük",
+        "PCO₂ daha düşük, PO₂ daha yüksek",
+        "İkisi de aynı",
+        "İkisi de daha yüksek"
+      ],
+      "answer": "PCO₂ daha yüksek, PO₂ daha düşük",
+      "explanation": "Slayt 41 (kırmızı 'Arteriyel ve Venöz Kan Parsiyel Basıncı'): hücrelerin O₂ tüketmesi ve CO₂ üretmesi sonucu venöz kanın daha yüksek PCO₂'ye ve daha düşük PO₂'ye sahip olması beklenir.",
+      "source": "Slayt 41 · arteriyel/venöz basınç"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Vücudun farklı bölgelerinden alınan kan örnekleri için hangisi doğrudur?",
+      "options": [
+        "Arteriyel kan hemen hemen aynı gaz içeriğindedir; venöz kan bölgenin metabolizmasına göre değişir",
+        "Venöz kan her yerde aynıdır; arteriyel kan değişir",
+        "İkisi de her yerde aynıdır",
+        "İkisi de bölgeye göre çok değişir"
+      ],
+      "answer": "Arteriyel kan hemen hemen aynı gaz içeriğindedir; venöz kan bölgenin metabolizmasına göre değişir",
+      "explanation": "Slayt 41 (SOLUNUM BASINÇLARI): arteriyel kan kapillerlere henüz ulaşmadığı için her yerde hemen hemen aynı; venöz kan bölgenin farklı metabolizmasından dolayı değişkendir (aktif bölge daha çok O₂ tüketir).",
+      "source": "Slayt 41 · arteriyel/venöz basınç"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Ölü aralık ventilasyonu (ÖAV) neyi ifade eder?",
+      "options": [
+        "Membranında az ya da hiç gaz difüzyonu olmayan hava yollarının (ve perfüzyonu azalmış alveollerin) ventilasyonu",
+        "Alveollerde gaz değişiminin en yüksek olduğu bölge",
+        "Rezidüel volümün tamamı",
+        "Akciğer dışındaki plevra boşluğu"
+      ],
+      "answer": "Membranında az ya da hiç gaz difüzyonu olmayan hava yollarının (ve perfüzyonu azalmış alveollerin) ventilasyonu",
+      "explanation": "Slayt 42 (kırmızı 'Ölü Aralık Ventilasyonu'): hava yollarının çoğunda az ya da hiç O₂/CO₂ difüzyonu olmadığı için bunlar ölü aralık ventilasyonudur; diğer kısmı azalan kapiller perfüzyonlu alveoller.",
+      "source": "Slayt 42 · ölü aralık"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Tidal volüm (VT) bileşenleri hangi eşitlikle verilir?",
+      "options": [
+        "VT = ölü aralık (VD) + alveoler bileşim (VA)",
+        "VT = VA − VD",
+        "VT = VD × frekans",
+        "VT = IRV + ERV"
+      ],
+      "answer": "VT = ölü aralık (VD) + alveoler bileşim (VA)",
+      "explanation": "Slayt 42 (kırmızı): Tidal volüm (VT) = Ölü aralık (VD) + alveoler bileşim (VA).",
+      "source": "Slayt 42 · ölü aralık"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Ölü aralık ventilasyonu için hangisi doğrudur?",
+      "options": [
+        "Tamamen atık değildir; havayı yumuşatır, nemlendirir ve bazen vücudu serinletir",
+        "Tamamen atıktır, hiçbir işe yaramaz",
+        "Gaz değişiminin yapıldığı asıl yerdir",
+        "Yalnız kuşlarda bulunur"
+      ],
+      "answer": "Tamamen atık değildir; havayı yumuşatır, nemlendirir ve bazen vücudu serinletir",
+      "explanation": "Slayt 42 (sarı): 'ÖAV alveolleri havalandırma işleminin gerekli bir parçasıdır ve tamamen atık değildir. Alınan havayı yumuşatmaya ve nemlendirmeye ve bazı şartlar altında da vücudu serinletmeye yardımcı olmaktadır.'",
+      "source": "Slayt 42 · ölü aralık"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Slayt 43 tablosuna göre aynı dakika ventilasyonunda (6000 ml/dk) alveoler ventilasyonu en yüksek olan kimdir?",
+      "options": [
+        "C — yavaş ve derin soluyan (5100 ml/dk)",
+        "A — hızlı ve yüzeysel soluyan (0 ml/dk)",
+        "B — normal soluyan (4200 ml/dk)",
+        "Hepsi eşittir"
+      ],
+      "answer": "C — yavaş ve derin soluyan (5100 ml/dk)",
+      "explanation": "Slayt 43: ölü boşluk 150 ml; A 150 ml × 40 (alveoler ventilasyon 0), B 500 × 12 (4200), C 1000 × 6 (5100). Dakika ventilasyonları aynı, ölü boşluk nedeniyle alveoler ventilasyon farklı.",
+      "source": "Slayt 43 · tablo"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Slayt 43'te B kişisinin (TV 500 ml, frekans 12/dk) ölü aralık ventilasyonu kaç ml/dk'dır?",
+      "options": [
+        "1800 ml/dk (150 × 12)",
+        "6000 ml/dk",
+        "4200 ml/dk",
+        "900 ml/dk"
+      ],
+      "answer": "1800 ml/dk (150 × 12)",
+      "explanation": "Slayt 43: anatomik ölü aralık ventilasyonu 150 × 12 = 1800 ml/dk; alveoler ventilasyon 6000 − 1800 = 4200 ml/dk.",
+      "source": "Slayt 43 · tablo"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "İntraplevral basınç nedir?",
+      "options": [
+        "Akciğerlerin dışında ama torasik boşluk içindeki basınç",
+        "Akciğerlerin içindeki basınç",
+        "Atmosfer basıncı",
+        "Alveol içindeki O₂ basıncı"
+      ],
+      "answer": "Akciğerlerin dışında ama torasik boşluk içindeki basınç",
+      "explanation": "Slayt 44 (kırmızı 'Ventilasyonu Sağlayan Basınçlar'): intrapulmonik basınç akciğerlerin içindeki, intraplevral basınç akciğerlerin dışında fakat torasik boşluk içindeki basınçtır.",
+      "source": "Slayt 44 · basınçlar"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "İnspirasyonda havanın akciğerlere girmesinin nedeni nedir?",
+      "options": [
+        "İntrapulmonik basıncın atmosferik basınçtan düşük olması",
+        "İntrapulmonik basıncın atmosferikten yüksek olması",
+        "İntraplevral basıncın pozitif olması",
+        "Diyaframın gevşemesi"
+      ],
+      "answer": "İntrapulmonik basıncın atmosferik basınçtan düşük olması",
+      "explanation": "Slayt 44: inspirasyonda intrapulmonik basınç atmosferik basınçtan daha düşük olduğu için hava akciğerlerin içine geçer; ekspirasyonda atmosferiği geçtiği için hava dışarı çıkar.",
+      "source": "Slayt 44 · basınçlar"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "İnspirasyonda intraplevral basınç neden azalır?",
+      "options": [
+        "İntraplevral alanın hacmi diyafram ve interkostal kasların kasılmasıyla artar",
+        "Akciğerler küçülür",
+        "Plevra sıvısı artar",
+        "Ekspirasyon kasları kasılır"
+      ],
+      "answer": "İntraplevral alanın hacmi diyafram ve interkostal kasların kasılmasıyla artar",
+      "explanation": "Slayt 45 (sarı): 'Ayrıca, intraplevral alanın hacmi diyafram ve interkostal kasların kontraksiyonu sonucu arttığından intraplevral basınç da azalır.' İntrapulmonik basınç da akciğer hacmi arttığı için düşer.",
+      "source": "Slayt 45 · inspirasyon"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Ekspirasyonda intrapulmonik basınç ne olur?",
+      "options": [
+        "Gerilen akciğerin eski haline dönme eğilimiyle pozitif olur",
+        "Daha da negatifleşir",
+        "Sıfırda sabit kalır",
+        "Diyaframın kasılmasıyla düşer"
+      ],
+      "answer": "Gerilen akciğerin eski haline dönme eğilimiyle pozitif olur",
+      "explanation": "Slayt 45: ekspirasyonda havanın dışarı çıkmasına imkan sağlamak için intrapulmonik basınç pozitif olur (gerilen akciğerlerin eski haline dönme eğilimiyle).",
+      "source": "Slayt 45 · ekspirasyon"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Slayt 46 grafiğine göre intraplevral basınç için hangisi doğrudur?",
+      "options": [
+        "Solunum boyunca negatiftir ve inspirasyonda daha da negatifleşir",
+        "İnspirasyonda pozitif olur",
+        "Atmosfer basıncına eşittir",
+        "Ekspirasyonda en düşük değerine iner"
+      ],
+      "answer": "Solunum boyunca negatiftir ve inspirasyonda daha da negatifleşir",
+      "explanation": "Slayt 46 (kırmızı 'İnspirasyon ve ekspirasyonla ilgili intraplevral ve intrapulmonik basınçlar'): intrapulmonik basınç inspirasyonda ~−1, ekspirasyonda ~+1 mmHg; intraplevral basınç hep negatif ve inspirasyonda daha negatif.",
+      "source": "Slayt 46 · grafik"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Diyaframın solunumdaki rolü için hangisi doğrudur?",
+      "options": [
+        "İnspiratuvar bir kastır; kasılması inspirasyona yardım eder, gevşemesi ekspirasyona izin verir",
+        "Ekspiratuvar bir kastır",
+        "Kasılması ekspirasyonu sağlar",
+        "Solunumda rolü yoktur"
+      ],
+      "answer": "İnspiratuvar bir kastır; kasılması inspirasyona yardım eder, gevşemesi ekspirasyona izin verir",
+      "explanation": "Slayt 47 (kırmızı 'Diyafram'): diyafram inspiratuvar bir kastır ve kontraksiyonu sadece inspirasyona yardımcı olur; gevşemesi ekspirasyona izin verir.",
+      "source": "Slayt 47 · diyafram"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Akciğerlerin geri çekilme (recoil) eğilimini üreten etkenler hangileridir?",
+      "options": [
+        "Elastik lifler ve alveolleri kaplayan sıvının yüzey gerilimi",
+        "Yalnız diyafram kasılması",
+        "Sürfektan fazlalığı",
+        "Kıkırdak halkalar"
+      ],
+      "answer": "Elastik lifler ve alveolleri kaplayan sıvının yüzey gerilimi",
+      "explanation": "Slayt 47: geri çekilme eğilimi akciğerlerin içindeki elastik liflerle ve alveolleri kaplayan sıvının yüzey gerilimiyle üretilir; ekspiratuvar kaslar da retraksiyona katkı sağlar. (Diyafram: inspiratuvar kas.)",
+      "source": "Slayt 47 · recoil"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Sürfektanların etkisi nedir?",
+      "options": [
+        "Yüzeyde birikip yüzey gerilimini azaltırlar",
+        "Yüzey gerilimini artırırlar",
+        "Alveolleri büzerler",
+        "O₂ taşırlar"
+      ],
+      "answer": "Yüzeyde birikip yüzey gerilimini azaltırlar",
+      "explanation": "Slayt 48 (kırmızı 'Sürfektanlar'): su moleküllerinin daha az çekim uyguladığı yüzey-aktif maddelerdir; yüzeyde birikip yüzey geriliminde azalmaya neden olurlar. Slayt 49: yüzeyde sürfektan birikmesi yüzey gerilimini düşürür.",
+      "source": "Slayt 48, 49 · sürfektan"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Pulmoner sürfektanın bileşimi hangisidir?",
+      "options": [
+        "%30 protein, %70 lipit içeren lipoprotein kompleksi",
+        "%70 protein, %30 lipit",
+        "Saf fosfolipit",
+        "Glikoprotein ve kolesterol"
+      ],
+      "answer": "%30 protein, %70 lipit içeren lipoprotein kompleksi",
+      "explanation": "Slayt 48 (kırmızı 'Pulmoner sürfektan', sarı): yaklaşık %30 protein ve %70 lipit içeren bir lipoprotein kompleksidir; lipitin çoğu fosfolipit dipalmitol lesitin'dir.",
+      "source": "Slayt 48 · sürfektan"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Sürfektan hangi hücreler tarafından sentezlenir?",
+      "options": [
+        "Tip II alveol epitel hücreleri",
+        "Tip I alveol epitel hücreleri",
+        "Alveoler makrofajlar",
+        "Goblet hücreleri"
+      ],
+      "answer": "Tip II alveol epitel hücreleri",
+      "explanation": "Slayt 48 (kırmızı): sürfektan madde Tip II alveol epitel hücreleri (sekresyon hücreleri) tarafından sentezlenir.",
+      "source": "Slayt 48 · sürfektan"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Slayt 49'a göre alveolün iç yüzeyindeki yüzey gerilimi alveole ne yapar?",
+      "options": [
+        "Alveol boyutunun küçülmesine sebep olur",
+        "Alveolü genişletir",
+        "Gaz difüzyonunu hızlandırır",
+        "Etkisi yoktur"
+      ],
+      "answer": "Alveol boyutunun küçülmesine sebep olur",
+      "explanation": "Slayt 49: yüzeydeki su molekülleri aşağı doğru çekilir ve yüzey gerginleşir; alveolün iç yapısında bu gerginleşme alveol boyutunun küçülmesine sebep olur; sürfektan birikimi yüzey gerilimini düşürür.",
+      "source": "Slayt 49 · yüzey gerilimi"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Sürfektan eksikliğine bağlı respiratorik distres sendromunun atlarda ve domuzlardaki adı nedir?",
+      "options": [
+        "Havlama sendromu",
+        "Sweeny",
+        "Roaring",
+        "Panting"
+      ],
+      "answer": "Havlama sendromu",
+      "explanation": "Slayt 50 (kırmızı 'Sürfektan madde', turuncu): bu sendrom atlarda ve domuzlarda havlama sendromu olarak isimlendirilmiştir (ekspiratorik hırıltılarla ilişkili sesler).",
+      "source": "Slayt 50 · havlama sendromu"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Slayt 50'ye göre havlama sendromu için hangisi doğrudur?",
+      "options": [
+        "Prematüre tay ve domuz yavrularıyla bağlantısı yoktur; sürfektan üretim bozukluğuyla ilişkili düşünülür",
+        "Yalnız prematüre taylarda görülür",
+        "Enfeksiyon kaynaklıdır",
+        "Köpeklere özgüdür"
+      ],
+      "answer": "Prematüre tay ve domuz yavrularıyla bağlantısı yoktur; sürfektan üretim bozukluğuyla ilişkili düşünülür",
+      "explanation": "Slayt 50: sendromun prematüre tay ve domuz yavrularıyla bağlantısı yoktur; sürfektan madde üretimindeki bir bozuklukla ilişkili olduğu düşünülür. Sürfektan insanlarda ve bazı hayvanlarda nispeten geç şekillenir.",
+      "source": "Slayt 50 · havlama sendromu"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Pnömotoraks nedir?",
+      "options": [
+        "İntraplevral alanın atmosfere açılması sonucu akciğerlerin hava ile şişmemesi",
+        "Alveollerde sıvı birikmesi",
+        "Bronşların daralması",
+        "Sürfektan fazlalığı"
+      ],
+      "answer": "İntraplevral alanın atmosfere açılması sonucu akciğerlerin hava ile şişmemesi",
+      "explanation": "Slayt 51 (kırmızı 'Pnömotoraks', sarı): intraplevral alanın atmosfere açılması sonucu (örn. bazı cerrahi işlemler) diyafram kasılmasının intraplevral alanda vakum oluşturamadığı ve akciğerlerin hava ile şişmediği durumdur.",
+      "source": "Slayt 51 · pnömotoraks"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Pnömotoraksta hayvanın yaşaması için ne gerekebilir ve düzeltme nasıl yapılır?",
+      "options": [
+        "Respiratör; akciğerler tamamen şişirilirken açıklık aynı anda kapatılır",
+        "Yalnız oksijen maskesi; açıklık açık bırakılır",
+        "Sürfektan enjeksiyonu",
+        "Hiçbir işlem gerekmez"
+      ],
+      "answer": "Respiratör; akciğerler tamamen şişirilirken açıklık aynı anda kapatılır",
+      "explanation": "Slayt 51 ve 53: akciğerlerin tekrar dolması için respiratör gerekebilir, aksi halde hayvan ölebilir; düzeltme akciğerlerin tamamen şişirilmesiyle eş zamanlı olarak doğal olmayan açıklığın kapatılmasıdır; ardından negatif intraplevral basınç yeniden oluşur. Slayt 52: pnömotoraks (ventral görünüm).",
+      "source": "Slayt 51, 52, 53 · pnömotoraks"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "İnspirasyonda mediastinal basıncın azalmasının sonucu nedir?",
+      "options": [
+        "Kan ve lenfin kalbe dönüşü kolaylaşır",
+        "Kalbe dönüş zorlaşır",
+        "Özofagus kapanır",
+        "Akciğerler büzülür"
+      ],
+      "answer": "Kan ve lenfin kalbe dönüşü kolaylaşır",
+      "explanation": "Slayt 54 (kırmızı 'Mediastinal Basınç'): inspirasyonda intraplevral basınçla mediastinal basınç da azalır; vena kava, torasik lenf kanalı, özofagus içindeki basınç düşer; bu azalma kan ve lenfin kalbe dönüşüne yardımcı olur.",
+      "source": "Slayt 54 · mediastinal basınç"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Ruminantlarda regurgitasyona mediastinal basıncın katkısı nedir?",
+      "options": [
+        "Kapalı glottisle aşırı inspirasyonda özofagustaki düşük basınç regurgitasyona yardım eder",
+        "Ekspirasyonda özofagus basıncı artar",
+        "Diyafram gevşeyerek rumeni boşaltır",
+        "Katkısı yoktur"
+      ],
+      "answer": "Kapalı glottisle aşırı inspirasyonda özofagustaki düşük basınç regurgitasyona yardım eder",
+      "explanation": "Slayt 54: ruminantlarda regurgitasyon sırasında özofagustaki azalmış basınç (kapalı glottis ile aşırı bir inspirasyon) bu sürece yardımcı olur.",
+      "source": "Slayt 54 · regurgitasyon"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Slayt 55 tablosuna göre ekspirasyon havasında CO₂ yüzdesi kaçtır?",
+      "options": [
+        "%3,60",
+        "%0,04",
+        "%15,70",
+        "%6,20"
+      ],
+      "answer": "%3,60",
+      "explanation": "Slayt 55 (kırmızı 'İnspirasyon ve Ekspirasyon Havası'): inspirasyon havası O₂ 20,84, CO₂ 0,04, N₂ 78,62, H₂O 0,50; ekspirasyon havası O₂ 15,70, CO₂ 3,60, N₂ 74,50, H₂O 6,20.",
+      "source": "Slayt 55 · tablo"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Slayt 55'e göre inspirasyondan ekspirasyona en çok ARTAN bileşen hangisidir?",
+      "options": [
+        "H₂O (+5,70)",
+        "CO₂ (+3,56)",
+        "O₂ (−5,14)",
+        "N₂ (−4,12)"
+      ],
+      "answer": "H₂O (+5,70)",
+      "explanation": "Slayt 55: fark satırı O₂ −5,14, CO₂ +3,56, N₂ −4,12, H₂O +5,70; en çok artan su buharıdır.",
+      "source": "Slayt 55 · tablo"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Solunum katsayısı (RQ) nasıl hesaplanır?",
+      "options": [
+        "Vücuttan atılan CO₂ miktarı ÷ vücuda alınan O₂ miktarı",
+        "Alınan O₂ ÷ atılan CO₂",
+        "Tidal volüm ÷ frekans",
+        "PaO₂ ÷ PvO₂"
+      ],
+      "answer": "Vücuttan atılan CO₂ miktarı ÷ vücuda alınan O₂ miktarı",
+      "explanation": "Slayt 56 (kırmızı 'Solunum Katsayısı (RQ)'): vücuttan çıkarılan CO₂ miktarının vücuda alınan O₂ miktarına bölünmesiyle elde edilen değer; okside olan besin türüne göre değişir.",
+      "source": "Slayt 56 · RQ"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "RQ değerleri için hangisi doğrudur?",
+      "options": [
+        "Karbonhidrat 1, yağ 0,7, protein 0,8; karma diyet ~0,8",
+        "Karbonhidrat 0,7, yağ 1, protein 0,8",
+        "Hepsi 1'dir",
+        "Karbonhidrat 0,8, yağ 0,8, protein 1"
+      ],
+      "answer": "Karbonhidrat 1, yağ 0,7, protein 0,8; karma diyet ~0,8",
+      "explanation": "Slayt 56 (bordo): RQ karbonhidrat için 1, yağ için 0.7 ve protein için 0.8'dir; karma diyette ~0.8 (her 10 O₂ molekülüne karşı 8 molekül CO₂).",
+      "source": "Slayt 56 · RQ"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Parsiyel basınç",
+      "back": "Karışımdaki her gazın basıncı; toplamı total basınç; PaO₂ / PvO₂",
+      "source": "Slayt 40"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Venöz ↔ arteriyel kan",
+      "back": "Venöz: PCO₂ yüksek, PO₂ düşük; bölgeye göre değişir · arteriyel her yerde aynı",
+      "source": "Slayt 41"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "VT eşitliği",
+      "back": "VT = ölü aralık (VD) + alveoler bileşim (VA)",
+      "source": "Slayt 42"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Ölü aralık ventilasyonu",
+      "back": "Tamamen atık değil: yumuşatır, nemlendirir, serinletir",
+      "source": "Slayt 42"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "A / B / C (Slayt 43)",
+      "back": "Hepsi 6000 ml/dk; alveoler ventilasyon 0 / 4200 / 5100",
+      "source": "Slayt 43"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "İntrapulmonik ↔ intraplevral",
+      "back": "Akciğer içi ↔ akciğer dışı, toraks içi",
+      "source": "Slayt 44"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Diyafram",
+      "back": "İnspiratuvar kas; gevşemesi ekspirasyona izin verir",
+      "source": "Slayt 47"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Pulmoner sürfektan",
+      "back": "%30 protein + %70 lipit (dipalmitol lesitin); Tip II alveol hücreleri",
+      "source": "Slayt 48"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Havlama sendromu",
+      "back": "At ve domuzda sürfektan eksikliğine bağlı distres benzeri sendrom",
+      "source": "Slayt 50"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Pnömotoraks",
+      "back": "İntraplevral alan atmosfere açık; akciğer şişmez; respiratör gerekebilir",
+      "source": "Slayt 51"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Mediastinal basınç ↓",
+      "back": "Kan ve lenfin kalbe dönüşü kolaylaşır; ruminantta regurgitasyona yardım",
+      "source": "Slayt 54"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "RQ",
+      "back": "CO₂ ÷ O₂ · karbonhidrat 1, yağ 0,7, protein 0,8, karma ~0,8",
+      "source": "Slayt 56"
+    }
+  ]
+}

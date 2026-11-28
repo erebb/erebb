@@ -1,0 +1,538 @@
+{
+  "name": "Solunum 1 · Solunum sistemi ve solunum yolları",
+  "lesson": [
+    {
+      "title": "Solunum nedir?",
+      "body": "- **Solunum** = hayvanların **oksijeni elde etmesi ve kullanması** ile **karbondioksiti elimine etmesi**.\n- Solunum sırasında yakıt olarak üretilen **enerji** yaşamı destekler; atık ürün olarak **CO₂** ve **H₂O** oluşur.\n- Mekanik ve fiziksel yönleri: **akciğer ventilasyonu**, **akciğerler ile kan** ve **kan ile doku** arasındaki gaz transportu.\n- **Solunum sistemi solunumla doğrudan ilgili olmayan işlevlere de hizmet eder.**\n- Solunum sistemini en iyi açıklayan ifade **akciğer sistemi**dir: kan ile dış çevre arasında gaz değişimini yapan yapıları içerir (hücresel solunumla karıştırılmamalı).\n- Hayvanlar **susuz günlerce, gıdasız haftalarca** yaşayabilir; **oksijensiz bu süre dakikalarla sınırlıdır**.\n- Solunum sisteminin **iki önemli görevi**: **oksijenin kana temini** ve **kandan karbondioksitin uzaklaştırılması**.\n\n! Slaytta kırmızı: \"akciğer sistemidir\", \"solunum sisteminin iki önemli görevidir\"; mor: \"karbondioksitin uzaklaştırılması\".",
+      "source": "Slayt 1, 2, 4"
+    },
+    {
+      "title": "Solunum sisteminin işlevleri",
+      "body": "Slayt 3 listesi:\n- **O₂ ve CO₂ değişimi**\n- **Kan pH'sının düzenlenmesi**\n- **Ses çıkartma (fonasyon)**\n- Yabancı maddeler ve mikroorganizmalara karşı savunma (**silya-mukus ve makrofajlar**)\n- Çeşitli kimyasalları yıkar ya da oluşturur (histamin, serotonin, anjiyotensin II, PGE1, PGE2, PGF2, bradikinin, NO, **sürfektan**)\n- Sistemik venlerden (genellikle bacaklardan) gelen **pıhtıları yakalar ve eritir**\n- **Havayı ısıtır ve nemlendirir**\n\n### İkincil görevler (Slayt 5)\nEkstraselüler sıvıda **asiditenin düzenlenmesi**, **vücut sıcaklığının kontrolü**, **fazla suyun uzaklaştırılması** ve **ses üretimine yardım**. Ayrıca:\n1. Sürfektan sentezler ve kullanır.\n2. **Prostaglandin E ve F** sentezler, depolar ve kana verir.\n3. **Histamin ve kallikrein** sentezler ve kana verir.\n   - **Histamin:** mide sekresyonunu uyarır, bronşiyal düz kasları **daraltır**, kapiller ve arteriolleri **genişletir** → kan basıncını düşürür.\n   - **Kallikrein:** kininojenin proteolizle **bradikinin**e dönüşümünde rol oynar; visseral düz kasları uyarır, damar düz kaslarını genişletir.\n4. PGE, PGF, bradikinin, serotonin, norepinefrin ve asetilkolini gerektiğinde **etkisiz hale getirir**.\n5. Kanda inaktif olan **angiotensin I'i angiotensin II'ye çevirir**.\n6. **Fibrinolysis** enzimlerini taşır; intravasküler trombozu eritir.\n   - **Mast hücreleri** akciğer kapillerleri çevresinde boldur; salınan **heparin ve histamin** pıhtının büyümesini önler.\n   - Pıhtı eritilmezse **pulmoner arter embolizmi** şekillenebilir.",
+      "source": "Slayt 3, 5"
+    },
+    {
+      "title": "Solunum yolları",
+      "body": "Havanın akciğerlere giriş ve çıkışını sağlayan pasajlar: **burun, nazal boşluk, farenks (yutak), larenks (gırtlak), trachea (soluk borusu)**.\n\n| Yapı | Sınav bilgisi |\n|---|---|\n| **Burun** | Dışarıya açılan hava kapıları. **Atta yumuşak**, kolay açılır ve genişler; **domuzda sert**, bükülmez. Atın burnu ilginç cisimlere dokunduğu temel organlardan biri |\n| Burun deliği (nostril) | Tüylerle kaplı; yağ bezi ve diğer salgı bezleri var. **Sığır, koyun ve domuzda yağ bezi yok** (diğer salgı bezleri var). Koşuda **nostril dilatasyonu** avantaj; **at ağızdan solumaz** |\n| **Nazal boşluk** | **Nazal septum** ile birbirinden, sert ve yumuşak damakla ağızdan ayrılır; mukozalı **konka**lar. Konkalar iyi damarlanmıştır: havayı **ısıtır ve nemlendirir**, **beyne giden kanı serinletir** |\n| **Farenks** | Nazal boşlukların **kaudalinde**; **hava ve besin için ortak koridor**. Açılan yollar: 2 posterior burun deliği, **2 östaki borusu**, ağız, gırtlak, özefagus |\n| **Larenks** | Memelilerde **ses çıkarma organı**; ses, tellerin titreşimine yol açan kontrollü hava geçişiyle oluşur. **Kuşlarda fonasyon organı syrinx** (göğüs gırtlağı): trakeanın bronşlara ayrıldığı yerde |\n| **Trakea** | Havayı akciğerlere götüren başlıca yol; kaudalde sağ ve sol bronşlara ayrılır. Duvarında kollapsı önleyen **kıkırdak halkalar** var |\n\n- Trakeadan alveollere dallanma: **bronşlar → bronşioller → terminal bronşlar → respiratuvar bronşioller → alveoler kanal → alveoler kese ve alveoller**.\n\n### Slayt 15 tablosu (solunum yolları)\n| Bölge | Bölüm (dallanma) | Çap (mm) | Sayı |\n|---|---|---|---|\n| Trake | 0 | 15–22 | 1 |\n| Primer bronkuslar | 1 | 10–15 | 2 |\n| Daha küçük dallar | 2–11 | 1–10 | 4 → 1×10⁴ |\n| Bronşioller | 12–23 | 0,5–1 | 2×10⁴ → 8×10⁷ |\n| Alveoller | **24** | **0,3** | 3–6×10⁸ |\n\n- Trakeadan bronşiollere kadar **iletim sistemi**, alveoller **değiş-tokuş yüzeyi**.\n- Enine kesit alanı aşağı indikçe büyür: trake 2,5 cm² → alveoller >1×10⁶ cm².",
+      "source": "Slayt 6–15"
+    },
+    {
+      "title": "Pulmoner alveoller, akciğerler ve plevra",
+      "body": "- **Pulmoner alveoller:** hava ile kan arasında **gaz difüzyonunun** başlıca yeri. Difüzyon aralığı alveoler seviyede **minimal**; alveoler epitel ile kapiller endotel çok yakındır.\n- Pulmoner arterden gelen **venöz kan** burada **arteriyel kan** olur ve **pulmoner venlerle sol atriyuma** döner.\n- **Venöz kanın koyu mor rengi**, alveolden gelen O₂ ile Hb'nin doymasıyla **parlak kırmızı arteriyel kana** dönüşür.\n- **Akciğerler ve plevra:** akciğerler solunum sisteminin **asıl organı**; iki kısımdır ve toraksı doldurur.\n- Toraks hacmi genişleyince akciğerler genişler ve hava girer.\n- Düz seröz bir membran olan **plevra** sayesinde akciğerler toraks içinde **neredeyse sürtünmesiz** hareket eder.",
+      "source": "Slayt 16, 19"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Slayta göre solunumun tanımı hangisidir?",
+      "options": [
+        "Hayvanların oksijeni elde etmesi ve kullanması ile karbondioksiti elimine etmesi",
+        "Yalnızca havanın akciğerlere alınması",
+        "Hücrelerde glukozun yıkılması",
+        "Kanın kalpten akciğerlere pompalanması"
+      ],
+      "answer": "Hayvanların oksijeni elde etmesi ve kullanması ile karbondioksiti elimine etmesi",
+      "explanation": "Slayt 2 (kırmızı 'Solunum;'): hayvanların oksijeni elde etmesi ve kullanması ile karbondioksiti elimine etmesi anlamına gelir.",
+      "source": "Slayt 1, 2 · solunum fizyolojisi"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Solunum sırasında faydalı enerjinin yanında atık ürün olarak ne oluşur?",
+      "options": [
+        "CO₂ ve H₂O",
+        "O₂ ve N₂",
+        "Laktik asit ve NH₃",
+        "Glukoz ve O₂"
+      ],
+      "answer": "CO₂ ve H₂O",
+      "explanation": "Slayt 2: enerjinin yanında atık ürün olarak CO2 ve H2O (kırmızı) oluşur.",
+      "source": "Slayt 2 · solunum"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Solunumun mekaniksel ve fiziksel yönleri arasında hangisi slaytta YOKTUR?",
+      "options": [
+        "Kanın pıhtılaşması",
+        "Akciğer ventilasyonu",
+        "Akciğerler ile kan arasındaki gaz transportu",
+        "Kan ile doku arasındaki gaz transportu"
+      ],
+      "answer": "Kanın pıhtılaşması",
+      "explanation": "Slayt 2: akciğer ventilasyonu, akciğerler ile kan (lacivert) ve kan ile doku (mor) arasındaki gaz transportu. Ayrıca solunum sistemi solunumla doğrudan ilgili olmayan fonksiyonlara da hizmet etmektedir.",
+      "source": "Slayt 2 · solunum"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Slayt 2'ye göre solunum sistemi için hangisi doğrudur?",
+      "options": [
+        "Solunum sistemi ayrıca solunumla direkt ilgili olmayan fonksiyonlara da hizmet etmektedir",
+        "Yalnızca gaz değişimi yapar",
+        "Yalnızca ses çıkarır",
+        "Enerji üretimiyle ilgisi yoktur"
+      ],
+      "answer": "Solunum sistemi ayrıca solunumla direkt ilgili olmayan fonksiyonlara da hizmet etmektedir",
+      "explanation": "Slayt 2 (lacivert): 'Solunum sistemi ayrıca solunumla direkt ilgili olmayan fonksiyonlara da hizmet etmektedir.' (Slayt 3 ve 5'teki işlevler).",
+      "source": "Slayt 2 · solunum"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Slayt 3'teki solunum sistemi işlevleri arasında hangisi YOKTUR?",
+      "options": [
+        "İnsülin salgılamak",
+        "Kan pH'sının düzenlenmesi",
+        "Ses çıkartma (fonasyon)",
+        "Havayı ısıtma ve nemlendirme"
+      ],
+      "answer": "İnsülin salgılamak",
+      "explanation": "Slayt 3: O₂ ve CO₂ değişimi, kan pH'sının düzenlenmesi, fonasyon, silya-mukus ve makrofajlarla savunma, kimyasalları yıkma/oluşturma, pıhtıları yakalama ve eritme, havayı ısıtma ve nemlendirme.",
+      "source": "Slayt 3 · işlevler"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Solunum sistemi yabancı maddeler ve mikroorganizmalara karşı neyle savunma yapar?",
+      "options": [
+        "Silya-mukus ve makrofajlarla",
+        "Yalnızca antikorlarla",
+        "Mast hücreleriyle pıhtı oluşturarak",
+        "Sürfektanı sindirerek"
+      ],
+      "answer": "Silya-mukus ve makrofajlarla",
+      "explanation": "Slayt 3: yabancı maddeler ve mikroorganizmalara karşı savunma (silya-mukus ve makrofajlarla).",
+      "source": "Slayt 3 · işlevler"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Slayta göre solunum sistemini en iyi açıklayacak ifade hangisidir?",
+      "options": [
+        "Akciğer sistemi",
+        "Dolaşım sistemi",
+        "Hücresel solunum",
+        "Sindirim sistemi"
+      ],
+      "answer": "Akciğer sistemi",
+      "explanation": "Slayt 4 (kırmızı): solunum sistemini en iyi açıklayacak ifade 'akciğer sistemidir'; kan ile çevredeki dış sistem arasında gaz değişimini yapan yapıları içerir; dokulardaki hücresel solunumla karıştırılmamalı.",
+      "source": "Slayt 4 · akciğer sistemi"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Hayvanların oksijensiz yaşayabilme süresi için slayttaki ifade hangisidir?",
+      "options": [
+        "Dakikalarla sınırlıdır",
+        "Günlerce sürebilir",
+        "Haftalarca sürebilir",
+        "Saatlerce sürebilir"
+      ],
+      "answer": "Dakikalarla sınırlıdır",
+      "explanation": "Slayt 4 (koyu mavi): 'Hayvanlar için oksijen hayati durumlarını sürdürebilmeleri için gerekli temel yapı taşlarından biridir. Susuz günlerce ve gıdasız haftalarca yaşamlarını sürdürebilirlerken oksijensiz bu süre dakikalarla sınırlıdır.'",
+      "source": "Slayt 4 · oksijen"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Solunum sisteminin iki önemli görevi hangisidir?",
+      "options": [
+        "Oksijenin kana temini ve kandan karbondioksitin uzaklaştırılması",
+        "Ses çıkarma ve pıhtı eritme",
+        "Sürfektan ve histamin üretimi",
+        "Kan pH'sı ve vücut ısısı kontrolü"
+      ],
+      "answer": "Oksijenin kana temini ve kandan karbondioksitin uzaklaştırılması",
+      "explanation": "Slayt 4 (kırmızı/mor): 'Oksijenin kana temini, kandan karbondioksitin uzaklaştırılması solunum sisteminin iki önemli görevidir.'",
+      "source": "Slayt 4 · iki önemli görev"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Slayt 5'e göre solunum sisteminin ikincil derecede önemli görevleri arasında hangisi YOKTUR?",
+      "options": [
+        "Kan şekerinin düzenlenmesi",
+        "Ekstraselüler sıvıda asiditenin düzenlenmesi",
+        "Vücut sıcaklığının kontrolü",
+        "Fazla suyun uzaklaştırılması ve ses üretimine yardım"
+      ],
+      "answer": "Kan şekerinin düzenlenmesi",
+      "explanation": "Slayt 5 (kırmızı): 'Diğer ikincil derecede önemli görevleri arasında vücutta ekstraselüler sıvıda asiditenin düzenlenmesi, vücut sıcaklığının kontrol edilmesi, fazla suyun uzaklaştırılması ve ses üretilmesine yardımcı olunması yer almaktadır.'",
+      "source": "Slayt 5 · ikincil görevler"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Histamin için slayttaki tanıma göre hangisi YANLIŞTIR?",
+      "options": [
+        "Bronşiyal düz kasları genişletir",
+        "Mide sekresyonunu stimüle eder",
+        "Kapiller ve arteriolleri genişletir",
+        "Kan basıncını düşürür"
+      ],
+      "answer": "Bronşiyal düz kasları genişletir",
+      "explanation": "Slayt 5 (mavi): histamin mide sekresyonunu stimüle eden, bronchial düz kasları DARALTAN, kapiller ve arteriolleri genişleten ve dolayısıyla kan basıncını düşüren bir maddedir.",
+      "source": "Slayt 5 · histamin"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Kallikrein'in rolü nedir?",
+      "options": [
+        "Kininojenin proteolizle bradikinine dönüşümünde rol oynar",
+        "Angiotensin I'i angiotensin II'ye çevirir",
+        "Sürfektan sentezler",
+        "Hb'ye O₂ bağlar"
+      ],
+      "answer": "Kininojenin proteolizle bradikinine dönüşümünde rol oynar",
+      "explanation": "Slayt 5 (mavi): Kallikrein, plazmada, dokularda, pankreatik sıvıda bulunan kininojenin proteolizis yoluyla bradikinine dönüşümünde rol oynar; visseral düz kasları stimüle eder, damar düz kaslarını genişletir.",
+      "source": "Slayt 5 · kallikrein"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Akciğerin kanda inaktif olan hangi maddeyi aktif forma çevirdiği slaytta belirtilmiştir?",
+      "options": [
+        "Angiotensin I'i angiotensin II'ye",
+        "Pepsinojeni pepsine",
+        "Tripsinojeni tripsine",
+        "Fibrinojeni fibrine"
+      ],
+      "answer": "Angiotensin I'i angiotensin II'ye",
+      "explanation": "Slayt 5: 'Kanda inaktif olan Angiotensin I'i Angiotensin II'ye çevirir.'",
+      "source": "Slayt 5 · angiotensin"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Akciğer kapillerlerindeki mast hücrelerinin pıhtılara karşı rolü nedir?",
+      "options": [
+        "Salgıladıkları heparin ve histamin pıhtıların büyümesini önler",
+        "Pıhtı oluşumunu hızlandırırlar",
+        "Pıhtıları fagosite ederler",
+        "Sürfektan salgılarlar"
+      ],
+      "answer": "Salgıladıkları heparin ve histamin pıhtıların büyümesini önler",
+      "explanation": "Slayt 5 (mavi): mast hücreleri akciğer kapillerlerini çevreleyen dokuda bol bulunur; salınan bol heparin ve histamin pıhtıların büyümesini önler; eritilmezse pulmoner arter embolizmi şekillenebilir.",
+      "source": "Slayt 5 · mast hücreleri"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Havanın akciğerlere giriş ve çıkışını sağlayan pasajlar arasında hangisi YOKTUR?",
+      "options": [
+        "Özefagus",
+        "Nazal boşluk",
+        "Larenks (gırtlak)",
+        "Trachea (soluk borusu)"
+      ],
+      "answer": "Özefagus",
+      "explanation": "Slayt 6 (koyu mavi): solunum sistemi havanın akciğerlere giriş ve çıkışını sağlayan pasajları bulundurur. Bunlar; burun, nazal boşluk (yeşil), farenks (yutak), larenks (gırtlak), trachea (soluk borusu).",
+      "source": "Slayt 6 · pasajlar"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Burnun yapısı için atta ve domuzda hangisi doğrudur?",
+      "options": [
+        "Atta yumuşak ve genişleyebilir, domuzda sert ve bükülmez",
+        "Atta sert, domuzda yumuşak",
+        "İkisinde de sert",
+        "İkisinde de yumuşak ve genişleyebilir"
+      ],
+      "answer": "Atta yumuşak ve genişleyebilir, domuzda sert ve bükülmez",
+      "explanation": "Slayt 7 (kırmızı 'Burun'): burun hayvanlara göre farklı yapıdadır; atta yumuşak ve kolaylıkla açılabilme, genişleyebilme özelliğindeyken domuzda sert, bükülmez bir yapıdadır.",
+      "source": "Slayt 7 · burun"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Burun deliğinde yağ bezi bulunmayan hayvanlar hangileridir?",
+      "options": [
+        "Sığır, koyun ve domuz",
+        "At ve köpek",
+        "Kedi ve köpek",
+        "At, sığır ve koyun"
+      ],
+      "answer": "Sığır, koyun ve domuz",
+      "explanation": "Slayt 10: burun deliği (nostril) tüylerle kaplıdır, yağ bezi ve başka salgı bezleri bulunur; sığır, koyun ve domuzun burunlarında yağ bezi bulunmasa da diğer birçok salgı bezi bulunur.",
+      "source": "Slayt 10 · nostril"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Genişleyebilir burun deliklerinin ata avantaj sağlamasının nedeni nedir?",
+      "options": [
+        "Atlar iyi koşar ve açık ağızla nefes almaları karakteristik değildir",
+        "Atlar ağızdan solur",
+        "Atlarda nazal boşluk yoktur",
+        "Atların akciğerleri küçüktür"
+      ],
+      "answer": "Atlar iyi koşar ve açık ağızla nefes almaları karakteristik değildir",
+      "explanation": "Slayt 10: havaya çok ihtiyaç duyulan koşuda ve ağızdan solunmadığında nostril dilatasyonu avantajlıdır; atlar iyi koşan hayvanlardır ve açık ağızla nefes alma karakteristik değildir.",
+      "source": "Slayt 10 · nostril"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Konkaların işlevleri arasında hangisi slaytta YOKTUR?",
+      "options": [
+        "Ses üretmek",
+        "Alınan havayı ısıtmak",
+        "Alınan havayı nemlendirmek",
+        "Beyne giden kanı serinletmek"
+      ],
+      "answer": "Ses üretmek",
+      "explanation": "Slayt 11 (kırmızı 'Nazal Boşluk'): konkaların mukozaları iyi damarlanmıştır, alınan havanın ısınma ve nemlenmesine hizmet eder; bir diğer önemli fonksiyonu beyne giden kanı serinletmektir.",
+      "source": "Slayt 11 · nazal boşluk"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Nazal boşluklar birbirinden ve ağızdan neyle ayrılır?",
+      "options": [
+        "Birbirinden nazal septum, ağızdan sert ve yumuşak damakla",
+        "Birbirinden konka, ağızdan dil ile",
+        "Birbirinden larenks, ağızdan farenks ile",
+        "Birbirinden östaki borusu, ağızdan epiglottis ile"
+      ],
+      "answer": "Birbirinden nazal septum, ağızdan sert ve yumuşak damakla",
+      "explanation": "Slayt 11: nazal boşluklar nazal septum ile birbirinden, sert ve yumuşak damaklarla ağızdan ayrılmaktadır; her biri mukozalı konka içerir.",
+      "source": "Slayt 11 · nazal boşluk"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Hava ve besin için ortak koridor olan yapı hangisidir?",
+      "options": [
+        "Farenks",
+        "Larenks",
+        "Trakea",
+        "Özefagus"
+      ],
+      "answer": "Farenks",
+      "explanation": "Slayt 12 (kırmızı 'Farenks'): nazal boşlukların kaudalindedir; hava ve besin için ortak bir koridordur.",
+      "source": "Slayt 12 · farenks"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Farenkse açılan yollar arasında hangisi YOKTUR?",
+      "options": [
+        "Trakea",
+        "İki östaki borusu",
+        "İki posterior burun deliği",
+        "Ağız (oral boşluk) ve özefagus"
+      ],
+      "answer": "Trakea",
+      "explanation": "Slayt 12: farenkse açılan yollar; iki posterior burun deliği, iki östaki borusu, ağız (oral boşluk), gırtlak ve özefagustur.",
+      "source": "Slayt 12 · farenks"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Kuşlarda fonasyon organı hangisidir ve nerededir?",
+      "options": [
+        "Syrinx; trakeanın bronşlara bölündüğü yerde",
+        "Larenks; farenksin hemen arkasında",
+        "Syrinx; nazal boşlukta",
+        "Epiglottis; özefagus girişinde"
+      ],
+      "answer": "Syrinx; trakeanın bronşlara bölündüğü yerde",
+      "explanation": "Slayt 13 (kırmızı 'Larenks'): memelilerde ses organı larenks; kuşlarda fonasyon organı sirinks (syrinx) denen göğüs gırtlağıdır, trakeanın bronşları şekillendirmek için bölündüğü yerde bulunur.",
+      "source": "Slayt 13 · larenks"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Trakea duvarındaki kıkırdaksı halkaların işlevi nedir?",
+      "options": [
+        "Trakeal hava yolunun kollapsını engellemek",
+        "Ses üretmek",
+        "Havayı ısıtmak",
+        "Gaz difüzyonu yapmak"
+      ],
+      "answer": "Trakeal hava yolunun kollapsını engellemek",
+      "explanation": "Slayt 14 (kırmızı 'Trakea'): havayı akciğerlere götüren başlıca geçit yolu; duvarı trakeal havayolunun kollapsını engellemek için kıkırdaksı halkalar içerir.",
+      "source": "Slayt 14 · trakea"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Trakeanın alveollere kadar alt dallarının sırası hangisidir?",
+      "options": [
+        "Bronşlar → bronşioller → terminal bronşlar → respiratuvar bronşioller → alveoler kanal → alveoler kese ve alveoller",
+        "Bronşioller → bronşlar → alveoler kanal → terminal bronşlar → alveoller",
+        "Bronşlar → alveoler kanal → bronşioller → alveoller",
+        "Respiratuvar bronşioller → bronşlar → terminal bronşlar → alveoller"
+      ],
+      "answer": "Bronşlar → bronşioller → terminal bronşlar → respiratuvar bronşioller → alveoler kanal → alveoler kese ve alveoller",
+      "explanation": "Slayt 14: en büyükten en küçüğe 1) bronşlar, 2) bronşioller, 3) terminal bronşlar, 4) respiratuvar bronşioller, 5) alveoler kanal, 6) alveoler kese ve alveoller.",
+      "source": "Slayt 14 · trakea"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Slayt 15 tablosuna göre alveoller kaçıncı dallanma (bölüm) düzeyindedir ve çapları ne kadardır?",
+      "options": [
+        "24. bölüm; 0,3 mm",
+        "0. bölüm; 15–22 mm",
+        "1. bölüm; 10–15 mm",
+        "12–23. bölüm; 0,5–1 mm"
+      ],
+      "answer": "24. bölüm; 0,3 mm",
+      "explanation": "Slayt 15 tablosu: trake 0 (15–22 mm), primer bronkuslar 1 (10–15 mm), daha küçük dallar 2–11 (1–10 mm), bronşioller 12–23 (0,5–1 mm), alveoller 24 (0,3 mm).",
+      "source": "Slayt 15 · solunum yolları tablosu"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Slayt 15 tablosunda 'değiş-tokuş yüzeyi' olarak gösterilen bölge hangisidir?",
+      "options": [
+        "Alveoller",
+        "Trake",
+        "Primer bronkuslar",
+        "Daha küçük dallar"
+      ],
+      "answer": "Alveoller",
+      "explanation": "Slayt 15: trakeden bronşiollere kadar 'iletim sistemi', alveoller 'değiş-tokuş yüzeyi'; enine kesit alanı alveollerde >1×10⁶ cm².",
+      "source": "Slayt 15 · solunum yolları tablosu"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Hava ile kan arasındaki gaz difüzyonunun başlıca yeri hangisidir?",
+      "options": [
+        "Pulmoner alveoller",
+        "Trakea",
+        "Bronşlar",
+        "Nazal boşluk"
+      ],
+      "answer": "Pulmoner alveoller",
+      "explanation": "Slayt 16 (kırmızı 'Pulmoner Alveoller'): hava ve kan arasında gaz difüzyonunun olduğu başlıca yerlerdir; difüzyon aralığı alveoler seviyede minimaldir.",
+      "source": "Slayt 16 · alveoller"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Alveolde venöz kanın rengi neden değişir?",
+      "options": [
+        "Koyu mor venöz kan, yeni O₂ ile Hb'nin doymasıyla parlak kırmızı arteriyel kana dönüşür",
+        "Parlak kırmızı kan CO₂ ile koyulaşır",
+        "Kan sürfektanla karışır",
+        "Hb parçalanır"
+      ],
+      "answer": "Koyu mor venöz kan, yeni O₂ ile Hb'nin doymasıyla parlak kırmızı arteriyel kana dönüşür",
+      "explanation": "Slayt 16: 'Venöz kanın koyu mor rengi (mor), alveollerden difüze olan yeni O2 ile Hb'nin doygunluğu sonucu parlak kırmızı arteriyel kana (kırmızı) dönüşür.'",
+      "source": "Slayt 16 · alveoller"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Alveollerde arteriyel hale gelen kan kalbe hangi yolla döner?",
+      "options": [
+        "Pulmoner venlerle sol atriyuma",
+        "Pulmoner arterle sağ ventriküle",
+        "Vena cava ile sağ atriyuma",
+        "Aorta ile sol ventriküle"
+      ],
+      "answer": "Pulmoner venlerle sol atriyuma",
+      "explanation": "Slayt 16: pulmoner arterden gelen venöz kan arteriyel kan haline gelir ve pulmoner venlerle yeniden sol atriyuma döner.",
+      "source": "Slayt 16 · alveoller"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Akciğerlerin toraks içinde neredeyse sürtünmesiz hareket etmesini sağlayan yapı hangisidir?",
+      "options": [
+        "Plevra (düz seröz membran)",
+        "Diyafram",
+        "Kıkırdak halkalar",
+        "Sürfektan"
+      ],
+      "answer": "Plevra (düz seröz membran)",
+      "explanation": "Slayt 19 (kırmızı 'Akciğerler ve Plevra'): akciğerler solunum sisteminin asıl organıdır; plevra sayesinde toraks içinde hemen hemen sürtünmesiz harekete sahiptir.",
+      "source": "Slayt 19 · akciğerler ve plevra"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Solunum",
+      "back": "O₂'yi elde etme ve kullanma + CO₂'yi elimine etme; atık CO₂ ve H₂O",
+      "source": "Slayt 2"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Solunum sisteminin iki önemli görevi",
+      "back": "Kana O₂ temini · kandan CO₂ uzaklaştırılması",
+      "source": "Slayt 4"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Oksijensiz yaşam süresi",
+      "back": "Dakikalarla sınırlı (susuz günler, gıdasız haftalar)",
+      "source": "Slayt 4"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Histamin",
+      "back": "Mide sekresyonu ↑, bronş düz kası daralır, kapiller-arteriol genişler, kan basıncı ↓",
+      "source": "Slayt 5"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Akciğer ve angiotensin",
+      "back": "Angiotensin I → angiotensin II",
+      "source": "Slayt 5"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "At ↔ domuz burnu",
+      "back": "At: yumuşak, genişleyebilir · domuz: sert, bükülmez",
+      "source": "Slayt 7"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Konkalar",
+      "back": "Havayı ısıtır ve nemlendirir; beyne giden kanı serinletir",
+      "source": "Slayt 11"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Farenks",
+      "back": "Hava ve besin için ortak koridor; 2 östaki borusu açılır",
+      "source": "Slayt 12"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Syrinx",
+      "back": "Kuşlarda fonasyon organı; trakeanın bronşlara ayrıldığı yer",
+      "source": "Slayt 13"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Alveoller (Slayt 15)",
+      "back": "24. dallanma, 0,3 mm; değiş-tokuş yüzeyi",
+      "source": "Slayt 15"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Venöz → arteriyel kan",
+      "back": "Koyu mor → parlak kırmızı (Hb'nin O₂ ile doyması)",
+      "source": "Slayt 16"
+    }
+  ]
+}

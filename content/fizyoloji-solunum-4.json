@@ -1,0 +1,512 @@
+{
+  "name": "Solunum 4 · Gazların difüzyonu ve taşınması",
+  "lesson": [
+    {
+      "title": "Solunum gazlarının difüzyonu",
+      "body": "- Solunum gazları dokulara hızla difüze olur. **CO₂ membranlardan O₂'nin yaklaşık 20 katı daha hızlı difüze olur** (yüksek lipit çözünürlüğü).\n- **Difüzyon mesafesi artarsa** (örn. **pulmoner ödem**) difüzyon oranı düşer → **hipoksemi**; kompansasyon için **ventilasyon çabası artar**.\n- **Daha kalın membran** O₂ difüzyonunu bozar → düşük arteriyel PO₂ ve **hipoksi**.\n- Ventilasyonla O₂ alveollere getirilir, CO₂ dışarı taşınır.\n- O₂ dokuda sürekli tüketildiği için alveol → venöz kan ve arteriyel kan → doku yönünde basınç farkı oluşur.\n- CO₂ dokuda sürekli üretildiği için doku → kan → alveol yönünde basınç farkı oluşur.\n\n### Kısmi basınçlar (Slayt 58, insan, mmHg)\n| Gaz | Venöz kan | Alveoler hava | Arteriyel kan | Dokular |\n|---|---|---|---|---|\n| **Oksijen** | **40** | 99 | **100** | **30 ya da daha az** |\n| **Karbondioksit** | **45** | 40 | **40** | **50 ya da fazla** |\n| Azot | 569 | 574 | 569 | 569 |\n| Su buharı | 47 | 47 | 47 | 47 |\n| Toplam | 701 | 760 | 756 | 896 |\n\n- Slayt 59 şeması: pulmoner kapillere gelen kan PO₂ 40 / PCO₂ 45, çıkan kan PO₂ 100 / PCO₂ 40; doku hücresi PCO₂ 50, PO₂ < 30.\n- Alveoler PO₂ Slayt 58'de **99**, Slayt 59'da **104** yazıyor; bu değer sorulmuyor.",
+      "source": "Slayt 57–59"
+    },
+    {
+      "title": "Oksijenin taşınması",
+      "body": "- Normalde arteriyel kanın **her dl'sinde ~20 ml O₂** var.\n- Mitokondriler dokulara gelen O₂'nin **~%25'ini** kullanır = **kullanım katsayısı**; kalanı yoğun aktivite için **rezerv**.\n- O₂'nin kana girişi: **interstitiyel sıvı (1) → plazma (2) → eritrosit sıvısı (3) → Hb ile kombinasyon (4)**. Hücrelere verilişi tersi: 4 → 3 → 2 → 1.\n- O₂ kanda **çok az çözünür**; yalnız çözünmüş taşınsaydı **~60 kat daha fazla kan** gerekirdi. Taşıma **eritrositlerdeki Hb**'ye bağlıdır.\n\n### O₂-Hb dissosiyasyon eğrisi\n- **PO₂ 100 mmHg** (arteriyel kan): Hb **neredeyse %100** doygun (Slayt 62: ~%97,5).\n- **PO₂ ~40 mmHg** (venöz kan): Hb hâlâ büyük oranda doygun; aradaki fark (~%25) **kullanım faktörü**dür.\n- Slayt 62–63, Hb yoğunluğunun etkisi:\n\n| | **Hb 15 g/dl** | **Hb 7,5 g/dl (anemi)** |\n|---|---|---|\n| PO₂ 100 mmHg'de bağlanan O₂ | 19,6 ml/100 ml | 9,8 ml/100 ml |\n| PO₂ 40 mmHg'de taşınan O₂ | 14,5 ml | 7,25 ml |\n| Arterden vene bırakılan O₂ | **hacimce %5** | **hacimce %2,5** |\n\n- **Anemik** (7,5 g/dl) hayvanda %5 O₂ bırakabilmek için kan PO₂'si **~25 mmHg**'ye inmelidir.\n- **P50** = Hb'nin **%50** doygun olduğu PO₂; bu eğri için **~25 mmHg**, **insanda 26–27 mmHg**.\n\n### Eğrinin kayması\n| Kayma | Hb'nin O₂ afinitesi | Sonuç |\n|---|---|---|\n| **Sağa** | **Azalır** | PO₂'deki her birim düşüşte **daha fazla O₂ bırakılır** |\n| **Sola** | **Artar** | Daha az O₂ bırakılır |\n\n- **H⁺ ve CO₂ artışı eğriyi sağa kaydırır** → doku kapillerlerinde dokulara daha çok O₂ verilir.\n- **Bohr etkisi:** CO₂ ve H⁺'nın Hb'nin O₂ alma ya da bırakma kapasitesine etkisi.\n- Kaymaya yol açan diğer faktörler: **kan ısısı** ve eritrositteki **2,3-DPG (2,3-difosfogliserat)**.\n- **Hipertermi**de ısı artışı eğriyi sağa kaydırır → dokulara daha çok O₂.",
+      "source": "Slayt 60–65"
+    },
+    {
+      "title": "CO₂ taşınması",
+      "body": "- CO₂ suda O₂'den **~22 kat daha fazla çözünür**. **Difüzyon katsayısı O₂'nin ~20 katı**; hücre membranlarından kolayca difüze olur.\n- Çözünmüş CO₂ üretileni taşımaya yetmez → plazmada ve eritrositlerde ek reaksiyonlar.\n- Difüzyon yönü (kısmi basınç gradyanı): **hücre → hücrelerarası sıvı → plazma → alyuvar**. Akciğerde tersi: alyuvar → plazma → alveol.\n\n| Taşınma şekli | Pay ve özellik |\n|---|---|\n| **Bikarbonat (HCO₃⁻)** — hidrasyon reaksiyonu | **~%80**: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ |\n| Plazmadaki hidrasyon | **~%10**; plazmada denge **sola** (CO₂, H₂CO₃'ten **1000 kat** fazla) |\n| **Karbamino** bileşikleri | Plazma proteinlerinin terminal amino gruplarıyla; az serbest amino grubu olduğu için **ciddi miktar taşınamaz**; Hb ile de karbamino oluşur |\n| Çözünmüş CO₂ | Taşınan miktar üretileni karşılamaz |\n\n- Hidrasyon **karbonik anhidraz** enzimi sayesinde **eritrositlerde** olur. H⁺ kimyasal olarak **tamponlanır**, **HCO₃⁻ eritrosit dışına difüze** olur.\n- **Venöz kanın pH'sı arteriyel kandan düşük**, **HCO₃⁻ konsantrasyonu daha yüksektir**.\n- **Hb azlığına bağlı anemilerde**, özellikle egzersizle artan H⁺ tamponlanamaz → **asidemi**.\n- Slayt 70 şeması: alyuvarda CO₂ + H₂O → (karbonik anhidraz) H₂CO₃ → H⁺ + HCO₃⁻; HCO₃⁻ plazmaya çıkarken **Cl⁻ alyuvara girer**; H⁺ Hb tarafından tamponlanır; HbO₂ Hb'ye indirgenirken O₂ dokuya gider; Hb ile karbamino şekillenir.\n\n### Dokularda ve akciğerlerde (Slayt 72)\n- **Dokuda:** CO₂ + H₂O → H₂CO₃ → HCO₃⁻ + H⁺; oksijeni dokuya veren **Hb hidrojeni bağlar**: HbO₂ + H⁺ → H.Hb + O₂.\n- **Akciğerde:** **Hb oksijeni bağlar, H⁺'i bırakır**: H.Hb + O₂ → HbO₂ + H⁺; H⁺ bikarbonatla birleşir (HCO₃⁻ + H⁺ → H₂CO₃); karbonik asit **CO₂ ve H₂O**'ya ayrılır.",
+      "source": "Slayt 66–72"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "CO₂'nin membranlardan difüzyonu O₂'ye göre nasıldır?",
+      "options": [
+        "Yaklaşık 20 kat daha hızlıdır (yüksek lipit çözünürlüğü)",
+        "Yaklaşık 20 kat daha yavaştır",
+        "Aynı hızdadır",
+        "2 kat daha yavaştır"
+      ],
+      "answer": "Yaklaşık 20 kat daha hızlıdır (yüksek lipit çözünürlüğü)",
+      "explanation": "Slayt 57 (kırmızı): 'CO2 membranlardan O2'nin yaklaşık 20 katı daha hızlı difüze olmaktadır (yüksek lipit çözünürlüğü)'. Slayt 66: CO₂'nin difüzyon katsayısı O₂'nin yaklaşık 20 katı.",
+      "source": "Slayt 57, 66 · difüzyon"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Pulmoner ödemde olduğu gibi difüzyon mesafesi arttığında ne olur?",
+      "options": [
+        "Difüzyon oranı düşer; hipoksemiyi kompanse etmek için ventilasyon çabası artar",
+        "Difüzyon oranı artar",
+        "Ventilasyon azalır",
+        "Arteriyel PO₂ yükselir"
+      ],
+      "answer": "Difüzyon oranı düşer; hipoksemiyi kompanse etmek için ventilasyon çabası artar",
+      "explanation": "Slayt 57: pulmoner ödemde difüzyon mesafesi artarsa difüzyon oranı düşer; gelişen hipoksemiyi kompanse etmek için daha fazla ventilasyon çabası gözlenir; daha kalın membran düşük arteriyel PO₂ ve hipoksiyle sonuçlanır.",
+      "source": "Slayt 57 · difüzyon mesafesi"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Slayt 58 tablosuna göre venöz kanın O₂ ve CO₂ kısmi basınçları (mmHg) hangisidir?",
+      "options": [
+        "O₂ 40, CO₂ 45",
+        "O₂ 100, CO₂ 40",
+        "O₂ 30, CO₂ 50",
+        "O₂ 99, CO₂ 40"
+      ],
+      "answer": "O₂ 40, CO₂ 45",
+      "explanation": "Slayt 58 (insan, mmHg): venöz kan O₂ 40, CO₂ 45; arteriyel kan O₂ 100, CO₂ 40; dokular O₂ 30 ya da daha az, CO₂ 50 ya da fazla.",
+      "source": "Slayt 58 · kısmi basınç tablosu"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Slayt 58'e göre dokulardaki kısmi basınçlar hangisidir?",
+      "options": [
+        "O₂ 30 ya da daha az, CO₂ 50 ya da fazla",
+        "O₂ 100, CO₂ 40",
+        "O₂ 40, CO₂ 45",
+        "O₂ 569, CO₂ 47"
+      ],
+      "answer": "O₂ 30 ya da daha az, CO₂ 50 ya da fazla",
+      "explanation": "Slayt 58: dokular O₂ 30 veya daha az, CO₂ 50 veya fazla; Slayt 59 şemasında doku hücresi PCO₂ = 50, PO₂ < 30.",
+      "source": "Slayt 58, 59 · dokular"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Slayt 58 tablosunda tüm bölmelerde aynı olan kısmi basınç hangisidir?",
+      "options": [
+        "Su buharı (47 mmHg)",
+        "Oksijen",
+        "Karbondioksit",
+        "Azot"
+      ],
+      "answer": "Su buharı (47 mmHg)",
+      "explanation": "Slayt 58: su buharı venöz kan, alveoler hava, arteriyel kan ve dokularda 47 mmHg; azot 569/574/569/569.",
+      "source": "Slayt 58 · kısmi basınç tablosu"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "O₂'nin alveolden venöz kana ve arteriyel kandan dokulara difüzyonunu sağlayan nedir?",
+      "options": [
+        "O₂'nin dokularda sürekli tüketilmesinin oluşturduğu basınç farkı",
+        "CO₂'nin O₂'yi itmesi",
+        "Hb'nin aktif pompası",
+        "Sürfektan"
+      ],
+      "answer": "O₂'nin dokularda sürekli tüketilmesinin oluşturduğu basınç farkı",
+      "explanation": "Slayt 58: O₂'nin dokularda sürekli tüketiliyor olması alveolden venöz kana ve arteriyel kandan dokulara difüzyonu için basınç farkı oluşturur; CO₂ de dokularda sürekli üretildiği için ters yönde basınç farkı oluşur.",
+      "source": "Slayt 58 · basınç farkı"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Normalde arteriyel kanın her dl'sinde ne kadar O₂ bulunur ve dokular bunun ne kadarını kullanır?",
+      "options": [
+        "~20 ml; ~%25'i kullanılır (kullanım katsayısı)",
+        "~5 ml; ~%75'i kullanılır",
+        "~20 ml; tamamı kullanılır",
+        "~40 ml; ~%10'u kullanılır"
+      ],
+      "answer": "~20 ml; ~%25'i kullanılır (kullanım katsayısı)",
+      "explanation": "Slayt 60 (kırmızı 'OKSİJENİN TAŞINMASI'): arteriyel kanın her dl'sinde yaklaşık 20 ml O₂ vardır; mitokondri yaklaşık %25'ini tüketir (kullanım katsayısı); kalanı rezervdir.",
+      "source": "Slayt 60 · oksijenin taşınması"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Oksijenin kana alınma sırası hangisidir?",
+      "options": [
+        "İnterstitiyel sıvı → plazma → eritrosit sıvısı → Hb ile kombinasyon",
+        "Hb → eritrosit sıvısı → plazma → interstitiyel sıvı",
+        "Plazma → interstitiyel sıvı → Hb → eritrosit",
+        "Eritrosit → Hb → plazma → interstitiyel sıvı"
+      ],
+      "answer": "İnterstitiyel sıvı → plazma → eritrosit sıvısı → Hb ile kombinasyon",
+      "explanation": "Slayt 60: oksijenin taşınması interstitiyel sıvı (1), plazma (2), eritrosit sıvısı (3) ve sonunda Hb ile kombinasyon (4); hücrelere verilirken sıra tersine döner (4 → 1).",
+      "source": "Slayt 60 · oksijenin taşınması"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "O₂ yalnız kanda çözünmüş olarak taşınsaydı ne olurdu?",
+      "options": [
+        "Aynı O₂'yi taşımak için yaklaşık 60 kat daha fazla kan gerekirdi",
+        "Taşıma iki kat hızlanırdı",
+        "Hiçbir fark olmazdı",
+        "CO₂ taşınamazdı"
+      ],
+      "answer": "Aynı O₂'yi taşımak için yaklaşık 60 kat daha fazla kan gerekirdi",
+      "explanation": "Slayt 61 (kırmızı 'O2-Hb Dissosiyasyon Eğrisi'): oksijen kanda çok az çözünür; yalnız çözeltide bulunsaydı mevcut O₂'yi taşımak için yaklaşık 60 kat daha fazla kana ihtiyaç duyulurdu; taşıma eritrositlerdeki Hb'ye bağlıdır.",
+      "source": "Slayt 61 · O₂-Hb eğrisi"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Kanın PO₂'si 100 mmHg olduğunda Hb'nin doygunluğu için hangisi doğrudur?",
+      "options": [
+        "Neredeyse %100 doygundur; bu arteriyel kanın normal PO₂'sidir",
+        "%50 doygundur",
+        "%25 doygundur",
+        "Hiç doygun değildir"
+      ],
+      "answer": "Neredeyse %100 doygundur; bu arteriyel kanın normal PO₂'sidir",
+      "explanation": "Slayt 61: kanın PO₂'si 100 mmHg olduğunda Hb neredeyse %100 doygundur; bu arteriyel kanın normal PO₂'sidir (Slayt 62: ~%97,5).",
+      "source": "Slayt 61, 62 · doygunluk"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Slayt 62'ye göre Hb 15 g/dl ve PO₂ 100 mmHg iken 100 ml kan ne kadar O₂ bağlar?",
+      "options": [
+        "~19,6 ml",
+        "~9,8 ml",
+        "~14,5 ml",
+        "~7,25 ml"
+      ],
+      "answer": "~19,6 ml",
+      "explanation": "Slayt 62: PO₂ 100 mmHg'de Hb 15 g/dl iken her 100 ml ~19,6 ml O₂ bağlar; 7,5 g/dl iken ~9,8 ml.",
+      "source": "Slayt 62 · Hb yoğunluğu"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Hb yoğunluğu 15 g/dl iken arterden vene geçişte bırakılan O₂ hacmi ne kadardır?",
+      "options": [
+        "Hacimce %5",
+        "Hacimce %2,5",
+        "Hacimce %25",
+        "Hacimce %50"
+      ],
+      "answer": "Hacimce %5",
+      "explanation": "Slayt 63: PO₂ 100'den 40 mmHg'ye inerken Hb 15 g/dl'de O₂'nin hacimce %5'i bırakılır; 7,5 g/dl'de %2,5.",
+      "source": "Slayt 63 · O₂ bırakma"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Anemik (7,5 g/dl Hb) bir hayvanda hacimce %5 O₂ bırakabilmek için kan PO₂'si kaça inmelidir?",
+      "options": [
+        "Yaklaşık 25 mmHg",
+        "Yaklaşık 100 mmHg",
+        "Yaklaşık 60 mmHg",
+        "Yaklaşık 5 mmHg"
+      ],
+      "answer": "Yaklaşık 25 mmHg",
+      "explanation": "Slayt 63: hayvan anemik (7,5 g/dl) olduğunda hacimce %5 oksijen bırakılabilmesi için kanda PO₂'nin yaklaşık 25 mmHg düzeyine indirilmesi gerekir.",
+      "source": "Slayt 63 · anemi"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "P50 nedir ve insandaki değeri kaçtır?",
+      "options": [
+        "Hb'nin %50 doygun olduğu PO₂; insanda 26 veya 27 mmHg",
+        "Hb'nin %100 doygun olduğu PO₂; insanda 100 mmHg",
+        "Arteriyel PCO₂; insanda 40 mmHg",
+        "Kullanım katsayısı; insanda %25"
+      ],
+      "answer": "Hb'nin %50 doygun olduğu PO₂; insanda 26 veya 27 mmHg",
+      "explanation": "Slayt 63: bu eğri için P50 yaklaşık 25 mmHg; P50 Hb'nin O₂ ile %50 doygunluğunu gösterir; (koyu mavi) 'İnsan için bu değer 26 veya 27 mmHg'dır.'",
+      "source": "Slayt 63 · P50"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "O₂-Hb dissosiyasyon eğrisi sağa kaydığında ne olur?",
+      "options": [
+        "Hb'nin O₂ afinitesi azalır; PO₂'deki her birim düşüşte daha fazla O₂ bırakılır",
+        "Afinite artar; daha az O₂ bırakılır",
+        "Hb O₂ bağlayamaz",
+        "Eğri değişmez"
+      ],
+      "answer": "Hb'nin O₂ afinitesi azalır; PO₂'deki her birim düşüşte daha fazla O₂ bırakılır",
+      "explanation": "Slayt 64: eğri sağa kaydığında Hb'nin O₂'ye afinitesi azalır ve daha fazla O₂ bırakılır; sola kayma afinitenin arttığını gösterir ve daha az O₂ bırakılır.",
+      "source": "Slayt 64 · eğri kayması"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "O₂-Hb eğrisini sağa kaydıran faktörler arasında hangisi YOKTUR?",
+      "options": [
+        "Kan ısısının düşmesi",
+        "H⁺ artışı",
+        "CO₂ artışı",
+        "2,3-DPG artışı"
+      ],
+      "answer": "Kan ısısının düşmesi",
+      "explanation": "Slayt 64–65: H⁺ ve CO₂ artışları eğrinin sağa kaymasına neden olur; diğer faktörler kanın ısısı ve alyuvarlardaki 2,3-DPG yoğunluğudur; hipertermide ısı artışı eğriyi sağa kaydırır.",
+      "source": "Slayt 64, 65 · eğri kayması"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Bohr etkisi nedir?",
+      "options": [
+        "CO₂ ve H⁺ iyonlarının Hb'nin O₂ alma ya da bırakma kapasitesi üzerine etkisi",
+        "CO₂'nin suda çözünmesi",
+        "Sürfektanın yüzey gerilimini düşürmesi",
+        "Cl⁻'nin eritrosite girmesi"
+      ],
+      "answer": "CO₂ ve H⁺ iyonlarının Hb'nin O₂ alma ya da bırakma kapasitesi üzerine etkisi",
+      "explanation": "Slayt 65 (kırmızı 'BOHR ETKİSİ'): CO₂ ve H⁺ iyonlarının hemoglobinin O₂ alma ya da bırakma kapasitesi üzerine etkisine denir.",
+      "source": "Slayt 65 · Bohr etkisi"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Hipertermide dokulara daha fazla O₂ bırakılmasının nedeni nedir?",
+      "options": [
+        "Kan ısısındaki artış eğriyi sağa kaydırır",
+        "Kan ısısı eğriyi sola kaydırır",
+        "Hb miktarı artar",
+        "PO₂ yükselir"
+      ],
+      "answer": "Kan ısısındaki artış eğriyi sağa kaydırır",
+      "explanation": "Slayt 65: hipertermide çok fazla O₂'ye ihtiyaç duyulur; kan ısısındaki artışlar eğrinin sağa kaymasına sebep olduğu için dokulara daha fazla O₂ bırakılır.",
+      "source": "Slayt 65 · hipertermi"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "CO₂'nin sudaki çözünürlüğü O₂'ye göre ne kadardır?",
+      "options": [
+        "Yaklaşık 22 kat daha fazla",
+        "Yaklaşık 22 kat daha az",
+        "Aynı",
+        "Yaklaşık 2 kat daha fazla"
+      ],
+      "answer": "Yaklaşık 22 kat daha fazla",
+      "explanation": "Slayt 66 (kırmızı 'CO2 TAŞINMASI'): karbondioksit su içerisinde oksijenden yaklaşık 22 kat daha fazla çözünür; difüzyon katsayısı O₂'nin yaklaşık 20 katı.",
+      "source": "Slayt 66 · CO₂ taşınması"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Dokularda CO₂'nin difüzyon yönü hangisidir?",
+      "options": [
+        "Hücre → hücrelerarası sıvı → plazma → alyuvar",
+        "Alyuvar → plazma → hücrelerarası sıvı → hücre",
+        "Plazma → hücre → alyuvar",
+        "Alveol → plazma → hücre"
+      ],
+      "answer": "Hücre → hücrelerarası sıvı → plazma → alyuvar",
+      "explanation": "Slayt 67: kısmi basınç gradyanından dolayı CO₂ üretim yerinden hücrelerarası sıvıya, oradan plazmaya ve plazmadan alyuvarlara difüze olur; alveolde ise plazmadan alveollere, alyuvardan plazmaya.",
+      "source": "Slayt 67 · CO₂ difüzyonu"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "CO₂'nin en büyük kısmı (~%80) hangi şekilde taşınır?",
+      "options": [
+        "Hidrasyon reaksiyonu sonucu bikarbonat (HCO₃⁻)",
+        "Çözünmüş CO₂",
+        "Karbamino bileşikleri",
+        "Plazmadaki H₂CO₃"
+      ],
+      "answer": "Hidrasyon reaksiyonu sonucu bikarbonat (HCO₃⁻)",
+      "explanation": "Slayt 68 (kırmızı 'CO2 TAŞINMASI'): CO₂ taşınmasının yaklaşık %80'i hidrasyon reaksiyonu sonucu bikarbonat (HCO₃⁻) şeklindedir: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻.",
+      "source": "Slayt 68 · bikarbonat"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Hidrasyon reaksiyonunu hızlandıran enzim ve yeri hangisidir?",
+      "options": [
+        "Karbonik anhidraz; eritrositlerde",
+        "Karbonik anhidraz; plazmada",
+        "Lipaz; alveollerde",
+        "Katalaz; trombositlerde"
+      ],
+      "answer": "Karbonik anhidraz; eritrositlerde",
+      "explanation": "Slayt 69 (sarı): hidrojen reaksiyonu 'Karbonik Anhidraz enzimi sayesinde eritrositlerde şekillenmektedir'; H⁺ tamponlanır, HCO₃⁻ eritrosit dışına difüze olur.",
+      "source": "Slayt 69 · karbonik anhidraz"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Venöz kan arteriyel kana göre nasıldır?",
+      "options": [
+        "pH'sı daha düşük, HCO₃⁻ konsantrasyonu daha yüksek",
+        "pH'sı daha yüksek, HCO₃⁻ daha düşük",
+        "pH ve HCO₃⁻ aynı",
+        "pH daha düşük, HCO₃⁻ daha düşük"
+      ],
+      "answer": "pH'sı daha düşük, HCO₃⁻ konsantrasyonu daha yüksek",
+      "explanation": "Slayt 69: venöz kanın pH'sı (tamponlanamayan H⁺) arteriyel kana göre düşüktür; venöz kan daha yüksek HCO₃⁻ konsantrasyonuna sahiptir (eritrositlerden plazmaya difüzyon).",
+      "source": "Slayt 69 · venöz kan"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Hb azlığına bağlı anemide egzersizle ne gelişebilir?",
+      "options": [
+        "Artan H⁺ tamponlanamadığı için asidemi",
+        "Alkalemi",
+        "Hiperoksi",
+        "CO₂'nin hiç oluşmaması"
+      ],
+      "answer": "Artan H⁺ tamponlanamadığı için asidemi",
+      "explanation": "Slayt 69 (mavi): 'Hb azlığına bağlı anamilerde özellikle egzersize bağlı artan H⁺'ye bağlı (tamponlanma sorunu) asidemi şekillenebilir.'",
+      "source": "Slayt 69 · anemi"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Slayt 70 şemasına göre HCO₃⁻ alyuvardan plazmaya çıkarken ne olur?",
+      "options": [
+        "Cl⁻ plazmadan alyuvara girer",
+        "Na⁺ alyuvardan çıkar",
+        "O₂ alyuvara girer",
+        "H⁺ plazmaya çıkar"
+      ],
+      "answer": "Cl⁻ plazmadan alyuvara girer",
+      "explanation": "Slayt 70 şeması: alyuvarda CO₂ + H₂O → (karbonik anhidraz) H₂CO₃ → H⁺ + HCO₃⁻; HCO₃⁻ plazmaya geçerken Cl⁻ alyuvara girer; H⁺ Hb tarafından tamponlanır; Hb ile karbamino şekillenir.",
+      "source": "Slayt 70 · şema"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Plazma proteinleriyle karbamino oluşumu için hangisi doğrudur?",
+      "options": [
+        "Plazma proteinlerinde az serbest amino grubu olduğundan ciddi miktarda CO₂ taşınamaz",
+        "CO₂'nin %80'i bu yolla taşınır",
+        "Karbamino bileşikleri yalnız alveolde oluşur",
+        "Bu reaksiyon karbonik anhidrazla hızlanır"
+      ],
+      "answer": "Plazma proteinlerinde az serbest amino grubu olduğundan ciddi miktarda CO₂ taşınamaz",
+      "explanation": "Slayt 71 (sarı): plazmaya geçen CO₂ plazma proteinlerinin terminal amino gruplarıyla karbamino bileşikleri oluşturur ve hidrasyona uğrar; ancak plazma proteinlerinde CO₂ ile birleşebilen çok az serbest amino grubu olduğundan ciddi miktar taşınamaz.",
+      "source": "Slayt 71 · karbamino"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Plazmadaki hidrasyon reaksiyonunun CO₂ transportundaki payı ve dengesi hangisidir?",
+      "options": [
+        "Yaklaşık %10; denge sola (plazmada CO₂, H₂CO₃'ten 1000 kat fazla)",
+        "Yaklaşık %80; denge sağa",
+        "Yaklaşık %50; denge dengede",
+        "Payı yoktur"
+      ],
+      "answer": "Yaklaşık %10; denge sola (plazmada CO₂, H₂CO₃'ten 1000 kat fazla)",
+      "explanation": "Slayt 71: plazmadaki hidrasyon reaksiyonu dengesi sola doğrudur ve CO₂ transportunun yaklaşık %10'undan sorumludur; plazmada CO₂ yoğunluğu H₂CO₃'ten 1000 kat fazladır.",
+      "source": "Slayt 71 · plazma hidrasyonu"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Dokularda O₂'yi bırakan Hb ne yapar?",
+      "options": [
+        "Hidrojeni (H⁺) bağlar: HbO₂ + H⁺ → H.Hb + O₂",
+        "H⁺'i bırakır",
+        "CO₂'yi çözündürür",
+        "Cl⁻ bağlar"
+      ],
+      "answer": "Hidrojeni (H⁺) bağlar: HbO₂ + H⁺ → H.Hb + O₂",
+      "explanation": "Slayt 72 (kırmızı 'Dokularda ve Akciğerlerde Meydana Gelen Olaylar'): oksijeni dokuya veren Hb hidrojeni bağlar (HbO₂ + H⁺ → H.Hb + O₂); akciğerde Hb oksijeni bağlar, H⁺'i bırakır.",
+      "source": "Slayt 72 · dokular ve akciğer"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Akciğerde CO₂'nin açığa çıkış sırası hangisidir?",
+      "options": [
+        "Hb O₂ bağlayıp H⁺ bırakır → H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O",
+        "CO₂ doğrudan Hb'den ayrılır, H⁺ oluşmaz",
+        "HCO₃⁻ doğrudan alveole difüze olur",
+        "H₂O → H₂CO₃ → O₂"
+      ],
+      "answer": "Hb O₂ bağlayıp H⁺ bırakır → H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O",
+      "explanation": "Slayt 72: akciğerlerde Hb oksijeni bağlar, H⁺'i bırakır (H.Hb + O₂ → HbO₂ + H⁺); proton bikarbonat iyonu ile birleşir (HCO₃⁻ + H⁺ → H₂CO₃); karbonik asit akciğerde CO₂ ve H₂O'ya ayrılır.",
+      "source": "Slayt 72 · akciğer"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "CO₂ ↔ O₂ difüzyonu",
+      "back": "CO₂ ~20 kat hızlı (lipit çözünürlüğü); suda ~22 kat fazla çözünür",
+      "source": "Slayt 57, 66"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Kısmi basınçlar (mmHg)",
+      "back": "Venöz O₂ 40 / CO₂ 45 · arteriyel O₂ 100 / CO₂ 40 · doku O₂ ≤30 / CO₂ ≥50",
+      "source": "Slayt 58"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Arteriyel kandaki O₂",
+      "back": "~20 ml/dl; dokular ~%25'ini kullanır (kullanım katsayısı)",
+      "source": "Slayt 60"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "O₂'nin kana girişi",
+      "back": "İnterstitiyel sıvı → plazma → eritrosit sıvısı → Hb",
+      "source": "Slayt 60"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Çözünmüş O₂ ile taşıma",
+      "back": "~60 kat daha fazla kan gerekirdi",
+      "source": "Slayt 61"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Hb 15 ↔ 7,5 g/dl",
+      "back": "PO₂ 100'de 19,6 ↔ 9,8 ml O₂; arterden vene %5 ↔ %2,5",
+      "source": "Slayt 62, 63"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "P50",
+      "back": "Hb %50 doygun; bu eğride ~25, insanda 26–27 mmHg",
+      "source": "Slayt 63"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Sağa kayma",
+      "back": "Afinite ↓, daha çok O₂ bırakılır; H⁺, CO₂, ısı, 2,3-DPG ↑",
+      "source": "Slayt 64, 65"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Bohr etkisi",
+      "back": "CO₂ ve H⁺'nın Hb'nin O₂ alma/bırakma kapasitesine etkisi",
+      "source": "Slayt 65"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "CO₂ taşınma payları",
+      "back": "HCO₃⁻ ~%80 · plazma hidrasyonu ~%10 · karbamino az",
+      "source": "Slayt 68, 71"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Karbonik anhidraz",
+      "back": "Eritrositte CO₂ + H₂O → H₂CO₃; HCO₃⁻ çıkar, Cl⁻ girer",
+      "source": "Slayt 69, 70"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "Venöz ↔ arteriyel kan",
+      "back": "Venöz: pH düşük, HCO₃⁻ yüksek",
+      "source": "Slayt 69"
+    }
+  ]
+}

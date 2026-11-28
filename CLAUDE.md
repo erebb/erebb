@@ -21,7 +21,11 @@ işin doğrudan yapılmasını istiyor ("İzin isteme benden direkt yap").
      Kırmızı, mavi, mor, yeşil, sarı vb. renkli ya da Comic Sans, Arial Black/Narrow, Times gibi farklı
      fontlu her ifade **en az bir soruyla mutlaka sorulur** ve konu anlatımında **kalın** yazılır.
      - pptx'te biçim XML'den çıkarılır (run'da `solidFill` rengi, `latin` yazı tipi, `b`/`i`/`u`; Symbol
-       fontundaki `\uf0ad` = ↑, `\uf0af` = ↓). Konuşmacı notları da okunur. pdf/görselde gözle bakılır.
+       fontundaki `\uf0ad` = ↑, `\uf0af` = ↓). Konuşmacı notları da okunur.
+     - pdf'te (PowerPoint çıktısı) `pdftohtml -xml -i` her parçanın rengini/fontunu verir. Office 2007
+       Türkçe kodlaması bozuk gelir: `Ġ`→İ, `ġ`→Ş, `Ģ`→ş. Vurgu sayılmaz: sayfanın gövde rengi (sayfanın
+       >%60'ı tek koyu renkse), ≥3 sayfada aynen tekrar eden renkli bölüm başlıkları, tek harflik yedek
+       font parçaları. Metni olmayan sayfalar `pdftoppm` ile görüntüye çevrilip incelenir (tablo/değer).
      - Üreteç bir **kapsama raporu** çıkarır: her renkli/farklı fontlu ifade, aynı slaytı kaynak gösteren
        en az bir soruda geçmeli; açıkta kalan ifade olmadan içerik yüklenmez (yalnız her slaytta tekrar
        eden başlıklar istisna).
@@ -55,7 +59,8 @@ işin doğrudan yapılmasını istiyor ("İzin isteme benden direkt yap").
   tekrar (SRS) ve ilerleme (doğru/yanlış sayıları) buna bağlı. Bir öğeyi düzeltirken id'sini değiştirme;
   yeni öğeye yeni id ver.
 - Dersler: Mikrobiyoloji (`mikrobiyoloji-hafta-*.json`), Topografik Anatomi (`topografik-*.json`: damarlar,
-  lenf, sinirler, govde, klinik), Fizyoloji 1 (`fizyoloji-sinir-1..5.json`: Sinir Sistemi slaytları).
+  lenf, sinirler, govde, klinik), Fizyoloji 1 (`fizyoloji-sinir-1..5.json`: Sinir Sistemi slaytları;
+  `fizyoloji-solunum-1..6.json`: Solunum Fizyolojisi pdf'i).
 - Üreteç betikleri depoda değil, oturumun scratchpad'inde (`gen/`); JSON dosyaları kaynaktır. Düzeltme
   doğrudan JSON'da yapılabilir (id'ler korunur, manifest sürümü artırılır).
 - **Mikrobiyoloji 8. hafta tabloları önemli** (kullanıcı vurguladı): hafta-8'de "Tablolar" konu anlatımı

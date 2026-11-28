@@ -1,0 +1,594 @@
+{
+  "name": "Solunum 5 · Solunumun düzenlenmesi",
+  "lesson": [
+    {
+      "title": "Solunumun düzenlenmesi: genel ilke",
+      "body": "- **Pulmoner ventilasyon**, H⁺, CO₂ ve O₂ konsantrasyonlarını normalde tutacak şekilde hassasça kontrol edilir.\n- **H⁺ ya da CO₂ artışı** veya **O₂ düşüşü** → ventilasyon **artar**. Tersine H⁺/CO₂ düşüşü veya O₂ artışı → **pulmoner ventilasyon azalır**.\n- **Bu düzenleyici mekanizma** **tidal volüm**, **solunum sıklığı** ya da ikisindeki değişikliklerle işler.\n- Merkezi kontrol: **beyin sapındaki solunum merkezi**, **dört spesifik bölge**:\n\n| Bölge | Yer | Görev |\n|---|---|---|\n| **Pnömotaksik merkez** | **Pons** | İnspirasyonu sonlandıran ve ekspirasyonu kolaylaştıran uyarılara duyarlılığı kontrol eder |\n| **Apnöstik merkez** | **Pons** | **Derin inspirasyon** (iç çekme gibi) |\n| **Dorsal solunum grubu** | **Medulla** | **İnspiratuvar** aktivite (akciğer genişlemesiyle başlayan inspirasyonun sonlandırılması) |\n| **Ventral solunum grubu** | **Medulla** | İnspirasyon ve ekspirasyon nöronları; dorsal grubun başlattığı inspirasyona yardım eder, başlamış ekspirasyonu aktive eder |",
+      "source": "Slayt 73, 74"
+    },
+    {
+      "title": "Sinirsel kontrol ve solunum merkezleri",
+      "body": "Solunum merkezindeki nöronlar **üç yoldan** uyarılır:\n1. Nöronların çevresindeki **lokal kimyasal değişiklikler** (CO₂, H⁺)\n2. Vücuttaki reseptörlerden **refleks** yolla (baroseptörler, kemoseptörler, gerilme reseptörleri)\n3. **Korteks serebriden** gelen **istemli** emirler\n\n- Beyin yukarıdan aşağı kesildiğinde **pons'a kadar solunum sürer**; kesit sürdükçe bozukluk **medulla oblongata'da artar** → merkezler **pons ve medulla oblongata**'dadır.\n- **Korteks serebri ayrılsa bile ritmik solunum devam eder**; ritmi pons ve medulladaki merkezler sağlar.\n- Medullada bir inspirasyon, bir ekspirasyon merkezi; pons'un aşağı bölgesinde **pneumotaxic** merkez. Merkezler **sağ ve solda birer çift**.\n- Slayt 77 şeması: serebral korteks → pons (apnöstik, pnömotaksik) → **medulla oblongata** → medulla spinalis (solunum kası motor nöronları). Kemoreseptörler: **aortik ve karotit cisimler** ve **medulla oblongata**. İstemli ve istemsiz kontrol yolları.\n\n### Hering-Breuer refleksi\n- Afferent impulslar arasında **muhtemelen en önemlisi**.\n- Reseptörleri akciğerlerde, özellikle **bronş ve bronşiollerde**; impulslar **vagus** liflerinde taşınır.\n- Genişleme (gerilme) reseptörü uyarılınca **inspirasyon inhibe olur**, ventral gruptaki **ekspiratuvar nöronlar uyarılır**.\n- Tidal volüm pnömotaksik merkez modülasyonuyla artırılır.\n- Diğer bileşeni **deflasyon** (büzülme) reseptörleri; deflasyon tamamlanınca aktifleşebilir.\n\n### Özet akış (Slayt 79–80)\n1. **Kandaki CO₂** solunum merkezlerini uyarır → **apneustic merkez** inspirasyon merkezine impuls gönderir → inspirasyon kasları kasılır.\n2. İnspirasyon merkezi **pneumotaxic merkezi** haberdar eder.\n3. İnspirasyon belli düzeye ulaşınca **gerilme reseptörlerinden n. vagus** yoluyla apneustic merkeze impuls gelir → apneustic merkez **durur**. Apneustic merkez **yalnız n. vagus'tan değil pneumotaxic merkezden de** inhibe edilir.\n4. İnspirasyon impulsları durunca istirahatte **ekspirasyon pasif** başlar. **Egzersiz** ya da **dyspnea**'da ekspirasyon merkezinden ekspirasyon kaslarına impulsla **aktif** olur.\n5. Aktif ekspirasyonda **hipotalamus**'tan pneumotaxic merkeze, oradan ekspirasyon merkezine impuls gidebilir (hipotalamus solunum ve dolaşımı ihtiyaca göre koordine eder).",
+      "source": "Slayt 75–80"
+    },
+    {
+      "title": "Diğer reseptörler ve refleksler",
+      "body": "- **Deri reseptörlerinin** uyarılması solunumu uyarır, inspirasyon derinleşir. **Yeni doğan hayvanlarda** solunumu başlatmak için **kaba kumaşla deri ovulur**.\n- Serebral korteksten iskelet kaslarına giden impulsların bir dalı solunum merkezine gider; **egzersizde** CO₂, O₂, H⁺ değişimleriyle **açıklanamayan ventilasyon artışı** bununla açıklanır.\n\nÜst solunum yolu müköz membranlarının uyarılması solunumu **refleks olarak inhibe** eder:\n\n| Örnek | |\n|---|---|\n| **Yutma sırasında solunumun durması** | |\n| **Dalıcı kuş ve memelilerde** su altında solunumun durması | |\n| **Anestezisiz hayvanlarda larengiyal mukoza uyarılınca** solunumun durması ve **öksürük** | |\n| **Nazal mukoza uyarılınca aksırma** | |\n\n- Bu reflekslerin işlevi: hassas solunum yollarını ve alveolleri **zararlı maddelerden** (irritan gaz, toz, duman, besin partikülü) **korumak**; glottis kapanır, bronş daralır.\n- **Normal solunum farkında olmadan** sürer ama **istemli** olarak hızlandırılabilir, yavaşlatılabilir, durdurulabilir.\n- **İstemli kontrol örnekleri:** **fonasyon** ve abdominal basınçla **defekasyon, ürinasyon, doğum**. Bunlar gaz değişimiyle ilgisiz **ikincil** işlevlerdir.\n- **Karotit ve aortik basınç reseptörleri** dolaşımı düzenler; impulsları solunum merkezine de gider ve **inhibitördür**: **kan basıncı arttıkça solunum inhibisyonu artar**. İnspirasyondaki azalma kalbe dönüşü yavaşlatır, kan basıncı düşer.",
+      "source": "Slayt 81–83"
+    },
+    {
+      "title": "Humoral kontrol",
+      "body": "Humoral kontrol: vücut sıvılarında ventilasyonu etkileyen faktörler — **CO₂, H⁺ ve O₂**.\n\n| Değişim | Alveoler ventilasyon |\n|---|---|\n| CO₂ ↑ / ↓ | ↑ / ↓ |\n| H⁺ ↑ / ↓ | ↑ / ↓ |\n| O₂ ↓ / ↑ | ↑ / ↓ |\n\n### CO₂ ve H⁺ — santral kemosensitif alan\n- Etkileri **medullanın ventral yüzeyinin altındaki bilateral kemosensitif alanlarda** ayarlanır.\n- **CO₂, H⁺'dan daha kolay difüze olur**; kandan medulla interstisyel sıvısına ve BOS'a hızla geçer.\n- **Beyin interstisyel sıvısındaki H⁺ konsantrasyonu**, solunumun devamı için **karar verici uyaran**dır.\n- CO₂'nin etkisi, CO₂'den oluşan H⁺'nın kemosensitif alanı uyarmasıyla olur.\n\n### O₂ — periferik kemoreseptörler\n- O₂'nin etkisi **karotit ve aortik cisimciklerden** çıkan sinirlerle iletilir. Bunlar H⁺ ve CO₂'ye de yanıt verir, ama beyin hücrelerindeki yanıttan **daha az** → başlıca **O₂ regülasyonu** için etkilidir.\n- **Aortik kemerin dış kısmında** ve **karotit arterin ayrımında**, **bol kan desteği** alan yapılar.\n- O₂ **miktarına** değil **PaO₂ değişimine** duyarlıdırlar:\n  - **Hb azalmış** ya da **CO zehirlenmesi** olan kanda PaO₂ değişmediği için ventilasyon **artmaz**.\n  - Azalan Hb'de ventilasyonun artması az O₂'den değil, tamponlanamayan **H⁺ artışından**dır.\n- Uyarı için arteriyel **PO₂ 30–60 mmHg** olmalı. Uygun aralık, çünkü 60 mmHg'de Hb hâlâ **~%90** doygun.\n- Artan PO₂'nin yavaşlatıcı etkisi **hafif**tir; normalde görülmez (PaO₂ nadiren 100 mmHg'yi aşar). **O₂'den zengin hava** solutulan anestezili hayvanlarda PaO₂ **350–400 mmHg**'de belirlenmiştir.\n\n### O₂ regülasyonunun önemi\n- Normalde O₂'ye bağlı regülasyon **önemli görülmez**: PaO₂ 80–100 mmHg yeterli; 100'ün üstü avantaj sağlamaz (Hb neredeyse doygun); ventilasyon **%50**'ye düşse bile Hb önemli düzeyde doygun kalır.\n- **Ventilasyonun regülasyonunda en önemli kimyasal faktör CO₂ konsantrasyonudur**; kısmi basınçtaki küçük değişiklikler bile etkili.\n- O₂'ye bağlı regülasyon **pnömoni** ve **pulmoner ödemde** önem kazanır. O₂'nin difüzyon katsayısı küçük olduğu için azalmış difüzyon O₂'de daha çok fark edilir.\n- O₂ eksikliğiyle gelişen **hiperventilasyon** CO₂'yi (daha hızlı difüze olur) ve dolayısıyla H⁺'yı düşürür; bu değişim ventilasyonu uyarmakta **etkisiz**dir. Ventilasyon artışını **karotit ve aortik** O₂ mekanizması sürdürür.\n\n### Frenleyici etki\n- H⁺ ve CO₂ azalması ile O₂ artışı ventilasyonu azalttığı için **frenleyici etki** denir.\n- **O₂'nin frenleyici etkisi önemsiz**; **H⁺ ve CO₂'ninki önemli** (asit-baz dengesi).\n- H⁺ ve CO₂'nin kontrolsüz düşmesi **alkalemi** ile sonuçlanır. Birkaç dakikada eski düzeylerine gelirler, frenleme biter, solunum yeniden başlar.",
+      "source": "Slayt 84–91"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Pulmoner ventilasyonu ARTIRAN değişiklik hangisidir?",
+      "options": [
+        "H⁺ ya da CO₂ düzeyinin artması veya O₂ konsantrasyonunun düşmesi",
+        "H⁺ ya da CO₂ düzeyinin düşmesi",
+        "O₂ konsantrasyonunun artması",
+        "Kan basıncının artması"
+      ],
+      "answer": "H⁺ ya da CO₂ düzeyinin artması veya O₂ konsantrasyonunun düşmesi",
+      "explanation": "Slayt 73 (sarı 'Pulmoner ventilasyon'): H⁺ veya CO₂ düzeyinin artması veya O₂'nin düşmesi ventilasyonu artırır; tersine H⁺/CO₂ düşüşü veya O₂ artışı pulmoner ventilasyonu azaltır.",
+      "source": "Slayt 73 · düzenleme"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Ventilasyonu düzenleyen mekanizma hangi değişikliklerle kontrol edilir?",
+      "options": [
+        "Tidal volüm, solunum siklusu sıklığı ya da ikisi",
+        "Yalnız kalp hızı",
+        "Yalnız Hb miktarı",
+        "Yalnız vücut ısısı"
+      ],
+      "answer": "Tidal volüm, solunum siklusu sıklığı ya da ikisi",
+      "explanation": "Slayt 73 (lacivert 'Bu düzenleyici mekanizma'): tidal volüm, solunum siklusunun sıklığı veya her ikisindeki değişikliklerce kontrol edilir; merkezi kontrol dört bölgeli beyin sapı solunum merkezindedir.",
+      "source": "Slayt 73 · düzenleme"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Pnömotaksik ve apnöstik merkezler nerede bulunur?",
+      "options": [
+        "Pons'ta",
+        "Medulla oblongata'da",
+        "Korteks serebride",
+        "Hipotalamusta"
+      ],
+      "answer": "Pons'ta",
+      "explanation": "Slayt 74: pnömotaksik ve apnostik merkezler ponsta bulunmaktadır; dorsal ve ventral solunum grupları medullada lokalize olmuştur.",
+      "source": "Slayt 74 · solunum merkezi"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Derin inspirasyonla (iç çekme gibi) ilişkili olduğu düşünülen merkez hangisidir?",
+      "options": [
+        "Apnöstik merkez",
+        "Pnömotaksik merkez",
+        "Ventral solunum grubu",
+        "Korteks serebri"
+      ],
+      "answer": "Apnöstik merkez",
+      "explanation": "Slayt 74: 2) Apnostik merkez — derin inspirasyon ile ilişkili olduğuna inanılmaktadır (iç çekmek gibi). Pnömotaksik merkez inspirasyonun sonlanmasını aktive eden uyarılara duyarlılığı kontrol eder.",
+      "source": "Slayt 74 · apnöstik merkez"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Dorsal solunum grubu için hangisi doğrudur?",
+      "options": [
+        "Medullada; inspiratuvar aktiviteyle ilişkili nöron grubu",
+        "Pons'ta; derin inspirasyonla ilişkili",
+        "Medullada; yalnız ekspirasyon nöronları",
+        "Spinal cord'da; solunum kası motor nöronları"
+      ],
+      "answer": "Medullada; inspiratuvar aktiviteyle ilişkili nöron grubu",
+      "explanation": "Slayt 74: 3) Dorsal solunum grubu — inspiratuvar aktivite ile ilişkili nöron grubu; 4) ventral solunum grubu — inspirasyon ve ekspirasyon nöronları; ikisi de medullada.",
+      "source": "Slayt 74 · dorsal grup"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Solunum merkezindeki nöronların uyarıldığı üç yol arasında hangisi YOKTUR?",
+      "options": [
+        "Mide asidinin doğrudan etkisi",
+        "Lokal kimyasal değişiklikler (CO₂, H⁺)",
+        "Reseptörlerden refleks yolla gelen impulslar",
+        "Korteks serebriden istemli emirler"
+      ],
+      "answer": "Mide asidinin doğrudan etkisi",
+      "explanation": "Slayt 75 (kırmızı 'Sinirsel Kontrol'): 1) lokal kimyasal değişiklikler, 2) baroseptör, kemoseptör ve gerilme reseptörlerinden refleks yolla, 3) korteks serebriden istemli emirler.",
+      "source": "Slayt 75 · sinirsel kontrol"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Korteks serebri beynin diğer kısımlarından ayrılırsa solunum için ne olur?",
+      "options": [
+        "Ritmik solunum devam eder; ritmi pons ve medulla oblongatadaki merkezler sağlar",
+        "Solunum hemen durur",
+        "Yalnız istemli solunum kalır",
+        "Solunum düzensiz ve yüzeysel olur"
+      ],
+      "answer": "Ritmik solunum devam eder; ritmi pons ve medulla oblongatadaki merkezler sağlar",
+      "explanation": "Slayt 76 (lacivert 'Solunum merkezleri', mavi): 'Korteks serebri beynin diğer kısımlarından ayrılsa bile, gene ritmik solunum devam eder. Pons ve med. oblongata'da bulunan çeşitli merkezler, solunumun ritmik bir şekilde devamını sağlar.'",
+      "source": "Slayt 76 · solunum merkezleri"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Beyin yukarıdan aşağı kesildiğinde solunum bozukluklarının arttığı yer hangisidir?",
+      "options": [
+        "Medulla oblongata",
+        "Korteks serebri",
+        "Talamus",
+        "Serebellum"
+      ],
+      "answer": "Medulla oblongata",
+      "explanation": "Slayt 76: pons cerebri'ye gelinceye kadar solunum sürer; kesit devam ederse bozukluklar medulla oblongata'da artar; solunum merkezleri pons ve medulla oblongata'dadır ve sağ-sol birer çifttir.",
+      "source": "Slayt 76 · kesit deneyi"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Slayt 77 şemasına göre periferik kemoreseptörler hangileridir?",
+      "options": [
+        "Aortik ve karotit cisimler",
+        "Medulla spinalis motor nöronları",
+        "Pnömotaksik merkez",
+        "Bronşiyal gerilme reseptörleri"
+      ],
+      "answer": "Aortik ve karotit cisimler",
+      "explanation": "Slayt 77 (Solunumun Kontrolü): kemoreseptörler aortik ve karotit cisimler ile medulla oblongata'da; serebral korteks → pons (apnöstik, pnömotaksik) → medulla oblongata → medulla spinalis (solunum kası motor nöronları).",
+      "source": "Slayt 77 · şema"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Hering-Breuer refleksinin reseptörleri nerededir ve impulslar hangi sinirle taşınır?",
+      "options": [
+        "Bronş ve bronşiollerde; vagus siniriyle",
+        "Karotit cisimde; glossopharyngeal sinirle",
+        "Medullada; spinal sinirle",
+        "Deride; somatik sinirlerle"
+      ],
+      "answer": "Bronş ve bronşiollerde; vagus siniriyle",
+      "explanation": "Slayt 78: Hering-Breuer refleksi afferent impulslar arasında muhtemelen en önemlisidir; reseptörleri akciğerlerde özellikle bronş ve bronşiollerde, impulslar vagus sinir iplikçikleriyle taşınır.",
+      "source": "Slayt 78 · Hering-Breuer"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Genişleme (gerilme) reseptörlerinin uyarılmasının etkisi nedir?",
+      "options": [
+        "İnspirasyon inhibe olur, ventral gruptaki ekspiratuvar nöronlar uyarılır",
+        "İnspirasyon güçlenir",
+        "Ekspirasyon inhibe olur",
+        "Apne kalıcı olur"
+      ],
+      "answer": "İnspirasyon inhibe olur, ventral gruptaki ekspiratuvar nöronlar uyarılır",
+      "explanation": "Slayt 78: genişleme reseptörü stimülasyonuyla inspirasyon inhibe edilirken ventral solunum grubundaki ekspiratuvar nöronlar stimüle edilir.",
+      "source": "Slayt 78 · Hering-Breuer"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Slayt 79'a göre inspirasyonu başlatan olaylar dizisi hangisidir?",
+      "options": [
+        "Kandaki CO₂ → apneustic merkez → inspirasyon merkezi → inspirasyon kasları",
+        "Pneumotaxic merkez → n. vagus → inspirasyon kasları",
+        "Korteks → ekspirasyon merkezi → diyafram",
+        "Hipotalamus → apneustic merkez → ekspirasyon"
+      ],
+      "answer": "Kandaki CO₂ → apneustic merkez → inspirasyon merkezi → inspirasyon kasları",
+      "explanation": "Slayt 79 (lacivert/mavi 'Solunumun sinirsel kontrolü özet olarak şöyledir'): 'Kandaki CO2'nin solunum merkezlerini uyarıcı etkisi ile, apneustic merkez inspirasyon merkezine impulslar gönderir. Buradan da inspirasyon kaslarına kasılma için emirler gönderilerek inspirasyon başlar.'",
+      "source": "Slayt 79 · özet"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "İnspirasyon belirli bir düzeye ulaşınca apneustic merkezin aktivitesi nasıl durdurulur?",
+      "options": [
+        "Gerilme reseptörlerinden n. vagus yoluyla gelen impulslarla; ayrıca pneumotaxic merkezden gelen inhibitör impulslarla",
+        "Kandaki CO₂ artışıyla",
+        "Korteks serebrinin emriyle",
+        "Diyaframın kasılmasıyla"
+      ],
+      "answer": "Gerilme reseptörlerinden n. vagus yoluyla gelen impulslarla; ayrıca pneumotaxic merkezden gelen inhibitör impulslarla",
+      "explanation": "Slayt 79 (mavi): inspirasyon merkezi pneumotaxic merkeze de impuls göndererek onu haberdar eder; inspirasyon belirli düzeye ulaşınca gerilme reseptörlerinden n. vagus yoluyla apneustic merkeze bol impuls gelir ve aktivitesi durur; apneustic merkez yalnız n. vagus'tan değil pneumotaxic merkezden de inhibe edici impuls alır.",
+      "source": "Slayt 79 · özet"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "İstirahatte ekspirasyon nasıl başlar; ne zaman aktif olur?",
+      "options": [
+        "İnspirasyon impulsları durunca pasif başlar; egzersizde ya da dyspnea'da aktif olur",
+        "Her zaman aktiftir",
+        "Yalnız uykuda aktif olur",
+        "Diyaframın kasılmasıyla başlar"
+      ],
+      "answer": "İnspirasyon impulsları durunca pasif başlar; egzersizde ya da dyspnea'da aktif olur",
+      "explanation": "Slayt 80 (lacivert 'Solunumun sinirsel kontrolü özet olarak şöyledir'; mavi): 'İnspirasyonu yaratan impulslar durunca, istirahat halindeki insan veya hayvanda, pasif olarak ekspirasyon başlar.' Egzersiz sırasında veya herhangi bir nedenle dyspnea varsa ekspirasyon merkezlerinden ekspirasyon kaslarına impuls gönderilerek aktif olur.",
+      "source": "Slayt 80 · ekspirasyon"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Aktif ekspirasyonda pneumotaxic merkez üzerinden ekspirasyon merkezini harekete geçirebilen koordinasyon merkezi hangisidir?",
+      "options": [
+        "Hipotalamus",
+        "Serebellum",
+        "Talamus",
+        "Medulla spinalis"
+      ],
+      "answer": "Hipotalamus",
+      "explanation": "Slayt 80 (mavi): ekspirasyon aktifse beynin diğer koordinasyon merkezlerinden, örneğin hipotalamus'tan pneumotaxic merkeze impuls ulaşıp ekspirasyon merkezi harekete geçirilebilir (hipotalamus solunum ve dolaşımı vücudun ihtiyaçlarına göre koordine eder).",
+      "source": "Slayt 80 · hipotalamus"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Yeni doğan hayvanlarda solunumu başlatmak için hangi reseptörlerden yararlanılır?",
+      "options": [
+        "Deri reseptörleri (kaba kumaşla deriyi ovmak)",
+        "Karotit cisimcikleri",
+        "Hering-Breuer reseptörleri",
+        "Nazal mukoza reseptörleri"
+      ],
+      "answer": "Deri reseptörleri (kaba kumaşla deriyi ovmak)",
+      "explanation": "Slayt 81 (mavi): deri reseptörlerinin stimülasyonu solunum merkezleri için uyarıcıdır; 'Yeni doğan hayvanlarda, solunumun uyarılması arzulandığında bu reseptörlerden yararlanılmaktadır. Kaba kumaşlar ile deriyi ovmak genellikle solunum sikluslarını başlatmaktadır.'",
+      "source": "Slayt 81 · deri reseptörleri"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Egzersizde kan gazlarındaki değişimlerle açıklanamayan ventilasyon artışı neyle açıklanır?",
+      "options": [
+        "Serebral korteksten iskelet kaslarına giden impulsların solunum merkezine de dal vermesiyle",
+        "Hb'nin artmasıyla",
+        "Sürfektan azalmasıyla",
+        "Kan basıncının düşmesiyle"
+      ],
+      "answer": "Serebral korteksten iskelet kaslarına giden impulsların solunum merkezine de dal vermesiyle",
+      "explanation": "Slayt 81 (mavi): serebral korteksten iskelet kaslarına impulslar ulaşırken solunum merkezine de bir dal verildiğine inanılır; 'Egzersizde yalnızca kandaki CO2, O2 ve H+ konsantrasyonlarındaki değişiklikleri gözlemlemeyle açıklanamayan ventilasyon artışları bu mekanizma ile açıklanabilir.'",
+      "source": "Slayt 81 · egzersiz"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Üst solunum yolu reseptörlerinden köken alan reflekslere örnek OLMAYAN hangisidir?",
+      "options": [
+        "Egzersizde solunumun hızlanması",
+        "Yutma sırasında solunumun durması",
+        "Dalıcı kuş ve memelilerde su altında solunumun durması",
+        "Nazal mukoza uyarılınca aksırma"
+      ],
+      "answer": "Egzersizde solunumun hızlanması",
+      "explanation": "Slayt 82: yutma sırasında solunumun durması (sarı), dalıcı kuş ve memelilerde dalma esnasında solunumun durması (lacivert), anestezisiz hayvanlarda larengiyal müköz membranın uyarılmasıyla solunumun durması (turkuaz) ve öksürük (kırmızı), nazal mukozanın uyarılmasıyla aksırma (koyu kırmızı).",
+      "source": "Slayt 82 · refleksler"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Anestezisiz hayvanlarda larengiyal müköz membranın uyarılması neye yol açar?",
+      "options": [
+        "Solunumun durması ve öksürük",
+        "Derin inspirasyon",
+        "Hiperventilasyon",
+        "Aksırma"
+      ],
+      "answer": "Solunumun durması ve öksürük",
+      "explanation": "Slayt 82: anestezisiz hayvanlarda larengiyal müköz membranın uyarılmasıyla solunumun durması yanında öksürük görülmesi; nazal mukoz membranın uyarılmasıyla aksırma oluşur.",
+      "source": "Slayt 82 · larenks"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Üst solunum yolu reflekslerinin ortak işlevi nedir?",
+      "options": [
+        "Solunum yollarını ve alveolleri zararlı maddelerden korumak (glottis kapanır, bronş daralır)",
+        "Ventilasyonu artırmak",
+        "Ses üretmek",
+        "Kalbe kan dönüşünü artırmak"
+      ],
+      "answer": "Solunum yollarını ve alveolleri zararlı maddelerden korumak (glottis kapanır, bronş daralır)",
+      "explanation": "Slayt 82 (mavi): 'Bu reflekslerin tümünün fonksiyonu, hassas solunum yollarını ve akciğer alveollerini zararlı yapılardan (irrite edici gazlar, toz, duman, besin partikülleri vb.) korumaktır (glottis kapanmakta ve bronş daralmaktadır).'",
+      "source": "Slayt 82 · refleks işlevi"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Solunumun istemli kontrolüne örnek hangisidir?",
+      "options": [
+        "Fonasyon ve abdominal basınçla defekasyon, ürinasyon, doğum",
+        "Hering-Breuer refleksi",
+        "Yutkunmada solunumun durması",
+        "Karotit cisim yanıtı"
+      ],
+      "answer": "Fonasyon ve abdominal basınçla defekasyon, ürinasyon, doğum",
+      "explanation": "Slayt 83 (mavi): 'Fonasyon (ses çıkarma) ve abdominal basıncın defekasyon, ürinasyon ve doğum gibi çıkarma eylemleri solunumun istemli kontrolünün örnekleridir.' Bunlar gaz değişimiyle ilgisiz ikincil fonksiyonlardır.",
+      "source": "Slayt 83 · istemli kontrol"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Karotit ve aortik basınç reseptörlerinden solunum merkezine gelen impulsların etkisi nedir?",
+      "options": [
+        "İnhibitördür; kan basıncı arttıkça solunum inhibisyonu artar",
+        "Uyarıcıdır; kan basıncı arttıkça solunum artar",
+        "Etkisizdir",
+        "Yalnız ekspirasyonu uyarır"
+      ],
+      "answer": "İnhibitördür; kan basıncı arttıkça solunum inhibisyonu artar",
+      "explanation": "Slayt 83 (mavi): bu reseptörlerden köken alan impulslar solunum merkezlerine de ulaşır; normalde inhibitördür, kan basıncı ne kadar artarsa solunum inhibisyonu da o kadar artar; inspirasyondaki azalma kalbe dönüşü yavaşlatıp kan basıncını düşürür.",
+      "source": "Slayt 83 · basınç reseptörleri"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Humoral kontrolde alveoler ventilasyonu ARTIRAN değişim hangisidir?",
+      "options": [
+        "O₂ düşüşü",
+        "CO₂ azalışı",
+        "H⁺ azalışı",
+        "O₂ artışı"
+      ],
+      "answer": "O₂ düşüşü",
+      "explanation": "Slayt 84 (kırmızı 'Humoral Kontrol'): CO₂ artışı ve H⁺ artışı alveoler ventilasyonu artırır, azalışları azaltır; O₂ düşüşü ventilasyonu artırır, artışı azaltır.",
+      "source": "Slayt 84 · humoral kontrol"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "CO₂ ve H⁺'nın solunum üzerindeki etkileri nerede ayarlanır?",
+      "options": [
+        "Medullanın ventral yüzeyi altındaki bilateral kemosensitif alanlarda",
+        "Karotit cisimciklerde",
+        "Hipotalamusta",
+        "Akciğer gerilme reseptörlerinde"
+      ],
+      "answer": "Medullanın ventral yüzeyi altındaki bilateral kemosensitif alanlarda",
+      "explanation": "Slayt 85 (sarı): CO₂ ve H⁺ iyonlarının etkileri medullanın ventral yüzeyi altındaki bilateral kemosensitif alanlarda ayarlanmaktadır.",
+      "source": "Slayt 85 · kemosensitif alan"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Santral kemosensitif alan için solunumun devamında karar verici uyaran hangisidir?",
+      "options": [
+        "Beyin interstisyel sıvısındaki H⁺ konsantrasyonu",
+        "Kandaki O₂ miktarı",
+        "Kan basıncı",
+        "Kandaki Hb miktarı"
+      ],
+      "answer": "Beyin interstisyel sıvısındaki H⁺ konsantrasyonu",
+      "explanation": "Slayt 85 (mavi): CO₂ H⁺'dan daha kolay difüze olur ve medulla interstisyel sıvısına ve BOS'a hızla geçer; 'Buna rağmen, beynin interstisyel sıvısında H+ konsantrasyonunun, solunumun devamı için karar verici uyaran olduğuna inanılır.' CO₂'nin etkisi H⁺'ya dönüşmesiyle olur.",
+      "source": "Slayt 85 · H⁺"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "O₂'nin solunum üzerindeki etkisi hangi yapılar aracılığıyla iletilir?",
+      "options": [
+        "Karotit ve aortik cisimciklerden köken alan sinirler",
+        "Medulladaki kemosensitif alan",
+        "Hering-Breuer reseptörleri",
+        "Deri reseptörleri"
+      ],
+      "answer": "Karotit ve aortik cisimciklerden köken alan sinirler",
+      "explanation": "Slayt 86 (yeşil 'karotit', 'aortik cisimciklerden'): O₂'nin etkisi karotit ve aortik cisimciklerden köken alan sinirlerle iletilir; bu reseptörler H⁺ ve CO₂'ye de yanıt verir ama beyin hücrelerindeki yanıttan azdır; başlıca O₂ regülasyonu için etkilidir.",
+      "source": "Slayt 86 · periferik kemoreseptörler"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Karotit ve aortik cisimciklerin yeri ve özelliği hangisidir?",
+      "options": [
+        "Aortik kemerin dış kısmı ve karotit arterin ayrımı; bol kan desteği alır; PaO₂ değişimine duyarlı",
+        "Medullanın ventral yüzeyi; BOS ile yıkanır",
+        "Bronşiyal duvar; vagusla bağlı",
+        "Hipotalamus; ısıya duyarlı"
+      ],
+      "answer": "Aortik kemerin dış kısmı ve karotit arterin ayrımı; bol kan desteği alır; PaO₂ değişimine duyarlı",
+      "explanation": "Slayt 86 (yeşil): 'Bu cisimcikler aortik kemerin dış kısmına ve karotit arterin ayrımına yerleşmiş bol kan desteği alan belirgin yapılardır'; O₂ miktarından ziyade PaO₂ değişikliklerine duyarlıdırlar.",
+      "source": "Slayt 86 · yerleşim"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Anemide ya da CO zehirlenmesinde ventilasyon neden artmaz?",
+      "options": [
+        "PaO₂ değişmediği için periferik kemoreseptörler uyarılmaz",
+        "Kemoreseptörler hasar gördüğü için",
+        "CO₂ çok yükseldiği için",
+        "Hb arttığı için"
+      ],
+      "answer": "PaO₂ değişmediği için periferik kemoreseptörler uyarılmaz",
+      "explanation": "Slayt 87 (mavi): Hb azalmış kan ile normal kan aynı PaO₂'ye sahiptir ve ventilasyon yanıtı doğmaz; CO zehirlenmesinde de PaO₂ aynıdır ve ventilasyon artmaz; azalan Hb'de ventilasyon artışı az O₂'den değil, tamponlanamayan H⁺ artışındandır.",
+      "source": "Slayt 87 · anemi ve CO"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Karotit ve aortik cisimciklerin solunum merkezini uyarabilmesi için arteriyel PO₂ hangi aralıkta olmalıdır?",
+      "options": [
+        "30–60 mmHg",
+        "80–100 mmHg",
+        "350–400 mmHg",
+        "100–150 mmHg"
+      ],
+      "answer": "30–60 mmHg",
+      "explanation": "Slayt 88 (mavi): arteriyel kan PO₂'sinin 30–60 mmHg aralığında olması gerekir; uygun aralıktır çünkü 60 mmHg PO₂'de Hb hâlâ yaklaşık %90 doymuştur.",
+      "source": "Slayt 88 · PO₂ aralığı"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Artan arteriyel PO₂'nin ventilasyonu yavaşlatıcı etkisi için hangisi doğrudur?",
+      "options": [
+        "Hafiftir; normal havada görülmez; O₂'den zengin hava solutulan anestezili hayvanlarda PaO₂ 350–400 mmHg'de belirlenmiştir",
+        "Çok güçlüdür ve her zaman görülür",
+        "PaO₂ 60 mmHg'de başlar",
+        "Yalnız anemide görülür"
+      ],
+      "answer": "Hafiftir; normal havada görülmez; O₂'den zengin hava solutulan anestezili hayvanlarda PaO₂ 350–400 mmHg'de belirlenmiştir",
+      "explanation": "Slayt 88 (mavi): artan arteriyel PO₂'nin yavaşlatıcı etkisi hafiftir ve normal atmosferik havayı soluyan hayvanlarda gözlenmez (PaO₂ nadiren 100 mmHg'yi aşar); yine de PaO₂ 350–400 mmHg'ye çıkarılmış (O₂'den zengin hava solutulan) anestezili hayvanlarda belirlenmiştir.",
+      "source": "Slayt 88 · yavaşlatıcı etki"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Ventilasyonun regülasyonunda en önemli kimyasal faktör hangisidir?",
+      "options": [
+        "CO₂ konsantrasyonu",
+        "O₂ konsantrasyonu",
+        "Hb miktarı",
+        "N₂ basıncı"
+      ],
+      "answer": "CO₂ konsantrasyonu",
+      "explanation": "Slayt 89 (mavi): 'Ventilasyonun regülasyonunda en önemli kimyasal faktör CO2 konsantrasyonudur; kısmi basıncındaki nispeten küçük değişikliler bile bir etki oluşturabilmektedir.' Ventilasyon %50 azalsa bile Hb önemli düzeyde doygun kalır.",
+      "source": "Slayt 89 · CO₂"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "O₂'ye bağlı ventilasyon regülasyonu hangi durumlarda daha önemli hale gelir?",
+      "options": [
+        "Pnömoni ve pulmoner ödem gibi gazların solunum membranından kolay difüze olamadığı durumlarda",
+        "Normal istirahatte",
+        "Egzersizin başında",
+        "Hiperventilasyon sonrası alkalemide"
+      ],
+      "answer": "Pnömoni ve pulmoner ödem gibi gazların solunum membranından kolay difüze olamadığı durumlarda",
+      "explanation": "Slayt 90 (mavi): 'Oksijene bağlı ventilasyonun regülasyonu, özellikle pnömoni ve pulmoner ödem gibi durumlarda daha önemli olmaktadır (gazların solunum membranından kolaylıkla difüze olamaması).' O₂'nin difüzyon katsayısı daha küçüktür.",
+      "source": "Slayt 90 · pnömoni"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "O₂ eksikliğine bağlı hiperventilasyonun CO₂ ve H⁺ üzerindeki etkisi ve sonucu nedir?",
+      "options": [
+        "CO₂ ve H⁺ azalır; bu değişim ventilasyonu uyaramaz, artışı karotit ve aortik O₂ mekanizması sürdürür",
+        "CO₂ ve H⁺ artar ve ventilasyonu daha da uyarır",
+        "CO₂ değişmez",
+        "H⁺ artıp asidemi olur"
+      ],
+      "answer": "CO₂ ve H⁺ azalır; bu değişim ventilasyonu uyaramaz, artışı karotit ve aortik O₂ mekanizması sürdürür",
+      "explanation": "Slayt 90 (mavi): O₂ eksikliğinden kaynaklanan hiperventilasyon CO₂'yi (daha hızlı difüze olur) ve H⁺ oluşumunu azaltır; bu değişiklik ventilasyon artışını uyarmakta etkisizdir; O₂ eksikliği mekanizması (karotit ve aortik) ventilasyon artışını sürdürür.",
+      "source": "Slayt 90 · hiperventilasyon"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Frenleyici etki için hangisi doğrudur?",
+      "options": [
+        "H⁺ ve CO₂'nin ventilasyonu düşürmesi önemlidir; O₂'nin frenleyici etkisi önemsizdir; kontrolsüz düşüş alkalemiye yol açar",
+        "O₂'nin frenleyici etkisi en önemlisidir",
+        "Frenleyici etki asidemiye yol açar",
+        "Frenleyici etki kalıcıdır"
+      ],
+      "answer": "H⁺ ve CO₂'nin ventilasyonu düşürmesi önemlidir; O₂'nin frenleyici etkisi önemsizdir; kontrolsüz düşüş alkalemiye yol açar",
+      "explanation": "Slayt 91: H⁺ ve CO₂ azalması ile O₂ artışı ventilasyonu azalttığı için frenleyici etki denir; O₂'ninki önemsiz, H⁺ ve CO₂'ninki asit-baz dengesi nedeniyle önemli; kontrolsüz düşüş alkalemiyle sonuçlanır.",
+      "source": "Slayt 91 · frenleyici etki"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Solunum merkezinin 4 bölgesi",
+      "back": "Pons: pnömotaksik, apnöstik · medulla: dorsal ve ventral solunum grubu",
+      "source": "Slayt 74"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Apnöstik merkez",
+      "back": "Derin inspirasyon (iç çekme)",
+      "source": "Slayt 74"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Nöronların 3 uyarılma yolu",
+      "back": "Lokal kimyasal (CO₂, H⁺) · refleks (reseptörler) · istemli (korteks)",
+      "source": "Slayt 75"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Korteks ayrılırsa",
+      "back": "Ritmik solunum sürer; ritim pons ve medulladan",
+      "source": "Slayt 76"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Hering-Breuer refleksi",
+      "back": "Bronş/bronşiol gerilme reseptörleri, vagus; inspirasyon inhibe, ekspirasyon nöronları uyarılır",
+      "source": "Slayt 78"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "İnspirasyonun durması",
+      "back": "Gerilme reseptörleri → n. vagus → apneustic merkez durur; pneumotaxic de inhibe eder",
+      "source": "Slayt 79"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Yeni doğanda solunum",
+      "back": "Deri reseptörleri: kaba kumaşla ovmak",
+      "source": "Slayt 81"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Üst yol refleksleri",
+      "back": "Yutma, dalma, larenks (öksürük), nazal (aksırma); koruyucu",
+      "source": "Slayt 82"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Basınç reseptörleri",
+      "back": "Kan basıncı ↑ → solunum inhibisyonu ↑",
+      "source": "Slayt 83"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Santral kemosensitif alan",
+      "back": "Medulla ventral yüzeyi; karar verici uyaran beyin interstisyel sıvısındaki H⁺",
+      "source": "Slayt 85"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Karotit ve aortik cisimcikler",
+      "back": "O₂ regülasyonu; PaO₂ 30–60 mmHg'de uyarılır; anemi ve CO'da uyarılmaz",
+      "source": "Slayt 86–88"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "En önemli kimyasal faktör",
+      "back": "CO₂ konsantrasyonu",
+      "source": "Slayt 89"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "Frenleyici etki",
+      "back": "H⁺ ve CO₂ düşüşü önemli (alkalemi riski); O₂'ninki önemsiz",
+      "source": "Slayt 91"
+    }
+  ]
+}
