@@ -60,7 +60,8 @@ işin doğrudan yapılmasını istiyor ("İzin isteme benden direkt yap").
   yeni öğeye yeni id ver.
 - Dersler: Mikrobiyoloji (`mikrobiyoloji-hafta-*.json`), Topografik Anatomi (`topografik-*.json`: damarlar,
   lenf, sinirler, govde, klinik), Fizyoloji 1 (`fizyoloji-sinir-1..5.json`: Sinir Sistemi slaytları;
-  `fizyoloji-solunum-1..6.json`: Solunum Fizyolojisi pdf'i).
+  `fizyoloji-solunum-1..6.json`: Solunum Fizyolojisi pdf'i, setler "Solunum Fizyolojisi N";
+  `fizyoloji-solunum-sistemi-1..6.json`: The Respiratory System pptx'i, setler "Solunum Sistemi N").
 - Üreteç betikleri depoda değil, oturumun scratchpad'inde (`gen/`); JSON dosyaları kaynaktır. Düzeltme
   doğrudan JSON'da yapılabilir (id'ler korunur, manifest sürümü artırılır).
 - **Mikrobiyoloji 8. hafta tabloları önemli** (kullanıcı vurguladı): hafta-8'de "Tablolar" konu anlatımı

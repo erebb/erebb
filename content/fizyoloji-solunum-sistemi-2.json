@@ -1,0 +1,739 @@
+{
+  "name": "Solunum Sistemi 2 · Ventilasyon mekaniği, surfactant, hacimler, dead space",
+  "lesson": [
+    {
+      "title": "Mechanics of ventilation",
+      "body": "- Solunum **aktif bir süreçtir**: iskelet kaslarının kasılmasını gerektirir.\n- Birincil solunum kasları: **external intercostal muscles** (kaburgalar arasında) ve **the diaphragm** (toraks ile abdomen boşluğu arasındaki kas tabakası).\n- İki faz: **Inspiration:** atmosfer havasının alınması · **Expiration:** havanın verilmesi. Her ikisi de **toraks boşluğundaki hacim değişiklikleri** sayesinde olur.\n\n| Kas | Kasılınca | Sonuç |\n|---|---|---|\n| **External intercostal muscles** | Kaburgalar ve sternum **yükselir** | Toraksın **ön–arka (front-to-back)** boyutu artar → akciğerde basınç düşer → hava girer |\n| **Diaphragm** | Diyafram **aşağı iner** | Toraksın **dikey (vertical)** boyutu artar → basınç düşer → hava girer |\n\n- **Expiration:** external intercostals ve diyafram **gevşer** → diyafram, kaburgalar ve sternum dinlenme konumuna döner → toraks inspirasyon öncesi hacmine döner → akciğerde basınç artar → hava dışarı çıkar.\n- Slayt 22 (Guyton): inspirasyonda **external intercostals kasılı, internal intercostals gevşek**, rib cage yükselmiş, diyafram kasılı → **vertical** ve **A–P diameter** artar; zorlu ekspirasyonda **abdominals kasılı**.\n\n! Ekspirasyon normalde kasların gevşemesiyle olur; zorlu ekspirasyonda abdominal kaslar devreye girer.",
+      "source": "Slayt 19–22"
+    },
+    {
+      "title": "Pleura ve olay sıraları",
+      "body": "| Yapı | Tanım |\n|---|---|\n| **Parietal pleura** | Göğüs duvarının **iç yüzünü** döşeyen zar |\n| **Visceral pleura** | Akciğerlerin **dış yüzünü** döşeyen zar |\n| **Intrapleural space** | İki pleura arasında, **intrapleural fluid** ile dolu ince boşluk |\n\n### Sequence of events during inspiration (Slayt 24)\nDiaphragm ve inspiratory intercostals kasılır → **thorax genişler** → **P_ip daha subatmosferik** olur → **transpulmonary pressure ↑** → **akciğerler genişler** → **P_alv subatmosferik** olur → hava alveollere akar.\n\n### Sequence of events during expiration (Slayt 25)\nDiaphragm ve inspiratory intercostals kasılmayı bırakır → **chest wall içe doğru recoil** → P_ip ve transpulmonary pressure inspirasyon öncesi değerine döner → **akciğerler recoil** ile eski boyutuna döner → alveol havası sıkışır → **P_alv > P_atm** → hava akciğerden çıkar.",
+      "source": "Slayt 23–25"
+    },
+    {
+      "title": "Surface tension ve surfactant",
+      "body": "- Alveol hücrelerinin yüzeyi nemlidir; alveoller **suyla döşeli hava keseleri** gibi düşünülebilir.\n- Hava–su ara yüzünde su molekülleri arasındaki çekim kuvvetine **surface tension** denir; su tabakası gerilmiş bir balon gibi **sürekli küçülmeye çalışır** ve daha fazla gerilmeye direnir.\n- Akciğerin genişlemesi hem bağ dokusunu germek hem de **surface tension'ı yenmek** için enerji ister. Alveoller saf suyla döşeli olsaydı genişleme **tüketici kas çabası** gerektirir ve akciğerler **kollabe olmaya** eğilim gösterirdi.\n- **Type II alveolar cells** deterjan benzeri **surfactant** salgılar → su molekülleri arasındaki kohezyon kuvvetleri azalır → **surface tension düşer → lung compliance artar** → akciğer kolay genişler.\n- Surfactant lipid ve protein karışımıdır; ana bileşeni hava–su arasında **tek moleküllü (monomolecular) tabaka** oluşturan bir **phospholipid**'dir.\n- Soluklar **küçük ve sabit** olduğunda surfactant miktarı **azalır**.\n- **Respiratory Distress Syndrome of the Newborn:** **prematüre** yavrularda başlıca ölüm nedeni; surfactant yapan hücreler henüz **olgunlaşmamıştır**.\n- Fetüste solunum hareketleri surfactant gerektirmez: akciğerler **amniotic fluid** ile doludur, O₂ **anne kanından** gelir.\n\n### Table 13-3 · Pulmonary surfactant hakkında önemli bilgiler\n| No | Bilgi |\n|---|---|\n| 1 | **Phospholipids ve protein** karışımıdır |\n| 2 | **Type II alveolar cells** salgılar |\n| 3 | Alveol yüzeyindeki su tabakasının surface tension'ını düşürür → **lung compliance artar** (akciğer kolay genişler) |\n| 4 | **Derin soluk** type II hücreleri gererek salgıyı **artırır**; soluklar küçükken konsantrasyonu **azalır** |\n| 5 | Fetal akciğerde üretim **gebeliğin son döneminde (late gestation)** başlar |",
+      "source": "Slayt 26–31"
+    },
+    {
+      "title": "Lung volumes and capacities",
+      "body": "- Statik akciğer hacimleri **spirometer** ile ölçülür.\n- **Tidal volume:** sakin solunumda alınıp verilen hava, **≈500 mL**; alveolleri dolduran hava + hava yollarını dolduran hava: **%70 alveollere ulaşır, %30 hava yollarını doldurur (anatomical dead space).**\n- **Physiologic dead space** = conducting airways'in **anatomic** dead space'i **plus** alveollerdeki **functional** dead space (gaz değişiminde kullanılmayan alveol havası).\n\n| Volume | Tanım | Değer |\n|---|---|---|\n| **Tidal volume (TV)** | Sakin soluk | **500 mL** |\n| **Inspiratory reserve volume (IRV)** | Tidal volume'ün **üstünde** ek alınabilen | **3000 mL** |\n| **Expiratory reserve volume (ERV)** | Tidal volume'ün **altında** ek verilebilen | **1200 mL** |\n| **Residual volume (RV)** | Maksimal zorlu ekspirasyondan sonra kalan; **spirometri ile ölçülemez** | **1200 mL** |\n\n| Capacity | Formül | Değer |\n|---|---|---|\n| **Inspiratory capacity** | TV + IRV | 500 + 3000 = **3500 mL** |\n| **Functional residual capacity** | ERV + RV | 1200 + 1200 = **2400 mL** |\n| **Vital capacity** | IC + ERV | 3500 + 1200 = **4700 mL** |\n| **Total lung capacity** | VC + RV (tüm volümler) | 4700 + 1200 = **5900 mL** |\n\n- Her lung capacity **iki ya da daha fazla** lung volume içerir.\n- **Vital capacity** = maksimal inspirasyondan sonra verilebilen hacim; **vücut büyüklüğü, erkek cinsiyet ve fiziksel kondisyonla artar, yaşla azalır.**\n\n! Residual volume (ve onu içeren FRC ve TLC) spirometri ile ölçülemez.",
+      "source": "Slayt 32–36"
+    },
+    {
+      "title": "Minute ventilation, alveolar ventilation, dead space",
+      "body": "- **Minute ventilation = Tidal volume × Respiratory rate** → istirahatte 500 mL × 12/dk = **6000 mL/dk**.\n- **Dead space** yüzünden bu havanın tamamı kanla değişime katılmaz.\n- Conducting airways **≈150 mL**. 500 mL'lik ekspirasyonda ≈350 mL alveol havası dışarı çıkar, **≈150 mL hava yollarında kalır**; sonraki inspirasyonda alveole ilk giren 150 mL bu eski havadır → alveole yalnız **350 mL taze atmosfer havası** girer.\n- Gaz değişimine izin vermeyen bu hava yolu boşluğu: **anatomic dead space**.\n- **Alveolar ventilation = (Tidal volume – Dead space) × Respiratory rate** → (500 – 150) × 12 = **4200 mL/dk**.\n- Gaz değişiminin etkinliğinde **alveolar ventilation, minute ventilation'dan daha önemlidir.**\n- **Solunum derinliğini (depth) artırmak, alveolar ventilation'ı yükseltmede eşdeğer bir hız (rate) artışından çok daha etkilidir.** Egzersiz gibi durumlar refleks olarak hızdan çok derinliği artırır.\n\n### Table 13-5 · Solunum deseninin alveolar ventilation'a etkisi\n| Subject | Tidal volume (ml) | Frequency (/dk) | Minute ventilation | Anatomic dead-space ventilation | Alveolar ventilation |\n|---|---|---|---|---|---|\n| A | 150 | 40 | 6000 | 150 × 40 = 6000 | **0** |\n| B | 500 | 12 | 6000 | 150 × 12 = 1800 | **4200** |\n| C | 1000 | 6 | 6000 | 150 × 6 = 900 | **5100** |\n\n| Dead space | Tanım |\n|---|---|\n| **Anatomic dead space** | Conducting airways'teki ≈150 mL; gaz değişimi yok |\n| **Alveolar dead space** | Alveole ulaştığı halde **kan akımı az ya da hiç olmayan** alveollerdeki hava; normalde çok küçük, akciğer hastalıklarında çok büyük olabilir |\n| **Physiologic dead space** | **Anatomic + alveolar**; **wasted ventilation** de denir |\n\n! Hesap: aynı minute ventilation'da (6000) derin-yavaş solunum (C) alveolar ventilation'ı en yüksek, yüzeysel-hızlı solunum (A) sıfır yapar.",
+      "source": "Slayt 37–44"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Mechanics of ventilation'a göre birincil solunum kasları hangileridir?",
+      "options": [
+        "External intercostal muscles ve the diaphragm",
+        "Internal intercostal muscles ve abdominal kaslar",
+        "Yalnız abdominal kaslar",
+        "Sternocleidomastoideus ve scalene kaslar"
+      ],
+      "answer": "External intercostal muscles ve the diaphragm",
+      "explanation": "Slayt 19 (renkli): the primary muscles of respiration include the external intercostal muscles (kaburgalar arasında) and the diaphragm (toraks ve abdomen boşlukları arasındaki kas tabakası).",
+      "source": "Slayt 19 · solunum kasları"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Slayt 19'a göre solunum için hangisi doğrudur?",
+      "options": [
+        "İskelet kaslarının kasılmasını gerektiren aktif bir süreçtir ve toraks hacim değişiklikleriyle olur",
+        "Tamamen pasif bir süreçtir",
+        "Yalnız smooth muscle ile olur",
+        "Toraks hacminden bağımsızdır"
+      ],
+      "answer": "İskelet kaslarının kasılmasını gerektiren aktif bir süreçtir ve toraks hacim değişiklikleriyle olur",
+      "explanation": "Slayt 19: breathing is an active process requiring the contraction of skeletal muscles; iki fazı (Inspiration: ve Expiration:) thoracic cavity'deki volume changes nedeniyle olur.",
+      "source": "Slayt 19 · mechanics"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Inspiration ve expiration fazları için Slayt 19'daki tanım hangisidir?",
+      "options": [
+        "Inspiration: atmosfer havasının alınması; Expiration: havanın verilmesi",
+        "Inspiration: havanın verilmesi; Expiration: havanın alınması",
+        "İkisi de gaz değişimidir",
+        "Inspiration: kanın oksijenlenmesi; Expiration: kanın CO₂ alması"
+      ],
+      "answer": "Inspiration: atmosfer havasının alınması; Expiration: havanın verilmesi",
+      "explanation": "Slayt 19 (kırmızı): Inspiration: inhalation of atmospheric air; Expiration: exhalation of atmospheric air.",
+      "source": "Slayt 19 · inspiration ve expiration"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "External intercostal muscles'ın kasılması toraksın hangi boyutunu artırır?",
+      "options": [
+        "Ön–arka (front-to-back) boyutunu; kaburgalar ve sternum yükselir",
+        "Dikey boyutunu; diyafram aşağı iner",
+        "Hiçbir boyutu artırmaz",
+        "Toraksı daraltır"
+      ],
+      "answer": "Ön–arka (front-to-back) boyutunu; kaburgalar ve sternum yükselir",
+      "explanation": "Slayt 20: contraction of external intercostal muscles > elevation of ribs & sternum > increased front-to-back dimension of thoracic cavity > lowers air pressure in lungs > air moves into lungs.",
+      "source": "Slayt 20 · external intercostals"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Diyaframın kasılması inspirasyona nasıl katkı sağlar?",
+      "options": [
+        "Aşağı inerek toraksın dikey boyutunu artırır, akciğer basıncı düşer",
+        "Yukarı çıkarak toraksı daraltır",
+        "Kaburgaları yükselterek ön–arka boyutu artırır",
+        "Akciğer basıncını artırır"
+      ],
+      "answer": "Aşağı inerek toraksın dikey boyutunu artırır, akciğer basıncı düşer",
+      "explanation": "Slayt 20: contraction of diaphragm > diaphragm moves downward > increases vertical dimension of thoracic cavity > lowers air pressure in lungs > air moves into lungs.",
+      "source": "Slayt 20 · diaphragm"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Normal (sakin) ekspirasyon nasıl gerçekleşir?",
+      "options": [
+        "External intercostals ve diyafram gevşer, toraks hacmi küçülür, akciğer basıncı artar",
+        "Diyafram kasılarak aşağı iner",
+        "External intercostals kasılır",
+        "Akciğer basıncı düşer"
+      ],
+      "answer": "External intercostals ve diyafram gevşer, toraks hacmi küçülür, akciğer basıncı artar",
+      "explanation": "Slayt 21: Expiration: relaxation of external intercostal muscles & diaphragm > return of diaphragm, ribs & sternum to resting position > restores thoracic cavity to preinspiratory volume > increases pressure in lungs > air is exhaled.",
+      "source": "Slayt 21 · expiration"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Slayt 22 şekline (Guyton) göre inspirasyonda hangisi YANLIŞTIR?",
+      "options": [
+        "Internal intercostals kasılmıştır",
+        "External intercostals kasılmıştır",
+        "Rib cage yükselmiştir",
+        "Vertical ve A–P diameter artmıştır"
+      ],
+      "answer": "Internal intercostals kasılmıştır",
+      "explanation": "Slayt 22 şekli: inspirasyonda external intercostals contracted, internal intercostals relaxed, elevated rib cage, diaphragmatic contraction; increased vertical ve A–P diameter. Ekspirasyonda abdominals contracted.",
+      "source": "Slayt 22 · şekil"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Akciğerlerin dış yüzünü döşeyen zar hangisidir?",
+      "options": [
+        "Visceral pleura",
+        "Parietal pleura",
+        "Intrapleural space",
+        "Mediastinum"
+      ],
+      "answer": "Visceral pleura",
+      "explanation": "Slayt 23: Visceral pleura — a membrane that lines the exterior surface of the lungs; parietal pleura göğüs duvarının iç yüzünü döşer.",
+      "source": "Slayt 23 · pleura"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Intrapleural space için hangisi doğrudur?",
+      "options": [
+        "İki pleura arasında, intrapleural fluid ile dolu ince bir boşluktur",
+        "Hava dolu geniş bir boşluktur",
+        "Alveollerin içidir",
+        "Göğüs duvarı ile deri arasındadır"
+      ],
+      "answer": "İki pleura arasında, intrapleural fluid ile dolu ince bir boşluktur",
+      "explanation": "Slayt 23: Intrapleural space — a thin compartment between the two pleura filled with intrapleural fluid.",
+      "source": "Slayt 23 · intrapleural space"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Sequence of events during inspiration'da thorax genişledikten hemen sonra ne olur?",
+      "options": [
+        "P_ip daha subatmosferik olur",
+        "P_alv atmosferden büyük olur",
+        "Akciğerler recoil ile küçülür",
+        "Transpulmonary pressure azalır"
+      ],
+      "answer": "P_ip daha subatmosferik olur",
+      "explanation": "Slayt 24 (akış şeması): diaphragm ve inspiratory intercostals contract → thorax expands → P_ip becomes more subatmospheric → ↑ transpulmonary pressure → lungs expand → P_alv becomes subatmospheric → air flows into alveoli.",
+      "source": "Slayt 24 · sequence of inspiration"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "İnspirasyonda havanın alveollere akmasının hemen öncesindeki olay hangisidir?",
+      "options": [
+        "P_alv'nin subatmosferik olması",
+        "P_alv'nin P_atm'den büyük olması",
+        "Chest wall'un içe recoil'i",
+        "Transpulmonary pressure'ın düşmesi"
+      ],
+      "answer": "P_alv'nin subatmosferik olması",
+      "explanation": "Slayt 24: lungs expand → P_alv becomes subatmospheric → air flows into alveoli.",
+      "source": "Slayt 24 · sequence of inspiration"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Sequence of events during expiration için hangisi doğrudur?",
+      "options": [
+        "Alveol havası sıkışır ve P_alv, P_atm'den büyük olur",
+        "P_ip daha subatmosferik olur",
+        "Transpulmonary pressure artar",
+        "Thorax genişler"
+      ],
+      "answer": "Alveol havası sıkışır ve P_alv, P_atm'den büyük olur",
+      "explanation": "Slayt 25: diaphragm ve inspiratory intercostals stop contracting → chest wall recoils inward → P_ip ve transpulmonary pressure geri döner → lungs recoil → air in alveoli becomes compressed → P_alv becomes greater than P_atm → air flows out of lungs.",
+      "source": "Slayt 25 · sequence of expiration"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Hava–su ara yüzünde su molekülleri arasındaki, alveolü küçülmeye zorlayan çekim kuvvetine ne denir?",
+      "options": [
+        "Surface tension",
+        "Compliance",
+        "Transpulmonary pressure",
+        "Elastic recoil of chest wall"
+      ],
+      "answer": "Surface tension",
+      "explanation": "Slayt 26 (kalın): attractive forces between the water molecules, known as surface tension, make the water lining like a stretched balloon that constantly tends to shrink and resists further stretching.",
+      "source": "Slayt 26 · surface tension"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Alveoller saf suyla döşeli olsaydı ne olurdu?",
+      "options": [
+        "Akciğer genişlemesi tüketici kas çabası gerektirir ve akciğerler kollabe olmaya eğilim gösterirdi",
+        "Akciğerler daha kolay genişlerdi",
+        "Compliance artardı",
+        "Surface tension sıfır olurdu"
+      ],
+      "answer": "Akciğer genişlemesi tüketici kas çabası gerektirir ve akciğerler kollabe olmaya eğilim gösterirdi",
+      "explanation": "Slayt 27: the surface tension of pure water is so great that were the alveoli lined with pure water, lung expansion would require exhausting muscular effort, and the lungs would tend to collapse.",
+      "source": "Slayt 27 · surface tension"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Surfactant'ın akciğer mekaniğine etkisi hangisidir?",
+      "options": [
+        "Surface tension'ı düşürür, lung compliance'ı artırır",
+        "Surface tension'ı artırır, compliance'ı düşürür",
+        "Hava yolu direncini artırır",
+        "Alveolleri kollabe eder"
+      ],
+      "answer": "Surface tension'ı düşürür, lung compliance'ı artırır",
+      "explanation": "Slayt 28 (kalın 'surfactant'): type II alveolar cells deterjan benzeri surfactant salgılar; surfactant lowers the surface tension, which increases lung compliance and makes it easier to expand the lungs.",
+      "source": "Slayt 28 · surfactant"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Surfactant'ın ana bileşeni hangisidir?",
+      "options": [
+        "Hava–su arasında monomolecular tabaka oluşturan bir phospholipid",
+        "Glikojen",
+        "Kollajen",
+        "Hemoglobin"
+      ],
+      "answer": "Hava–su arasında monomolecular tabaka oluşturan bir phospholipid",
+      "explanation": "Slayt 29: surfactant is a mixture of both lipids and proteins, but its major component is a phospholipid that forms a monomolecular layer between the air and water at the alveolar surface.",
+      "source": "Slayt 29 · surfactant"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Surfactant miktarı hangi durumda azalma eğilimindedir?",
+      "options": [
+        "Soluklar küçük ve sabit olduğunda",
+        "Derin soluk alındığında",
+        "Egzersizde",
+        "Type II hücreler gerildiğinde"
+      ],
+      "answer": "Soluklar küçük ve sabit olduğunda",
+      "explanation": "Slayt 29: the amount of surfactant tends to decrease when breaths are small and constant. Table 13-3: derin soluk type II hücreleri gererek salgıyı artırır.",
+      "source": "Slayt 29, 31 · surfactant"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Respiratory Distress Syndrome of the Newborn'un nedeni nedir?",
+      "options": [
+        "Prematüre yavruda surfactant sentezleyen hücrelerin yeterince olgunlaşmamış olması",
+        "Surfactant fazlalığı",
+        "Type I hücrelerin aşırı çoğalması",
+        "Amniotic fluid'in akciğerde kalmaması"
+      ],
+      "answer": "Prematüre yavruda surfactant sentezleyen hücrelerin yeterince olgunlaşmamış olması",
+      "explanation": "Slayt 30 (kalın eğik): Respiratory Distress Syndrome of the Newborn prematüre yavrularda başlıca ölüm nedenidir; surfactant-synthesizing cells may be too immature to function adequately.",
+      "source": "Slayt 30 · RDS"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Fetüste solunum hareketlerinin surfactant gerektirmemesinin nedeni nedir?",
+      "options": [
+        "Akciğerler amniotic fluid ile doludur ve fetüs O₂'yi anne kanından alır",
+        "Fetüste surface tension yoktur",
+        "Fetal akciğerde type I hücre yoktur",
+        "Fetüs solunum hareketi yapmaz"
+      ],
+      "answer": "Akciğerler amniotic fluid ile doludur ve fetüs O₂'yi anne kanından alır",
+      "explanation": "Slayt 30: respiratory movements in the fetus do not require surfactant because the lungs are filled with amniotic fluid, and the fetus receives oxygen from the maternal blood.",
+      "source": "Slayt 30 · fetüs"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Table 13-3'e (pulmonary surfactant) göre hangisi YANLIŞTIR?",
+      "options": [
+        "Type I alveolar cells tarafından salgılanır",
+        "Phospholipids ve protein karışımıdır",
+        "Derin soluk salgısını artırır",
+        "Fetal akciğerde üretim gebeliğin son döneminde olur"
+      ],
+      "answer": "Type I alveolar cells tarafından salgılanır",
+      "explanation": "Slayt 31, Table 13-3: 1) phospholipids ve protein karışımı; 2) type II alveolar cells salgılar; 3) surface tension'ı düşürüp compliance'ı artırır; 4) derin soluk salgıyı artırır, küçük soluklarda azalır; 5) fetal üretim late gestation'da.",
+      "source": "Slayt 31 · Table 13-3"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Table 13-3'e göre derin solukta surfactant salgısının artma mekanizması nedir?",
+      "options": [
+        "Type II hücrelerin gerilmesi",
+        "Type I hücrelerin ölmesi",
+        "Alveolar macrophage aktivasyonu",
+        "Kan pH'ının düşmesi"
+      ],
+      "answer": "Type II hücrelerin gerilmesi",
+      "explanation": "Slayt 31, Table 13-3 madde 4: a deep breath increases its secretion (by stretching the type II cells). Its concentration decreases when breaths are small.",
+      "source": "Slayt 31 · Table 13-3"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Statik akciğer hacimleri hangi aletle ölçülür?",
+      "options": [
+        "Spirometer",
+        "Stetoskop",
+        "Kapnograf",
+        "Oksimetre"
+      ],
+      "answer": "Spirometer",
+      "explanation": "Slayt 32 (kırmızı 'Lung Volumes and Capacities'): static volumes of the lung are measured with a spirometer.",
+      "source": "Slayt 32 · lung volumes and capacities"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Normal tidal volume ve dağılımı için hangisi doğrudur?",
+      "options": [
+        "≈500 mL; %70'i alveollere ulaşır, %30'u hava yollarını doldurur (anatomical dead space)",
+        "≈150 mL; tamamı alveollere ulaşır",
+        "≈500 mL; %30'u alveollere ulaşır, %70'i hava yollarında kalır",
+        "≈1200 mL; spirometri ile ölçülemez"
+      ],
+      "answer": "≈500 mL; %70'i alveollere ulaşır, %30'u hava yollarını doldurur (anatomical dead space)",
+      "explanation": "Slayt 32 (kırmızı 'tidal volume'): normal tidal volume ≈500 mL; %70 reaches to alveoli, %30 fills the airways (anatomical death space).",
+      "source": "Slayt 32 · tidal volume"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Physiologic dead space neyi içerir?",
+      "options": [
+        "Conducting airways'in anatomic dead space'i plus alveollerdeki functional dead space",
+        "Yalnız anatomic dead space",
+        "Yalnız residual volume",
+        "Tidal volume'ün tamamı"
+      ],
+      "answer": "Conducting airways'in anatomic dead space'i plus alveollerdeki functional dead space",
+      "explanation": "Slayt 32 (kalın): physiologic dead space includes the anatomic dead space of the conducting airways plus a functional dead space in the alveoli (air in alveoli not used for gas exchange). Slayt 44: anatomic + alveolar dead space.",
+      "source": "Slayt 32 · physiologic dead space"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Tidal volume'ün üstünde ek olarak alınabilen hava hacmi ve değeri hangisidir?",
+      "options": [
+        "Inspiratory reserve volume; ≈3000 mL",
+        "Expiratory reserve volume; ≈1200 mL",
+        "Inspiratory capacity; ≈3500 mL",
+        "Residual volume; ≈1200 mL"
+      ],
+      "answer": "Inspiratory reserve volume; ≈3000 mL",
+      "explanation": "Slayt 33 (kırmızı): the additional volume that can be inspired above tidal volume is called the inspiratory reserve volume, which is approximately 3000 mL.",
+      "source": "Slayt 33, 34 · lung volumes"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Tidal volume'ün altında ek olarak verilebilen hava hacmi hangisidir?",
+      "options": [
+        "Expiratory reserve volume; ≈1200 mL",
+        "Inspiratory reserve volume; ≈3000 mL",
+        "Functional residual capacity; ≈2400 mL",
+        "Tidal volume; ≈500 mL"
+      ],
+      "answer": "Expiratory reserve volume; ≈1200 mL",
+      "explanation": "Slayt 33 (kırmızı): the additional volume that can be expired below tidal volume is called the expiratory reserve volume, which is approximately 1200 mL.",
+      "source": "Slayt 33, 34 · lung volumes"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Spirometri ile ölçülemeyen akciğer hacmi hangisidir?",
+      "options": [
+        "Residual volume",
+        "Tidal volume",
+        "Inspiratory reserve volume",
+        "Expiratory reserve volume"
+      ],
+      "answer": "Residual volume",
+      "explanation": "Slayt 33 (kırmızı): the volume of gas remaining in the lungs after a maximal forced expiration is the residual volume, which is approximately 1200 mL and can not be measured by spirometry.",
+      "source": "Slayt 33, 34 · lung volumes"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Functional residual capacity hangi volümlerin toplamıdır?",
+      "options": [
+        "Expiratory reserve volume + residual volume (1200 + 1200 = 2400 mL)",
+        "Tidal volume + inspiratory reserve volume (3500 mL)",
+        "Inspiratory capacity + expiratory reserve volume (4700 mL)",
+        "Vital capacity + residual volume (5900 mL)"
+      ],
+      "answer": "Expiratory reserve volume + residual volume (1200 + 1200 = 2400 mL)",
+      "explanation": "Slayt 35 (kırmızı): Functional residual capacity: expiratory reserve volume + residual volume (1200 mL + 1200 mL = 2400 mL).",
+      "source": "Slayt 35, 36 · lung capacities"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Slayt 35'e göre vital capacity nasıl hesaplanır?",
+      "options": [
+        "Inspiratory capacity + expiratory reserve volume = 3500 + 1200 = 4700 mL",
+        "Tidal volume + inspiratory reserve volume = 3500 mL",
+        "Vital capacity + residual volume = 5900 mL",
+        "Expiratory reserve volume + residual volume = 2400 mL"
+      ],
+      "answer": "Inspiratory capacity + expiratory reserve volume = 3500 + 1200 = 4700 mL",
+      "explanation": "Slayt 35 (kırmızı 'Vital capacity :'): inspiratory capacity + expiratory reserve volume (3500 mL + 1200 mL = 4700 mL); maksimal inspirasyondan sonra verilebilen hacim.",
+      "source": "Slayt 35, 36 · lung capacities"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Vital capacity'yi azaltan faktör hangisidir?",
+      "options": [
+        "Yaş",
+        "Vücut büyüklüğü",
+        "Erkek cinsiyet",
+        "Fiziksel kondisyon"
+      ],
+      "answer": "Yaş",
+      "explanation": "Slayt 35: vital capacity'nin değeri body size, male gender ve physical conditioning ile artar, yaşla (age) azalır.",
+      "source": "Slayt 35 · vital capacity"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Inspiratory capacity ve total lung capacity değerleri hangisinde doğru verilmiştir?",
+      "options": [
+        "IC = TV + IRV = 3500 mL; TLC = VC + RV = 5900 mL",
+        "IC = ERV + RV = 2400 mL; TLC = 4700 mL",
+        "IC = 4700 mL; TLC = 3500 mL",
+        "IC = TV + ERV = 1700 mL; TLC = 6000 mL"
+      ],
+      "answer": "IC = TV + IRV = 3500 mL; TLC = VC + RV = 5900 mL",
+      "explanation": "Slayt 35 (kırmızı): Inspiratory capacity: TV + IRV (500 + 3000 = 3500 mL); Total lung capacity: tüm volümler, VC + RV (4700 + 1200 = 5900 mL).",
+      "source": "Slayt 35, 36 · lung capacities"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Slayt 36 şekline göre hangi eşleştirme YANLIŞTIR?",
+      "options": [
+        "Functional residual capacity — 3500 ml",
+        "Tidal volume — 500 ml",
+        "Vital capacity — 4700 ml",
+        "Total lung capacity — 5900 ml"
+      ],
+      "answer": "Functional residual capacity — 3500 ml",
+      "explanation": "Slayt 36 şekli: FUNCTIONAL REZIDUAL CAPACITY (2400 ml); 3500 ml inspiratory capacity'dir.",
+      "source": "Slayt 36 · şekil"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "İstirahatte soluk başına 500 mL ve dakikada 12 solukla minute ventilation kaç mL/dk'dır?",
+      "options": [
+        "6000 mL/dk",
+        "4200 mL/dk",
+        "1800 mL/dk",
+        "500 mL/dk"
+      ],
+      "answer": "6000 mL/dk",
+      "explanation": "Slayt 37 (kırmızı formül): Minute ventilation = Tidal volume × Respiratory rate = 500 ml/breath × 12 breaths/minute = 6000 ml/dk.",
+      "source": "Slayt 37 · minute ventilation"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Minute ventilation formülü hangisidir?",
+      "options": [
+        "Tidal volume × Respiratory rate",
+        "(Tidal volume – Dead space) × Respiratory rate",
+        "Vital capacity + Residual volume",
+        "Tidal volume – Dead space"
+      ],
+      "answer": "Tidal volume × Respiratory rate",
+      "explanation": "Slayt 37 (kırmızı): Minute ventilation = Tidal volume × Respiratory rate. (Tidal volume – Dead space) × Respiratory rate alveolar ventilation'dır (Slayt 41).",
+      "source": "Slayt 37 · minute ventilation"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "500 mL'lik bir inspirasyonda alveollere giren taze atmosfer havası kaç mL'dir?",
+      "options": [
+        "350 mL",
+        "500 mL",
+        "150 mL",
+        "650 mL"
+      ],
+      "answer": "350 mL",
+      "explanation": "Slayt 38–39: conducting airways ≈150 mL; inspirasyonda alveole ilk giren 150 mL önceki solukta hava yollarında kalan havadır; only 350 ml of new atmospheric air enters the alveoli.",
+      "source": "Slayt 38, 39 · dead space"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Her inspirasyonda alveollere hiç ulaşmayıp yalnızca hava yollarında gidip gelen, gaz değişimine izin vermeyen boşluğa ne denir?",
+      "options": [
+        "Anatomic dead space",
+        "Alveolar dead space",
+        "Residual volume",
+        "Functional residual capacity"
+      ],
+      "answer": "Anatomic dead space",
+      "explanation": "Slayt 40 (kalın): 500 mL'nin 150 mL'si alveollere ulaşmaz; bu hava yolları gaz değişimine izin vermediği için içindeki boşluk anatomic dead space olarak adlandırılır.",
+      "source": "Slayt 40 · anatomic dead space"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Alveolar ventilation formülü hangisidir?",
+      "options": [
+        "(Tidal volume – Dead space) × Respiratory rate",
+        "Tidal volume × Respiratory rate",
+        "Tidal volume + Dead space",
+        "Vital capacity × Respiratory rate"
+      ],
+      "answer": "(Tidal volume – Dead space) × Respiratory rate",
+      "explanation": "Slayt 41 (kırmızı): Alveolar ventilation = (Tidal volume – Dead space) × Respiratory rate; dakikada alveollere giren toplam taze hava.",
+      "source": "Slayt 41 · alveolar ventilation"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "Tidal volume 500 mL, dead space 150 mL ve solunum hızı 12/dk ise alveolar ventilation kaç mL/dk'dır?",
+      "options": [
+        "4200 mL/dk",
+        "6000 mL/dk",
+        "1800 mL/dk",
+        "5100 mL/dk"
+      ],
+      "answer": "4200 mL/dk",
+      "explanation": "Slayt 41 (kırmızı formül): (500 – 150) × 12 = 4200 mL/dk. Table 13-5'te B kişisi de 4200 mL/dk.",
+      "source": "Slayt 41, 42 · alveolar ventilation"
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "question": "Gaz değişiminin etkinliğinde hangisi doğrudur?",
+      "options": [
+        "Solunum derinliğini artırmak, eşdeğer bir hız artışından çok daha etkilidir",
+        "Solunum hızını artırmak derinliği artırmaktan daha etkilidir",
+        "Minute ventilation alveolar ventilation'dan daha önemlidir",
+        "Egzersiz derinlikten çok hızı artırır"
+      ],
+      "answer": "Solunum derinliğini artırmak, eşdeğer bir hız artışından çok daha etkilidir",
+      "explanation": "Slayt 42 (kalın): increased depth of breathing is far more effective in elevating alveolar ventilation than an equivalent increase in breathing rate; alveolar ventilation, minute ventilation'dan daha önemlidir; egzersiz hızdan çok derinliği artırır.",
+      "source": "Slayt 42 · depth vs rate"
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "question": "Table 13-5'te tidal volume 150 mL, frekans 40/dk olan A kişisinin alveolar ventilation'ı kaçtır?",
+      "options": [
+        "0 mL/dk",
+        "6000 mL/dk",
+        "4200 mL/dk",
+        "5100 mL/dk"
+      ],
+      "answer": "0 mL/dk",
+      "explanation": "Slayt 42, Table 13-5: A — minute ventilation 6000, anatomic dead-space ventilation 150 × 40 = 6000, alveolar ventilation 0.",
+      "source": "Slayt 42 · Table 13-5"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "question": "Table 13-5'e göre minute ventilation'ı aynı (6000 mL/dk) olan kişilerden alveolar ventilation'ı en yüksek olan hangisidir?",
+      "options": [
+        "C: tidal volume 1000 mL, frekans 6/dk → 5100 mL/dk",
+        "A: tidal volume 150 mL, frekans 40/dk → 0",
+        "B: tidal volume 500 mL, frekans 12/dk → 4200 mL/dk",
+        "Hepsi eşittir"
+      ],
+      "answer": "C: tidal volume 1000 mL, frekans 6/dk → 5100 mL/dk",
+      "explanation": "Slayt 42, Table 13-5: C kişisinde dead-space ventilation 150 × 6 = 900, alveolar ventilation 5100 mL/dk; derin-yavaş solunum en etkili.",
+      "source": "Slayt 42 · Table 13-5"
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "question": "Alveole ulaştığı halde kan akımı az ya da hiç olmayan alveollerdeki, gaz değişimine katılmayan havaya ne denir?",
+      "options": [
+        "Alveolar dead space",
+        "Anatomic dead space",
+        "Residual volume",
+        "Tidal volume"
+      ],
+      "answer": "Alveolar dead space",
+      "explanation": "Slayt 43 (kalın): bu hava alveolar dead space olarak bilinir; normal kişilerde oldukça küçüktür ama bazı akciğer hastalıklarında çok büyük olabilir.",
+      "source": "Slayt 43 · alveolar dead space"
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "question": "Physiologic dead space için hangisi doğrudur?",
+      "options": [
+        "Anatomic ve alveolar dead space'in toplamıdır; wasted ventilation da denir",
+        "Yalnız alveolar dead space'tir",
+        "Residual volume ile aynıdır",
+        "Gaz değişimine en çok katılan havadır"
+      ],
+      "answer": "Anatomic ve alveolar dead space'in toplamıdır; wasted ventilation da denir",
+      "explanation": "Slayt 44 (kalın): the sum of the anatomic and alveolar dead spaces is known as the physiologic dead space; also known as wasted ventilation.",
+      "source": "Slayt 44 · physiologic dead space"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Birincil solunum kasları",
+      "back": "External intercostal muscles + diaphragm",
+      "source": "Slayt 19"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "External intercostals ↔ diaphragm",
+      "back": "Kaburga/sternum yükselir, ön–arka boyut ↑ ↔ aşağı iner, dikey boyut ↑",
+      "source": "Slayt 20"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Sakin ekspirasyon",
+      "back": "Kaslar gevşer → hacim ↓ → basınç ↑ → hava çıkar",
+      "source": "Slayt 21"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "İnspirasyon sırası",
+      "back": "Kas kasılır → thorax ↑ → P_ip daha subatmosferik → transpulmonary ↑ → akciğer ↑ → P_alv subatmosferik → hava girer",
+      "source": "Slayt 24"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Surface tension",
+      "back": "Hava–su ara yüzünde su molekülleri arası çekim; alveol küçülmeye çalışır",
+      "source": "Slayt 26"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Surfactant",
+      "back": "Type II salgılar; phospholipid + protein; surface tension ↓, compliance ↑",
+      "source": "Slayt 28, 29, 31"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Surfactant salgısı",
+      "back": "Derin soluk ↑ (type II gerilir) · küçük, sabit soluk ↓ · fetüste late gestation",
+      "source": "Slayt 29, 31"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Respiratory Distress Syndrome of the Newborn",
+      "back": "Prematürede surfactant yapan hücreler olgunlaşmamış",
+      "source": "Slayt 30"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Lung volumes (mL)",
+      "back": "TV 500 · IRV 3000 · ERV 1200 · RV 1200 (spirometriyle ölçülemez)",
+      "source": "Slayt 32, 33"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Lung capacities (mL)",
+      "back": "IC 3500 · FRC 2400 · VC 4700 · TLC 5900",
+      "source": "Slayt 35"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Vital capacity",
+      "back": "IC + ERV; vücut büyüklüğü, erkek, kondisyonla ↑; yaşla ↓",
+      "source": "Slayt 35"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "Minute ventilation",
+      "back": "TV × RR = 500 × 12 = 6000 mL/dk",
+      "source": "Slayt 37"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "Alveolar ventilation",
+      "back": "(TV – DS) × RR = 350 × 12 = 4200 mL/dk",
+      "source": "Slayt 41"
+    },
+    {
+      "id": "c14",
+      "type": "card",
+      "front": "Depth ↔ rate",
+      "back": "Derinliği artırmak alveolar ventilation için çok daha etkili",
+      "source": "Slayt 42"
+    },
+    {
+      "id": "c15",
+      "type": "card",
+      "front": "Dead space türleri",
+      "back": "Anatomic (≈150 mL hava yolu) + alveolar (kansız alveol) = physiologic (wasted ventilation)",
+      "source": "Slayt 40, 43, 44"
+    }
+  ]
+}

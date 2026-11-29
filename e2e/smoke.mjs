@@ -42,6 +42,7 @@ const TOPO_SETS = ['damarlar', 'lenf', 'sinirler', 'govde', 'klinik'].map((k) =>
 const TOPO_DAMAR = TOPO_SETS[0];
 const FIZ_SETS = [1, 2, 3, 4, 5].map((k) => readJson(`../content/fizyoloji-sinir-${k}.json`));
 const SOL_SETS = [1, 2, 3, 4, 5, 6].map((k) => readJson(`../content/fizyoloji-solunum-${k}.json`));
+const SYS_SETS = [1, 2, 3, 4, 5, 6].map((k) => readJson(`../content/fizyoloji-solunum-sistemi-${k}.json`));
 const MANIFEST = readJson('../content/manifest.json');
 const PKG_VERSION = readJson('../package.json').version;
 const H8_ITEMS = H8.items.length;
@@ -590,20 +591,41 @@ try {
   await page.keyboard.press('Escape');
   await page.getByRole('heading', { name: 'Fizyoloji 1' }).waitFor();
   check(
-    'Fizyoloji 1: 6 Solunum seti hazır, her birinde konu anlatımı',
+    'Fizyoloji 1: 6 Solunum Fizyolojisi seti hazır, her birinde konu anlatımı',
     (
       await Promise.all(
         SOL_SETS.map((x) => setCard(page, x.name).getByRole('button', { name: /Konu anlatımı/ }).count())
       )
     ).every((n) => n === 1)
   );
-  await studySet(page, 'Solunum 2', 'Konu anlatımı');
+  await studySet(page, 'Solunum Fizyolojisi 2', 'Konu anlatımı');
   await page.getByText('İçindekiler').first().waitFor();
   const solText = await page.locator('[data-lesson-section]').allInnerTexts();
   check(
     'Fizyoloji 1: solunum anlatımında akciğer hacim ve kapasiteleri tablosu',
     solText.length === SOL_SETS[1].lesson.length && solText.some((t) => t.includes('5900 ml') && t.includes('2400 ml')),
     `${solText.length} bölüm`
+  );
+  await page.keyboard.press('Escape');
+  await page.getByRole('heading', { name: 'Fizyoloji 1' }).waitFor();
+  check(
+    'Fizyoloji 1: 6 Solunum Sistemi seti hazır, her birinde konu anlatımı',
+    (
+      await Promise.all(
+        SYS_SETS.map((x) => setCard(page, x.name).getByRole('button', { name: /Konu anlatımı/ }).count())
+      )
+    ).every((n) => n === 1)
+  );
+  await studySet(page, 'Solunum Sistemi 4', 'Konu anlatımı');
+  await page.getByText('İçindekiler').first().waitFor();
+  const sysText = await page.locator('[data-lesson-section]').allInnerTexts();
+  check(
+    'Fizyoloji 1: Solunum Sistemi anlatımında sola/sağa kayma ve Table 13-8 tabloları',
+    sysText.length === SYS_SETS[3].lesson.length &&
+      (await page.locator('[data-lesson-section] table').count()) >= 5 &&
+      sysText.some((t) => t.includes('Hb F') && t.includes('2,3-DPG ↑')) &&
+      sysText.some((t) => t.includes('197 ml')),
+    `${sysText.length} bölüm`
   );
   await page.keyboard.press('Escape');
   await page.getByRole('heading', { name: 'Fizyoloji 1' }).waitFor();

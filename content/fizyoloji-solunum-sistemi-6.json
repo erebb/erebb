@@ -1,0 +1,699 @@
+{
+  "name": "Solunum Sistemi 6 · Klirens, solunum dışı işlevler, terimler, kanatlı solunumu",
+  "lesson": [
+    {
+      "title": "Respiratory clearance",
+      "body": "- Akciğerlerin iç yüzey alanı **vücut yüzeyinin ≈125 katıdır** → çevresel maddeler için önemli bir giriş yolu; bazı **tarım kimyasallarının solunması** önemli sağlık tehlikesidir.\n- Solunan partiküllerin uzaklaştırılmasına **respiratory clearance** denir. İki tipi vardır: **upper respiratory clearance** ve **alveolar clearance**; hangisinin işleyeceği partikülün ne kadar derine solunduğuna bağlıdır.\n- Solunum yolu zarına çöken partiküller **deposited** (çökmüş) sayılır.\n\n### Physical forces of deposition (Slayt 128)\n| Kuvvet | Açıklama |\n|---|---|\n| **Gravitational settling (sedimentation)** | Yerçekimi ve partikül kütlesi yüzünden çökme; **kütlesi büyük olan daha hızlı** çöker |\n| **Inertia** | Kütlesi yüzünden partikül, hava döndüğünde **düz gitmeye devam eder**; bronşiollerin dallanması **inertial deposition** için büyük fırsat yaratır |\n| **Brownian motion** | **Submikronik (< 0,3 μm)** partiküller; hava molekülü çarpmasıyla rastgele hareket; yüzey alanının hava yolu çapına göre büyük olduğu **çok küçük hava yollarında** en önemlidir |\n\n- Figure 9-25: **0,1–1,0 μm** arasındaki partiküller brownian motion, sedimentation ve inertial impaction'dan **en az etkilenir** (en az çöker).\n\n### Upper respiratory tract clearance\n- **Alveolar ducts'ın kraniyalinde** çöken partiküller **hareketli mucous blanket** ile uzaklaştırılır.\n- Mucous blanket hava yolu epitelinin yüzeyindedir; **alveol sıvısı ve mukus salgılayan hücrelerden** gelir.\n- Epitelin **cilia**'sı onu **farinkse doğru ≈15 mm/dk** hızla taşır; memeliler mukusu ve partikülleri **yutar**.\n\n### Alveolar clearance (partiküller genellikle < 1 μm)\n1. Alveolde **macrophage tarafından phagocytized** edilir ya da serbest kalır; \"dust\"-laden macrophage ya da serbest partikül alveol sıvı filmiyle birlikte **mucous blanket'e** yönlenebilir.\n2. Alveolün **interstitial space**'ine girip akciğerle seri bağlı **lymph nodes**'a **taşınır**.\n3. **Çözünüp** solüsyon halinde **lenfe ya da kana** geçer.\n4. Fagosite edilemeyen ya da çözünmeyen partiküller **yerel bağ doku reaksiyonu** uyarıp akciğerde **izole (sequestered)** olur: **asbestosis**, **silicosis**; sanayi bölgelerindeki köpek ve kedilerde kömür tozuna bağlı **anthracosis**.",
+      "source": "Slayt 127–131"
+    },
+    {
+      "title": "Nonrespiratory functions: panting ve purring",
+      "body": "### Panting\n- Birçok türde görülür, en iyi **köpekte** tanımlanmıştır.\n- Köpeğin solunum merkezi olağan uyaranlara ek olarak **vücut iç (core) sıcaklığına** da yanıt verir.\n- Panting **dead space ventilation'ı artırır**; mukozalardan **su buharlaşmasıyla** vücudu soğutur.\n\n| Panting deseni | Soğutma |\n|---|---|\n| **1)** Burundan al, burundan ver | **En az soğutma**: inhalasyonda eklenen ısı ve su ekshalasyonda kısmen geri kazanılır |\n| **2)** Burundan al, burun ve ağızdan ver | **Daha etkili**: burun ağza göre geniş yüzey alanı sunar; nasal mucosa ve nasal glands su ekler |\n| **3)** Burun ve ağızdan al, burun ve ağızdan ver | 2'ye benzer; **daha büyük tidal volume** sağlar (efor sırasında gerekebilir) |\n\n- Havanın burundan ya da ağızdan verilen oranını değiştirerek köpek, panting'in **frekansını ya da tidal volume'ünü değiştirmeden** ısı kaybını ayarlayabilir.\n\n### Purring\n- Kedigillerin bazı üyelerinde; evcil kedilerin çoğunda hem **duyulur hem ele gelir (palpable)**.\n- **Diyafram ile intrinsic laryngeal muscles**'ın çok düzenli, **dönüşümlü** aktivasyonundan doğar: **saniyede 25 kez**, **hem inspirasyonda hem ekspirasyonda**.\n- Larinks kasları kasılır → vocal cords kapanır → larinks kasları gevşerken **diyafram kasılır** → hava girişi açılmakta olan vocal cords'u titreştirir → purring sesi. Döngü inspirasyon bitene kadar 25/sn tekrarlanır.\n- **Ekspirasyonda** aynı sıra olur, ama **diyafram kasılmaz**; hava çıkışı (ve titreşim) **akciğer recoil'iyle** sağlanır.\n- Nedeni **bilinmiyor**; kediler **memnunken, hastayken ve uykuda** mırlar. Aralıklı inspirasyon–ekspirasyon sayesinde **yüzeysel solunumda daha etkin ventilasyon** sağlayabilir.",
+      "source": "Slayt 132–135"
+    },
+    {
+      "title": "Descriptive terms ve patolojik durumlar",
+      "body": "| Terim | Anlamı |\n|---|---|\n| **Anoxia** | Kelime anlamıyla **oksijensizlik**; O₂ azalması için kullanılmamalı, o durumda **hypoxia** uygundur |\n| **Hypercapnia / hypocapnia** | Kanda CO₂'nin **fazlalığı / azlığı** |\n| **Asphyxia** | **Hypoxia + hypercapnia** birlikte; ikisi ayrı ayrı olabilir ama yalnız birlikteliği asphyxia'dır (örn. kapalı alanda solumak) |\n| **Cyanosis** | Deri ve mukozaların **mavimsi–mor** rengi; yoğunluğu Hb'nin **deoksijenasyon derecesine** bağlı; sistemikse kanın yetersiz oksijenlenmesi, **lokalse muhtemelen kan akımı tıkanması** |\n| **Emphysema** | **Alveol zarlarının yıkımı** → difüzyon alanı küçülür; sıklıkla **chronic bronchitis** ile birlikte; ekspirasyon için gereken alveol içi pozitif basınç artar |\n| **Pneumonia** | Akciğerin inflamatuvar durumu; alveoller **sıvı ve hücre artıklarıyla** dolar |\n| **Atelectasis** | **Alveollerin kollapsı**; **hava yolu tıkanması** ve **surfactant eksikliği** yapabilir |\n\n### Hypoxia tipleri\n| Tip | Neden |\n|---|---|\n| **Hypoxic hypoxia** | Arteriyel kanda **PO₂ düşüşü** |\n| **Anemic hypoxia** | **Anemi**de O₂ dokulara taşınamaz (**PO₂ normal**) |\n| **Stagnant (ischemic) hypoxia** | **Kan akımının azalması** |\n| **Histotoxic hypoxia** | Doku O₂'yi **kullanamaz**; **siyanür** gibi zehirlenme |",
+      "source": "Slayt 136–138"
+    },
+    {
+      "title": "Avian respiration",
+      "body": "- **The respiratory apparatus of birds is decidedly different from that of mammals.**\n- Ses organı **syrinx**, farinks yakınında değil, **trakeanın çatallanmasında, akciğerlerin yakınındadır**.\n- **Trakea halkaları memelilerdeki gibi tamdır.**\n- Gaz değişimini yine **akciğerler** yapar, ama akciğerler solunum sırasında **genişleyip daralmaz**; görece **küçüktür** ve **kaburgalara tutunarak sabitlenmiştir**.\n- Akciğer ve hava keselerine trakeadan **primary, secondary ve tertiary bronchi (parabronchi)** gider.\n- **Dokuz hava kesesi** vardır:\n\n| Grup | Keseler |\n|---|---|\n| **Cranial group** | **2 cervical**, **2 cranial thoracic**, **1 clavicular** |\n| **Caudal group** | **2 caudal thoracic**, **2 abdominal** |\n\n- Hava keseleri toraks ve abdomende yer kaplar; birçoğunun kemiklere **diverticula**'sı vardır → kemikler **pneumatic** olur. Evcil türlerde en belirgin pneumatic kemik **humerus**'tur (işlevi bilinmiyor).\n- Figure 9-27: **paleopulmonic** ve **neopulmonic parabronchi**, secondary bronchi, primary bronchus; hava keseleri akciğerin uzantılarıdır ve hava akımı için **körük (bellows)** gibi çalışır.\n- Kuşlarda **diyafram yoktur** → toraks ve abdomen arasında ayrım yoktur. Her siklusta **tüm vücut hacmi** değişir; enerji **vücut duvarı iskelet kaslarından** gelir.\n- **Ekspirasyon:** vücut duvarı kasları **kasılır** → vücut hacmi ↓ → hava kesesi basıncı ↑ → hava akciğerlerden geçip dışarı çıkar. **İnspirasyon:** kaslar **gevşer**, vücut hacmi ↑.\n\n! Kuş: syrinx trakea çatalında · trakea halkaları tam · akciğer sabit, genişlemez · 9 hava kesesi · humerus pneumatic · diyafram yok.",
+      "source": "Slayt 139–142"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Slayt 127'ye göre akciğerlerin iç yüzey alanı vücut yüzeyinin yaklaşık kaç katıdır?",
+      "options": [
+        "≈125 katı",
+        "≈12,5 katı",
+        "≈1250 katı",
+        "≈2 katı"
+      ],
+      "answer": "≈125 katı",
+      "explanation": "Slayt 127: the surface area of the inner aspects of the lungs is about 125 times larger than the surface area of the body; bu yüzden akciğerler çevresel maddeler için önemli bir maruziyet yoludur.",
+      "source": "Slayt 127 · respiratory clearance"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Solunan partiküllerin akciğerden uzaklaştırılmasına ne denir ve kaç tipi vardır?",
+      "options": [
+        "Respiratory clearance; upper respiratory clearance ve alveolar clearance",
+        "Deposition; gravitational ve inertial",
+        "Panting; nazal ve oral",
+        "Ventilation; minute ve alveolar"
+      ],
+      "answer": "Respiratory clearance; upper respiratory clearance ve alveolar clearance",
+      "explanation": "Slayt 127: the removal of particles that have been inhaled into the lungs is called respiratory clearance; iki tipi upper respiratory clearance ve alveolar clearance'tır; solunum yolu zarına çöken partiküller deposited sayılır.",
+      "source": "Slayt 127 · respiratory clearance"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Kütlesi büyük partiküllerin daha hızlı çöktüğü deposition kuvveti hangisidir?",
+      "options": [
+        "Gravitational settling (sedimentation)",
+        "Inertia",
+        "Brownian motion",
+        "Mucous blanket"
+      ],
+      "answer": "Gravitational settling (sedimentation)",
+      "explanation": "Slayt 128: gravitational settling (sedimentation) causes deposition simply because of the force of gravity and the mass of the particle; particles of greater mass settle out more rapidly.",
+      "source": "Slayt 128 · deposition"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Hava akımı yön değiştirdiğinde partikülün kütlesi yüzünden düz gitmeye devam edip çökmesine ne denir?",
+      "options": [
+        "Inertia (inertial deposition)",
+        "Brownian motion",
+        "Sedimentation",
+        "Phagocytosis"
+      ],
+      "answer": "Inertia (inertial deposition)",
+      "explanation": "Slayt 128: inertia accounts for the deposition of particles when, because of their mass, they continue forward as the air makes a turn; bronşiollerin dallanması inertial deposition için büyük fırsat yaratır.",
+      "source": "Slayt 128 · inertia"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Brownian motion ile deposition için hangisi doğrudur?",
+      "options": [
+        "Submikronik (< 0,3 μm) partiküllerde; en çok çok küçük hava yollarında önemlidir",
+        "En büyük partiküllerde önemlidir",
+        "Trakeada en önemlidir",
+        "Yalnız yerçekimiyle olur"
+      ],
+      "answer": "Submikronik (< 0,3 μm) partiküllerde; en çok çok küçük hava yollarında önemlidir",
+      "explanation": "Slayt 128: brownian motion accounts for the deposition of submicronic particles (less than 0.3 μm), hava molekülü çarpmasıyla rastgele hareket; most significant in extremely small airways where the surface area is large relative to the airway diameter.",
+      "source": "Slayt 128 · brownian motion"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Figure 9-25'e göre birleşik deposition kuvvetlerinden en az etkilenen (en az çöken) partikül boyutu hangisidir?",
+      "options": [
+        "0,1–1,0 μm",
+        "< 0,05 μm",
+        "2–5 μm",
+        "> 10 μm"
+      ],
+      "answer": "0,1–1,0 μm",
+      "explanation": "Slayt 128, Figure 9-25: particles in the range of 0.1 to 1.0 μm are those least affected by combined brownian motion, sedimentation, and inertial impaction.",
+      "source": "Slayt 128 · Figure 9-25"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Upper respiratory tract clearance için hangisi doğrudur?",
+      "options": [
+        "Alveolar ducts'ın kraniyalinde çöken partiküller cilia ile farinkse ≈15 mm/dk hızla taşınan mucous blanket ile uzaklaştırılır",
+        "Partiküller macrophage ile lenf düğümlerine taşınır",
+        "Mucous blanket alveollere doğru hareket eder",
+        "Partiküller farinkse ulaşınca öksürükle atılır, yutulmaz"
+      ],
+      "answer": "Alveolar ducts'ın kraniyalinde çöken partiküller cilia ile farinkse ≈15 mm/dk hızla taşınan mucous blanket ile uzaklaştırılır",
+      "explanation": "Slayt 129 (kalın 'Upper Respiratory Tract Clearance'): removal of particles deposited cranial to the alveolar ducts is accomplished by the moving mucous blanket; propelled toward the pharynx at about 15 mm/min by cilia; mammals swallow the mucinous fluid and particles.",
+      "source": "Slayt 129 · upper tract clearance"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Mucous blanket'in farinkse doğru taşınma hızı yaklaşık ne kadardır?",
+      "options": [
+        "≈15 mm/dk",
+        "≈1,5 mm/dk",
+        "≈150 mm/dk",
+        "≈15 cm/sn"
+      ],
+      "answer": "≈15 mm/dk",
+      "explanation": "Slayt 129: the mucous blanket ... is propelled toward the pharynx at a rate of about 15 mm/min by cilia of the epithelial cells.",
+      "source": "Slayt 129 · mucous blanket"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Mucous blanket hangi kaynaklardan oluşur?",
+      "options": [
+        "Alveol sıvısı ve hava yolu boyunca mukus salgılayan hücreler",
+        "Yalnız tükürük bezleri",
+        "Plevra sıvısı",
+        "Surfactant ve kan plazması"
+      ],
+      "answer": "Alveol sıvısı ve hava yolu boyunca mukus salgılayan hücreler",
+      "explanation": "Slayt 129: this blanket of mucinous fluid is located on the surface of the epithelial cells lining the airways and is derived from alveolar fluid and mucus-secreting cells along the airways.",
+      "source": "Slayt 129 · mucous blanket"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Alveolar clearance mekanizmalarından hangisi slaytta YOKTUR?",
+      "options": [
+        "Partiküllerin cilia ile doğrudan alveolden farinkse taşınması",
+        "Macrophage'ın partikülü phagocytize etmesi",
+        "Partikülün interstitial space'e girip lymph nodes'a taşınması",
+        "Partikülün çözünüp lenfe ya da kana geçmesi"
+      ],
+      "answer": "Partiküllerin cilia ile doğrudan alveolden farinkse taşınması",
+      "explanation": "Slayt 130–131: alveollere çöken partiküller (genellikle < 1 μm) macrophage ile phagocytized edilir ya da serbest kalır ve mucous blanket'e yönlenir; interstitial space'e girip lymph nodes'a taşınır; çözünüp lenfe/kana geçer; ya da sequestered olur. Alveollerde cilia yoktur (Slayt 7).",
+      "source": "Slayt 130, 131 · alveolar clearance"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Alveollere ulaşan partiküller genellikle hangi boyuttadır?",
+      "options": [
+        "< 1 μm",
+        "> 10 μm",
+        "5–10 μm",
+        "Boyut önemsizdir"
+      ],
+      "answer": "< 1 μm",
+      "explanation": "Slayt 130: particles can escape gravitational and inertial forces and be deposited in the alveoli; these particles are usually smaller than 1 μm in diameter.",
+      "source": "Slayt 130 · alveolar clearance"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Fagosite edilemeyen ya da çözünmeyen partiküllerin yerel bağ doku reaksiyonuyla akciğerde izole edilmesine örnek hangisidir?",
+      "options": [
+        "Asbestosis, silicosis ve anthracosis",
+        "Pneumonia",
+        "Atelectasis",
+        "Emphysema"
+      ],
+      "answer": "Asbestosis, silicosis ve anthracosis",
+      "explanation": "Slayt 131: such particles could stimulate a local connective tissue reaction and be sequestered within the lung, e.g., asbestosis and silicosis; dogs and cats living in highly industrialized areas have shown signs of anthracosis caused by inhalation of coal dust.",
+      "source": "Slayt 131 · sequestration"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Sanayi bölgelerinde yaşayan köpek ve kedilerde kömür tozu solunmasına bağlı durum hangisidir?",
+      "options": [
+        "Anthracosis",
+        "Silicosis",
+        "Asbestosis",
+        "Atelectasis"
+      ],
+      "answer": "Anthracosis",
+      "explanation": "Slayt 131: dogs and cats living in highly industrialized areas have shown signs of anthracosis caused by inhalation of coal dust.",
+      "source": "Slayt 131 · anthracosis"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Panting için hangisi doğrudur?",
+      "options": [
+        "En iyi köpekte tanımlanmıştır; dead space ventilation'ı artırır ve buharlaşmayla soğutur",
+        "Alveolar ventilation'ı artırarak O₂ alımını yükseltir",
+        "Yalnız kedilerde görülür",
+        "Dead space ventilation'ı azaltır"
+      ],
+      "answer": "En iyi köpekte tanımlanmıştır; dead space ventilation'ı artırır ve buharlaşmayla soğutur",
+      "explanation": "Slayt 132 (kırmızı 'Panting'): prevalent among many animal species and best described in the dog; dead space ventilation is increased by panting, which provides for body cooling by evaporation of water from the mucous membranes.",
+      "source": "Slayt 132 · panting"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Köpeğin solunum merkezi olağan uyaranlara ek olarak neye yanıt verir?",
+      "options": [
+        "Vücut iç (core) sıcaklığına",
+        "Kan glukozuna",
+        "Işığa",
+        "Kan basıncına"
+      ],
+      "answer": "Vücut iç (core) sıcaklığına",
+      "explanation": "Slayt 132 (kırmızı 'Panting'): the respiratory center of the dog responds not only to the usual stimuli but also to body core temperature.",
+      "source": "Slayt 132 · panting"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Panting desenlerinden en az soğutma sağlayan hangisidir ve neden?",
+      "options": [
+        "Burundan alıp burundan vermek (desen 1); eklenen ısı ve su ekshalasyonda kısmen geri kazanılır",
+        "Burundan alıp burun ve ağızdan vermek (desen 2)",
+        "Burun ve ağızdan alıp burun ve ağızdan vermek (desen 3)",
+        "Hepsi eşit soğutur"
+      ],
+      "answer": "Burundan alıp burundan vermek (desen 1); eklenen ısı ve su ekshalasyonda kısmen geri kazanılır",
+      "explanation": "Slayt 133: the least amount of cooling is accomplished by inhaling and exhaling through the nose (pattern 1) because the heat and water added to the air during inhalation are partially regained during exhalation.",
+      "source": "Slayt 133 · panting desenleri"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Panting desen 2'nin (burundan alıp burun ve ağızdan vermek) daha etkili olmasının nedeni nedir?",
+      "options": [
+        "Burun ağza göre geniş yüzey alanı sunar; nasal mucosa ve nasal glands su ekler",
+        "Ağız daha geniş yüzey alanı sunar",
+        "Tidal volume en büyüktür",
+        "Hava hiç nemlendirilmez"
+      ],
+      "answer": "Burun ağza göre geniş yüzey alanı sunar; nasal mucosa ve nasal glands su ekler",
+      "explanation": "Slayt 133: pattern 2 is more effective because air entering the nose is exposed to a large surface area as compared to the mouth, and water is added by the nasal mucosa and nasal glands.",
+      "source": "Slayt 133 · panting desenleri"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Efor sırasında gerekebilecek daha büyük tidal volume'ü hangi panting deseni sağlar?",
+      "options": [
+        "Desen 3: burun ve ağızdan alıp burun ve ağızdan vermek",
+        "Desen 1: yalnız burun",
+        "Desen 2: burundan alıp burun ve ağızdan vermek",
+        "Hiçbiri"
+      ],
+      "answer": "Desen 3: burun ve ağızdan alıp burun ve ağızdan vermek",
+      "explanation": "Slayt 133: pattern 3 is somewhat similar to pattern 2, except that inhalation through the mouth and the nose permits a greater tidal volume, which might be required during times of exertion.",
+      "source": "Slayt 133 · panting desenleri"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Köpek, panting'de havanın burundan ya da ağızdan verilme oranını değiştirerek ne elde eder?",
+      "options": [
+        "Frekansı ya da tidal volume'ü değiştirmeden ısı kaybını ayarlar",
+        "O₂ alımını artırır",
+        "CO₂ atılımını durdurur",
+        "Ses üretir"
+      ],
+      "answer": "Frekansı ya da tidal volume'ü değiştirmeden ısı kaybını ayarlar",
+      "explanation": "Slayt 133: the advantage of changing the relative amount of air exhaled either through the nose or mouth is that the dog can modulate the amount of heat dissipated without changing the frequency or tidal volume.",
+      "source": "Slayt 133 · panting"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Purring'i oluşturan mekanizma hangisidir?",
+      "options": [
+        "Diyafram ve intrinsic laryngeal muscles'ın saniyede 25 kez dönüşümlü aktivasyonu",
+        "Yalnız diyaframın sürekli kasılması",
+        "Vocal cords'un saniyede 2 kez titreşmesi",
+        "Yalnız ekspirasyonda yumuşak damağın titreşmesi"
+      ],
+      "answer": "Diyafram ve intrinsic laryngeal muscles'ın saniyede 25 kez dönüşümlü aktivasyonu",
+      "explanation": "Slayt 134 (kırmızı 'Purring'): the purr results from a highly regular, alternating activation of the diaphragm and of the intrinsic laryngeal muscles at a frequency of 25 times/second during both inspiration and expiration.",
+      "source": "Slayt 134 · purring"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Purring'de inspirasyon sırasındaki olay sırası hangisidir?",
+      "options": [
+        "Larinks kasları kasılıp vocal cords'u kapatır; sonra gevşerken diyafram kasılır ve giren hava açılan vocal cords'u titreştirir",
+        "Diyafram ve larinks kasları aynı anda kasılır",
+        "Vocal cords sürekli açık kalır",
+        "Larinks kasları hiç kasılmaz"
+      ],
+      "answer": "Larinks kasları kasılıp vocal cords'u kapatır; sonra gevşerken diyafram kasılır ve giren hava açılan vocal cords'u titreştirir",
+      "explanation": "Slayt 134 (kırmızı 'Purring'): contraction of the laryngeal muscles closes the vocal cords; the laryngeal muscles then relax while the diaphragm contracts; air inflow vibrates the vocal cords and results in the purring sound while they are opening.",
+      "source": "Slayt 134 · purring"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Purring'de ekspirasyon fazı inspirasyondan nasıl ayrılır?",
+      "options": [
+        "Diyafram kasılmaz; hava çıkışı ve titreşim akciğer recoil'iyle sağlanır",
+        "Larinks kasları hiç kasılmaz",
+        "Döngü saniyede 2 kez tekrarlanır",
+        "Ekspirasyonda purring olmaz"
+      ],
+      "answer": "Diyafram kasılmaz; hava çıkışı ve titreşim akciğer recoil'iyle sağlanır",
+      "explanation": "Slayt 135 (kırmızı 'Purring'): the same sequence occurs during expiration, except that the diaphragm does not contract, and air outflow and hence vibration of the vocal cord is accomplished by recoil of the lungs.",
+      "source": "Slayt 135 · purring"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Kedilerde purring için hangisi doğrudur?",
+      "options": [
+        "Nedeni bilinmiyor; kediler memnunken, hastayken ve uykuda mırlar",
+        "Yalnız memnunken mırlarlar",
+        "Nedeni termoregülasyondur",
+        "Yalnız yavrularda görülür"
+      ],
+      "answer": "Nedeni bilinmiyor; kediler memnunken, hastayken ve uykuda mırlar",
+      "explanation": "Slayt 135 (kırmızı 'Purring'): the reason for purring in cats is not known. Cats purr when they are contented, sick, and asleep; yüzeysel solunumda daha etkin ventilasyon sağlayabilir.",
+      "source": "Slayt 135 · purring"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Slayt 135'e göre purring solunuma nasıl katkı sağlayabilir?",
+      "options": [
+        "Aralıklı inspirasyon ve ekspirasyon sayesinde yüzeysel solunumda daha etkin ventilasyon",
+        "Dead space'i artırarak soğutma",
+        "Surfactant salgısını artırma",
+        "Kan pH'ını düşürme"
+      ],
+      "answer": "Aralıklı inspirasyon ve ekspirasyon sayesinde yüzeysel solunumda daha etkin ventilasyon",
+      "explanation": "Slayt 135 (kırmızı 'Purring'): purring might provide for more effective ventilation during periods of shallow breathing because of the intermittent inspiration and expiration that is provided.",
+      "source": "Slayt 135 · purring"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Anoxia terimi için hangisi doğrudur?",
+      "options": [
+        "Kelime anlamı oksijensizliktir; O₂ azalması için hypoxia kullanılmalıdır",
+        "O₂ azalmasını anlatmak için en uygun terimdir",
+        "Kanda CO₂ fazlalığıdır",
+        "Hypoxia ve hypercapnia birlikteliğidir"
+      ],
+      "answer": "Kelime anlamı oksijensizliktir; O₂ azalması için hypoxia kullanılmalıdır",
+      "explanation": "Slayt 136 (kırmızı 'Anoxia'): anoxia literally means without oxygen, and it should not be used to describe conditions of decreased oxygen; in such a case, hypoxia is more appropriate.",
+      "source": "Slayt 136 · anoxia"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Arteriyel PO₂ normal olduğu halde O₂'nin dokulara yeterince taşınamadığı hypoxia tipi hangisidir?",
+      "options": [
+        "Anemic hypoxia",
+        "Hypoxic hypoxia",
+        "Stagnant (ischemic) hypoxia",
+        "Histotoxic hypoxia"
+      ],
+      "answer": "Anemic hypoxia",
+      "explanation": "Slayt 136 (kırmızı 'Anoxia,' paragrafı): anemic hypoxia — in case of anemia O₂ can not be carried out to the tissues (PO₂ level is normal). Hypoxic hypoxia arteriyel PO₂ düşüşüdür.",
+      "source": "Slayt 136 · hypoxia tipleri"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Siyanür zehirlenmesinde dokunun O₂'yi kullanamamasıyla oluşan hypoxia tipi hangisidir?",
+      "options": [
+        "Histotoxic hypoxia",
+        "Anemic hypoxia",
+        "Hypoxic hypoxia",
+        "Stagnant hypoxia"
+      ],
+      "answer": "Histotoxic hypoxia",
+      "explanation": "Slayt 136: histotoxic hypoxia — the tissue can not use O₂ due to poisoning like cyanure (siyanür).",
+      "source": "Slayt 136 · hypoxia tipleri"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Hypoxia tipleriyle nedenleri eşleştirmesinden hangisi YANLIŞTIR?",
+      "options": [
+        "Stagnant (ischemic) hypoxia — arteriyel PO₂'nin düşmesi",
+        "Hypoxic hypoxia — arteriyel PO₂'nin düşmesi",
+        "Anemic hypoxia — anemi, PO₂ normal",
+        "Histotoxic hypoxia — dokunun O₂'yi kullanamaması"
+      ],
+      "answer": "Stagnant (ischemic) hypoxia — arteriyel PO₂'nin düşmesi",
+      "explanation": "Slayt 136: stagnant (ischemic) hypoxia kan akımının azalmasıdır; arteriyel PO₂ düşüşü hypoxic hypoxia'dır.",
+      "source": "Slayt 136 · hypoxia tipleri"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Hypercapnia ve hypocapnia neyi ifade eder?",
+      "options": [
+        "Kanda CO₂'nin sırasıyla fazlalığını ve azlığını",
+        "Kanda O₂'nin fazlalığını ve azlığını",
+        "Solunum hızının artmasını ve azalmasını",
+        "Kan pH'ının artmasını ve azalmasını"
+      ],
+      "answer": "Kanda CO₂'nin sırasıyla fazlalığını ve azlığını",
+      "explanation": "Slayt 136 (kırmızı 'Hypercapnia and hypocapnia'): refer to excess and reduced amounts of carbon dioxide, respectively, in the blood.",
+      "source": "Slayt 136 · hypercapnia"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Asphyxia için hangisi doğrudur?",
+      "options": [
+        "Hypoxia ile hypercapnia'nın birlikteliğidir (örn. kapalı alanda solumak)",
+        "Yalnız hypoxia'dır",
+        "Yalnız hypercapnia'dır",
+        "Hypocapnia ile hyperoxia birlikteliğidir"
+      ],
+      "answer": "Hypoxia ile hypercapnia'nın birlikteliğidir (örn. kapalı alanda solumak)",
+      "explanation": "Slayt 136 (kırmızı 'Asphyxia'): asphyxia is a condition of hypoxia combined with hypercapnia; ikisi ayrı ayrı olabilir ama only their combination results in asphyxia (breathing into a closed space is an example).",
+      "source": "Slayt 136 · asphyxia"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Cyanosis için hangisi doğrudur?",
+      "options": [
+        "Deri ve mukozaların mavimsi–mor rengidir; yoğunluğu Hb'nin deoksijenasyon derecesine bağlıdır, lokal ise muhtemelen kan akımı tıkanmasındandır",
+        "Deri ve mukozaların sarı rengidir",
+        "Yoğunluğu kandaki CO₂ miktarına bağlıdır",
+        "Sistemik cyanosis kan akımı tıkanmasını gösterir"
+      ],
+      "answer": "Deri ve mukozaların mavimsi–mor rengidir; yoğunluğu Hb'nin deoksijenasyon derecesine bağlıdır, lokal ise muhtemelen kan akımı tıkanmasındandır",
+      "explanation": "Slayt 137 (kırmızı 'Cyanosis'): bluish or purplish coloration of the skin and mucous membranes; intensity = degree of deoxygenation of hemoglobin; systemically inadequate oxygenation of blood; locally probably blood flow obstruction.",
+      "source": "Slayt 137 · cyanosis"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Alveol zarlarının yıkılıp difüzyon alanının küçüldüğü durum hangisidir?",
+      "options": [
+        "Emphysema",
+        "Pneumonia",
+        "Atelectasis",
+        "Cyanosis"
+      ],
+      "answer": "Emphysema",
+      "explanation": "Slayt 138 (kırmızı 'Emphysema'): destruction of alveolar membranes has occurred, resulting in a smaller area available for gas diffusion; often coupled with chronic bronchitis.",
+      "source": "Slayt 138 · emphysema"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "Alveollerin sıvı ve hücre artıklarıyla dolduğu inflamatuvar durum hangisidir?",
+      "options": [
+        "Pneumonia",
+        "Emphysema",
+        "Atelectasis",
+        "Asphyxia"
+      ],
+      "answer": "Pneumonia",
+      "explanation": "Slayt 138 (kırmızı 'Pneumonia'): an inflammatory condition of the lungs in which the alveoli fill with fluid and cell debris.",
+      "source": "Slayt 138 · pneumonia"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Atelectasis'in tanımı ve nedenleri hangisidir?",
+      "options": [
+        "Alveollerin kollapsı; hava yolu tıkanması ve surfactant eksikliği",
+        "Alveol zarlarının yıkımı; chronic bronchitis",
+        "Alveollerin sıvıyla dolması; inflamasyon",
+        "Deri ve mukozaların morarması; deoksijenasyon"
+      ],
+      "answer": "Alveollerin kollapsı; hava yolu tıkanması ve surfactant eksikliği",
+      "explanation": "Slayt 138 (kırmızı 'Atelectasis'): atelectasis is a collapse of alveoli; this can result from airway obstruction and from lack of surfactant.",
+      "source": "Slayt 138 · atelectasis"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "Kuşlarda ses organı syrinx nerededir?",
+      "options": [
+        "Trakeanın çatallanmasında, akciğerlerin yakınında",
+        "Farinks yakınında",
+        "Larinkste",
+        "Hava keselerinde"
+      ],
+      "answer": "Trakeanın çatallanmasında, akciğerlerin yakınında",
+      "explanation": "Slayt 140 (kırmızı 'The respiratory apparatus of birds is decidedly different from that of mammals.'): the organ of phonation, the syrinx, is located at the bifurcation of the trachea, near the lungs, rather than near the pharynx.",
+      "source": "Slayt 140 · avian respiration"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Kuş akciğerleri için hangisi doğrudur?",
+      "options": [
+        "Gaz değişimini yapar ama solunumda genişleyip daralmaz; küçüktür ve kaburgalara tutunarak sabittir",
+        "Memelilerdeki gibi her solukta genişler",
+        "Gaz değişimini hava keseleri yapar",
+        "Diyaframla hareket ettirilir"
+      ],
+      "answer": "Gaz değişimini yapar ama solunumda genişleyip daralmaz; küçüktür ve kaburgalara tutunarak sabittir",
+      "explanation": "Slayt 140 (kırmızı 'The respiratory apparatus of birds is decidedly different from that of mammals.'): the lungs continue to be the gas exchange structures, but they do not expand and contract during respiratory cycles; relatively small and fixed in position by their attachment to the ribs; tracheal rings are complete as in mammals.",
+      "source": "Slayt 140 · kuş akciğeri"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Kuşlarda kaç hava kesesi vardır ve kaudal grupta hangileri bulunur?",
+      "options": [
+        "9; 2 caudal thoracic ve 2 abdominal",
+        "9; 2 cervical ve 1 clavicular",
+        "7; 2 abdominal ve 1 clavicular",
+        "12; 4 abdominal ve 2 cervical"
+      ],
+      "answer": "9; 2 caudal thoracic ve 2 abdominal",
+      "explanation": "Slayt 141: nine air sacs — cranial group (two cervical, two cranial thoracic, one clavicular) and caudal group (two caudal thoracic and two abdominal).",
+      "source": "Slayt 141 · hava keseleri"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "Evcil kanatlılarda en belirgin pneumatic kemik hangisidir?",
+      "options": [
+        "Humerus",
+        "Femur",
+        "Sternum",
+        "Tibiotarsus"
+      ],
+      "answer": "Humerus",
+      "explanation": "Slayt 141: hava keselerinin birçoğunun kemiklere diverticula'sı vardır ve onları pneumatic yapar; in the domestic species, the most prominent pneumatic bone is the humerus (their function is not known).",
+      "source": "Slayt 141 · pneumatic bone"
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "question": "Kuşlarda ekspirasyon nasıl gerçekleşir?",
+      "options": [
+        "Vücut duvarı kasları kasılır, vücut hacmi azalır, hava kesesi basıncı artar ve hava akciğerlerden geçip dışarı çıkar",
+        "Diyafram gevşer",
+        "Akciğerler recoil ile küçülür",
+        "Vücut duvarı kasları gevşer, vücut hacmi artar"
+      ],
+      "answer": "Vücut duvarı kasları kasılır, vücut hacmi azalır, hava kesesi basıncı artar ve hava akciğerlerden geçip dışarı çıkar",
+      "explanation": "Slayt 142: birds have no diaphragm; during expiration, the body wall muscles contract, causing the body volume to decrease, which increases air sac pressure, forcing the air back through the lungs; inspiration follows when the body wall muscles relax and body volume increases.",
+      "source": "Slayt 142 · kuşta ekspirasyon"
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "question": "Kuş solunum sistemi için hangisi YANLIŞTIR?",
+      "options": [
+        "Kuşlarda diyafram toraksı abdomenden ayırır",
+        "Trakea halkaları memelilerdeki gibi tamdır",
+        "Her solunum siklusunda tüm vücut hacmi değişir",
+        "Akciğer ve hava keselerine primary, secondary ve tertiary bronchi (parabronchi) gider"
+      ],
+      "answer": "Kuşlarda diyafram toraksı abdomenden ayırır",
+      "explanation": "Slayt 140–142: birds have no diaphragm; therefore, no separation exists between the abdominal and thoracic cavities. Trakea halkaları tamdır; tüm vücut hacmi değişir; bronchi primary, secondary, tertiary (parabronchi).",
+      "source": "Slayt 140–142 · avian respiration"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "question": "Figure 9-27'ye göre kuş hava keselerinin işlevi nedir?",
+      "options": [
+        "Akciğerin uzantılarıdır ve hava akımı oluşturmak için körük (bellows) gibi çalışır",
+        "Gaz değişiminin ana yeridir",
+        "Ses üretir",
+        "Kanı depolar"
+      ],
+      "answer": "Akciğerin uzantılarıdır ve hava akımı oluşturmak için körük (bellows) gibi çalışır",
+      "explanation": "Slayt 139, Figure 9-27: the air sacs are extensions from the lungs, acting as bellows to create air flow; şemada paleopulmonic ve neopulmonic parabronchi, secondary bronchi ve primary bronchus gösterilir.",
+      "source": "Slayt 139 · Figure 9-27"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Respiratory clearance (2 tip)",
+      "back": "Upper respiratory clearance · alveolar clearance; akciğer iç yüzeyi vücudun ≈125 katı",
+      "source": "Slayt 127"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Deposition kuvvetleri",
+      "back": "Sedimentation (kütle) · inertia (dallanma) · brownian motion (< 0,3 μm)",
+      "source": "Slayt 128"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "En az çöken partikül",
+      "back": "0,1–1,0 μm (Figure 9-25)",
+      "source": "Slayt 128"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Mucous blanket",
+      "back": "Alveolar ducts kraniyali; cilia ile farinkse ≈15 mm/dk; yutulur",
+      "source": "Slayt 129"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Alveolar clearance",
+      "back": "Macrophage · lymph nodes · lenf/kana çözünme · sequestration (asbestosis, silicosis, anthracosis)",
+      "source": "Slayt 130, 131"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Panting",
+      "back": "Köpek; core sıcaklık; dead space ventilation ↑; buharlaşmayla soğutma",
+      "source": "Slayt 132"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Panting desenleri",
+      "back": "1 burun–burun en az · 2 burun–burun+ağız daha etkili · 3 burun+ağız: büyük TV",
+      "source": "Slayt 133"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Purring",
+      "back": "Diyafram + intrinsic laryngeal muscles, 25/sn; ekspirasyonda diyafram kasılmaz",
+      "source": "Slayt 134, 135"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Anoxia ↔ hypoxia",
+      "back": "Oksijensizlik ↔ O₂ azalması",
+      "source": "Slayt 136"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Hypoxia tipleri",
+      "back": "Hypoxic (PO₂ ↓) · anemic (PO₂ normal) · stagnant (akım ↓) · histotoxic (siyanür)",
+      "source": "Slayt 136"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Asphyxia",
+      "back": "Hypoxia + hypercapnia (kapalı alanda solumak)",
+      "source": "Slayt 136"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "Cyanosis",
+      "back": "Mavimsi–mor; Hb deoksijenasyonu; lokal → akım tıkanması",
+      "source": "Slayt 137"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "Emphysema · pneumonia · atelectasis",
+      "back": "Alveol zarı yıkımı · alveol sıvı/hücre artığıyla dolu · alveol kollapsı",
+      "source": "Slayt 138"
+    },
+    {
+      "id": "c14",
+      "type": "card",
+      "front": "Kuş solunumu",
+      "back": "Syrinx trakea çatalında · akciğer sabit · 9 hava kesesi · humerus pneumatic · diyafram yok",
+      "source": "Slayt 140–142"
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "name": "Solunum Sistemi 4 · O₂ ve CO₂ taşınması",
+  "lesson": [
+    {
+      "title": "Transport of oxygen in blood",
+      "body": "O₂ kanda **iki biçimde** bulunur: **(1) plazmada çözünmüş**, **(2) eritrositlerde hemoglobine geri dönüşümlü bağlı**. Her litre sistemik arteriyel kan normalde **200 ml O₂** içerir.\n\n### Table 13-8 · Deniz seviyesinde sistemik arteriyel kanın O₂ içeriği\n| 1 L arteriyel kanda | Miktar | Oran |\n|---|---|---|\n| Fiziksel olarak çözünmüş O₂ | **3 ml** | **%1,5** |\n| Hemoglobine bağlı O₂ | **197 ml** | **%98,5** |\n| Toplam | **200 ml** | |\n\n- Cardiac output = 5 L/dk → dokulara taşınan O₂ = 5 L/dk × 200 ml O₂/L = **1000 ml O₂/dk**.",
+      "source": "Slayt 69"
+    },
+    {
+      "title": "Oxygen-hemoglobin dissociation curve",
+      "body": "- **Law of mass action:** kanın PO₂'si arttıkça O₂'nin hemoglobinle birleşmesi artar. Bu nicel ilişkiye **oxygen-hemoglobin dissociation curve** denir.\n- Eğri **sigmoid**'dir, çünkü her hemoglobin molekülünde **dört alt birim** vardır; her biri bir O₂ bağlar ve tepkimeler **sırayla** olur, **her bağlanma bir sonrakini kolaylaştırır**.\n- **The term dissociate means \"to separate,\" in this case, oxygen from hemoglobin; it could just as well have been called an oxygen-hemoglobin association curve.**\n\n| Kan | PO₂ | Hb saturation |\n|---|---|---|\n| **Systemic arteries** | **100 mmHg** | **%98** |\n| **Systemic veins** | **40 mmHg** | **%75** |\n\n- Aradaki fark (≈%23) dokulara bırakılan O₂ yüzdesidir (Slayt 72).\n- Eğri **10–60 mmHg arasında dik**, **70–100 mmHg arasında görece düzdür (plateau)**.\n- PO₂ 10'dan 60 mmHg'ye çıkarken O₂ Hb'ye çok hızlı bağlanır: **60 mmHg'de toplam Hb'nin %90'ı** O₂'ye bağlıdır. **Bu noktadan sonra PO₂ artışı O₂ bağlanmasını yalnız biraz artırır.**\n\n### Plateau'nun önemi\n- Yüksek irtifada ve akciğer hastalığında alveolar ve dolayısıyla arteriyel PO₂ orta derecede düşer.\n- PO₂ normal **100'den 60 mmHg'ye** düşse bile Hb'nin taşıdığı O₂ yalnız **%10 azalır**, çünkü 60 mmHg'de saturation hâlâ **≈%90**'dır → **mükemmel bir güvenlik faktörü (safety factor)**.\n- Sağlıklı kişide deniz seviyesinde **hiperventilasyon** ya da **%100 O₂ solumak** kana **çok az** ek O₂ katar: Hb normal arteriyel PO₂'de (100 mmHg) zaten neredeyse tamamen doymuştur; yalnız biraz daha O₂ çözünür.",
+      "source": "Slayt 70–72, 80–85"
+    },
+    {
+      "title": "Hb'den O₂ salınımını artıran faktörler",
+      "body": "**Hb unloading of O₂** — dokuda O₂ salınımını artıran faktörler:\n\n| Faktör | Etki |\n|---|---|\n| **Vücut ısısı ↑** | Hb'nin O₂ affinity'si ↓ |\n| **Kan pH'ı ↓ (the Bohr effect)** | H⁺ Hb'ye bağlanır → affinity ↓ |\n| **Arteriyel PCO₂ ↑ (the Carbamino effect)** | HbCO₂ oluşur → affinity ↓ |\n| **2,3-DPG ↑** | Hb'ye allosterik bağlanır → affinity ↓ |\n\n- **The Bohr effect:** O₂ Hb'ye bağlanınca bazı amino asitler H⁺ salar: **Hb + O₂ ↔ HbO₂ + H⁺**. H⁺ artışı (pH düşüşü) tepkimeyi **sola** iter → O₂ Hb'den ayrılır. Aktif dokularda H⁺ artar → O₂ salınımı kolaylaşır.\n- **The Carbamino effect:** **Hb + CO₂ ↔ HbCO₂**. PCO₂ artışı tepkimeyi **sağa** iter → **carbaminohemoglobin** oluşur → Hb'nin O₂ affinity'si ve kanın O₂ taşıması azalır. Carbamino effect kanda **CO₂ taşınma yollarından biridir**.\n- Bu faktörlerin hepsi **egzersizde** vardır → Hb çalışan dokuya daha çok O₂ bırakır.\n- Slayt 75 şekli: **20 °C** ve **pH 7,60** affinity'yi **artırır**; **43 °C** ve **pH 7,20** **azaltır** (normal 37 °C, pH 7,40).\n\n### Curve shift\n- **An increase in any of these factors causes the dissociation curve to shift to the right.** (PCO₂, H⁺, sıcaklık, 2,3-DPG; Slayt 86, farklı fontla)\n- **Sağa kayma:** herhangi bir PO₂'de **Hb'nin O₂ affinity'si daha az**. **Sola kayma:** bu faktörlerin azalması; herhangi bir PO₂'de **affinity daha fazla**.\n- Slayt 77: aynı %80 saturation için sağa kaymış eğride daha yüksek PO₂ gerekir.\n\n| **Left shift** (increases Hb affinity for O₂) | **Right shift** (reduces Hb affinity for O₂) |\n|---|---|\n| **Hb F** | pH ↓ |\n| pH ↑ | CO₂ ↑ |\n| CO₂ ↓ | Temp. ↑ |\n| Temp. ↓ | 2,3-DPG ↑ |\n| | **Exercise** |\n\n! Slayt 95'te renkli: \"The factors can cause such a shift\", Left shift / Right shift ve parantezleri, yeşil \"Exercise\" (sağa kayma).",
+      "source": "Slayt 73–79, 86, 87, 94, 95"
+    },
+    {
+      "title": "Doku kapillerinde ve DPG",
+      "body": "- PCO₂, H⁺ ve sıcaklık **doku kapiller kanında arteriyel kandan yüksektir**, etkileri burada sürekli uygulanır:\n  - **PCO₂ ↑** → dokudan kana giren CO₂.\n  - **H⁺ ↑** → yüksek PCO₂ ve **lactic acid** gibi metabolik asitler.\n  - **Sıcaklık ↑** → doku metabolizmasının ürettiği ısı.\n- Bu yüzden Hb, yalnız düşük doku PO₂'si etkili olsaydı bırakacağından **daha fazla O₂ bırakır**. Doku ne kadar aktifse PCO₂, H⁺ ve sıcaklık o kadar yüksek → **metabolik aktivitesi artmış dokuya O₂ sunumunu artıran yerel mekanizma**.\n- **Mekanizma:** CO₂ ve H⁺ hemoglobinin **globin kısmına** bağlanıp molekülün konformasyonunu değiştirir → **allosteric modulation**. Yüksek sıcaklık da molekül yapısını değiştirerek affinity'yi düşürür.\n- **DPG (2,3-diphosphoglycerate):** eritrositlerde **büyük miktarda**, diğer hücrelerde yalnız **eser** miktarda bulunur; eritrositlerde **glycolysis** sırasında üretilir; Hb'ye geri dönüşümlü bağlanıp **allosterik olarak affinity'yi düşürür** → dokuda O₂ salınımı artar.\n- DPG artışını dokuya **yetersiz O₂ sunumu** olan durumlar tetikler; örn. **yüksek irtifa** (kan PO₂'si düşük).",
+      "source": "Slayt 88–93"
+    },
+    {
+      "title": "Transport of carbon dioxide in blood",
+      "body": "- İstirahatte metabolizma dakikada **≈200 ml CO₂** üretir; bu CO₂ doku kapillerlerinde kana difüze olur.\n- CO₂ suda O₂'den çok daha çözünürdür; yine de kana giren CO₂'nin yalnız **%10**'u plazma ve eritrositlerde çözünür.\n\n| Biçim | Oran | Açıklama |\n|---|---|---|\n| **Çözünmüş** | **%10** | Plazma ve eritrositte |\n| **Carbamino hemoglobin** | **%30** | CO₂ + Hb ⇌ HbCO₂ — Hb'nin **amino gruplarıyla** geri dönüşümlü; **deoxyhemoglobin'in CO₂ affinity'si oxyhemoglobin'den fazla** |\n| **Bicarbonate (HCO₃⁻)** | **%60** | CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ |\n\n- **The first reaction in equation is rate-limiting and is very slow unless catalyzed by the enzyme carbonic anhydrase.** (Slayt 99, farklı fontla)\n- Slayt 96 şekli (dokuda): HCO₃⁻ eritrositten plazmaya çıkar, **Cl⁻ eritrosite girer**.\n- **Akciğerde** tersi olur: kan PCO₂'si alveol PCO₂'sinden yüksek → CO₂ alveollere difüze olur, kan PCO₂'si düşer; HCO₃⁻ + H⁺ → H₂CO₃ → CO₂ + H₂O; HbCO₂ → Hb + CO₂. Slayt 100 şekli: HCO₃⁻ eritrosite girer, Cl⁻ çıkar. Dokuda kana verilen CO₂'nin tamamı alveollere geçip ekspirasyonla atılır.\n\n| Durum | Arteriyel PCO₂ ve H⁺ | Sonuç |\n|---|---|---|\n| **Hipoventilasyon** ya da CO₂ atılımını engelleyen akciğer hastalığı | İkisi de ↑ | **Respiratory acidosis** |\n| **Hiperventilasyon** | İkisi de ↓ | **Respiratory alkalosis** |\n\n- **Fetal hemoglobin:** fetüse özgü, O₂ affinity'si **daha yüksek** → plasentada O₂ alımı artar; fetal arteriyel PO₂ yeni doğandan düşük olsa da organlara yeterli O₂ sağlanır.\n\n! CO₂ taşınması (bu deste): %10 çözünmüş · %30 carbamino · %60 bicarbonate.",
+      "source": "Slayt 96–103"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Kanda O₂ hangi biçimlerde taşınır?",
+      "options": [
+        "Plazmada çözünmüş ve eritrositlerde hemoglobine geri dönüşümlü bağlı",
+        "Yalnız plazmada çözünmüş",
+        "Bikarbonat olarak",
+        "Carbaminohemoglobin olarak"
+      ],
+      "answer": "Plazmada çözünmüş ve eritrositlerde hemoglobine geri dönüşümlü bağlı",
+      "explanation": "Slayt 69 (kalın 'Transport of Oxygen in Blood'): oxygen is present in two forms: (1) dissolved in the plasma and (2) reversibly combined with hemoglobin molecules in the erythrocytes.",
+      "source": "Slayt 69 · transport of oxygen"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Table 13-8'e göre 1 L arteriyel kanda hemoglobine bağlı O₂ miktarı ve oranı nedir?",
+      "options": [
+        "197 ml (%98,5)",
+        "3 ml (%1,5)",
+        "200 ml (%100)",
+        "100 ml (%50)"
+      ],
+      "answer": "197 ml (%98,5)",
+      "explanation": "Slayt 69, Table 13-8: 1 L arteriyel kanda 3 ml O₂ fiziksel çözünmüş (%1,5), 197 ml Hb'ye bağlı (%98,5); toplam 200 ml O₂.",
+      "source": "Slayt 69 · Table 13-8"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Table 13-8'e göre 1 L arteriyel kanda fiziksel olarak çözünmüş O₂ ne kadardır?",
+      "options": [
+        "3 ml (%1,5)",
+        "197 ml (%98,5)",
+        "20 ml (%10)",
+        "60 ml (%30)"
+      ],
+      "answer": "3 ml (%1,5)",
+      "explanation": "Slayt 69, Table 13-8: 3 ml O₂ physically dissolved (1.5%).",
+      "source": "Slayt 69 · Table 13-8"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Cardiac output 5 L/dk ve arteriyel kanın O₂ içeriği 200 ml/L ise dokulara dakikada taşınan O₂ ne kadardır?",
+      "options": [
+        "1000 ml O₂/dk",
+        "200 ml O₂/dk",
+        "250 ml O₂/dk",
+        "5000 ml O₂/dk"
+      ],
+      "answer": "1000 ml O₂/dk",
+      "explanation": "Slayt 69, Table 13-8: O₂ carried to tissues/min = 5 L/min × 200 ml O₂/L = 1000 ml O₂/min.",
+      "source": "Slayt 69 · Table 13-8"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Kan PO₂'si ile hemoglobin saturation'ı arasındaki deneysel ilişkiyi gösteren eğriye ne denir?",
+      "options": [
+        "Oxygen-hemoglobin dissociation curve",
+        "Compliance curve",
+        "Spirogram",
+        "Frank–Starling curve"
+      ],
+      "answer": "Oxygen-hemoglobin dissociation curve",
+      "explanation": "Slayt 70 (kalın): law of mass action'a göre PO₂ artışı O₂–Hb birleşmesini artırır; bu nicel ilişki oxygen-hemoglobin dissociation curve olarak adlandırılır.",
+      "source": "Slayt 70 · dissociation curve"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Oxygen-hemoglobin dissociation curve neden sigmoid'dir?",
+      "options": [
+        "Her Hb molekülünde dört alt birim vardır; bağlanmalar sırayla olur ve her biri bir sonrakini kolaylaştırır",
+        "Hb'de tek bir bağlanma yeri vardır",
+        "O₂ plazmada çözünmez",
+        "Hb, CO₂'ye O₂'den fazla bağlanır"
+      ],
+      "answer": "Her Hb molekülünde dört alt birim vardır; bağlanmalar sırayla olur ve her biri bir sonrakini kolaylaştırır",
+      "explanation": "Slayt 71: the curve is sigmoid because each hemoglobin molecule contains four subunits; each subunit can combine with one molecule of oxygen, and the reactions occur sequentially, with each combination facilitating the next one.",
+      "source": "Slayt 71 · sigmoid"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Slayt 71'e göre 'dissociation' teriminin anlamı ve eğrinin diğer olası adı nedir?",
+      "options": [
+        "'To separate' (O₂'nin Hb'den ayrılması); eğri oxygen-hemoglobin association curve olarak da adlandırılabilirdi",
+        "'To combine'; eğrinin başka adı yoktur",
+        "'To dissolve'; eğri solubility curve olarak da adlandırılabilirdi",
+        "'To transport'; eğri carbamino curve olarak da adlandırılabilirdi"
+      ],
+      "answer": "'To separate' (O₂'nin Hb'den ayrılması); eğri oxygen-hemoglobin association curve olarak da adlandırılabilirdi",
+      "explanation": "Slayt 71 (kalın eğik): the term dissociate means 'to separate', in this case, oxygen from hemoglobin; it could just as well have been called an oxygen-hemoglobin association curve.",
+      "source": "Slayt 71 · terim"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Slayt 72 tablosuna göre sistemik arter ve ven kanında Hb saturation'ı hangisidir?",
+      "options": [
+        "Arter (PO₂ 100): %98; ven (PO₂ 40): %75",
+        "Arter: %75; ven: %98",
+        "Arter (PO₂ 100): %90; ven (PO₂ 40): %50",
+        "Arter ve ven: %98"
+      ],
+      "answer": "Arter (PO₂ 100): %98; ven (PO₂ 40): %75",
+      "explanation": "Slayt 72: systemic arteries PO₂ 100 mm Hg — %98; systemic veins PO₂ 40 mm Hg — %75; aradaki fark dokulara bırakılan O₂ yüzdesidir.",
+      "source": "Slayt 72 · tablo"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Oxygen-hemoglobin dissociation curve'ün dik ve düz kısımları hangi PO₂ aralıklarındadır?",
+      "options": [
+        "Dik: 10–60 mmHg; görece düz: 70–100 mmHg",
+        "Dik: 70–100 mmHg; düz: 10–60 mmHg",
+        "Dik: 0–10 mmHg; düz: 10–100 mmHg",
+        "Eğri baştan sona doğrusaldır"
+      ],
+      "answer": "Dik: 10–60 mmHg; görece düz: 70–100 mmHg",
+      "explanation": "Slayt 80: the curve has a steep slope between 10 and 60 mmHg PO₂ and a relatively flat portion between 70 and 100 mmHg PO₂.",
+      "source": "Slayt 80 · eğrinin şekli"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "PO₂ 60 mmHg'de toplam hemoglobinin yüzde kaçı O₂'ye bağlıdır?",
+      "options": [
+        "%90",
+        "%50",
+        "%75",
+        "%98"
+      ],
+      "answer": "%90",
+      "explanation": "Slayt 81: at a PO₂ of 60 mmHg, 90 percent of the total hemoglobin is combined with oxygen. From this point on, a further increase in PO₂ produces only a small increase in oxygen binding.",
+      "source": "Slayt 81 · 60 mmHg"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "PO₂ 60 mmHg'nin üzerine çıktığında O₂ bağlanması nasıl değişir?",
+      "options": [
+        "Yalnız biraz artar (plateau)",
+        "Çok hızlı artar",
+        "Azalır",
+        "Sıfıra iner"
+      ],
+      "answer": "Yalnız biraz artar (plateau)",
+      "explanation": "Slayt 81 (kalın): from this point on, a further increase in PO₂ produces only a small increase in oxygen binding.",
+      "source": "Slayt 81 · plateau"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Arteriyel PO₂ normal 100'den 60 mmHg'ye düşerse Hb'nin taşıdığı toplam O₂ ne kadar azalır?",
+      "options": [
+        "Yalnız %10",
+        "%40",
+        "%50",
+        "%75"
+      ],
+      "answer": "Yalnız %10",
+      "explanation": "Slayt 83: PO₂ 100'den 60 mmHg'ye düşse bile Hb'nin taşıdığı O₂ yalnız %10 azalır, çünkü 60 mmHg'de saturation hâlâ ≈%90'dır; plateau mükemmel bir safety factor sağlar.",
+      "source": "Slayt 83 · safety factor"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Eğrinin plateau'su için hangisi doğrudur?",
+      "options": [
+        "Akciğer fonksiyonunun önemli kısıtlanmasında bile Hb'nin neredeyse normal doymasını sağlayan bir safety factor'dür",
+        "Yüksek irtifada O₂ saturation'ını sıfıra indirir",
+        "Hiperventilasyonla kana çok miktarda ek O₂ eklenmesini sağlar",
+        "Yalnız venöz kanda görülür"
+      ],
+      "answer": "Akciğer fonksiyonunun önemli kısıtlanmasında bile Hb'nin neredeyse normal doymasını sağlayan bir safety factor'dür",
+      "explanation": "Slayt 82–83: yüksek irtifa ve akciğer hastalığında arteriyel PO₂ orta derecede düşer; plateau provides an excellent safety factor so that even a significant limitation of lung function still allows almost normal oxygen saturation of hemoglobin.",
+      "source": "Slayt 82, 83 · plateau"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Sağlıklı bir kişide deniz seviyesinde hiperventilasyon ya da %100 O₂ solumak kana neden çok az ek O₂ katar?",
+      "options": [
+        "Hb normal arteriyel PO₂'de (100 mmHg) zaten neredeyse tamamen doymuştur",
+        "Hiperventilasyon alveolar PO₂'yi düşürür",
+        "%100 O₂ Hb'yi denatüre eder",
+        "O₂ plazmada hiç çözünmez"
+      ],
+      "answer": "Hb normal arteriyel PO₂'de (100 mmHg) zaten neredeyse tamamen doymuştur",
+      "explanation": "Slayt 84–85: hemoglobin is already almost completely saturated with oxygen at the normal arterial PO₂ of 100 mmHg; yalnız küçük bir ek miktar çözünür.",
+      "source": "Slayt 84, 85 · plateau"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Dokuda Hb'den O₂ salınımını (unloading) artıran faktörlerden hangisi DEĞİLDİR?",
+      "options": [
+        "Kan pH'ının artması",
+        "Vücut ısısının artması",
+        "Kan pH'ının düşmesi (Bohr effect)",
+        "Arteriyel PCO₂'nin artması (carbamino effect)"
+      ],
+      "answer": "Kan pH'ının artması",
+      "explanation": "Slayt 73 (kalın 'Hb Unloading of O₂'): increased body temperature, decreased blood pH (the Bohr effect), increased arterial PCO₂ (the Carbamino effect). pH artışı affinity'yi artırır (sola kayma).",
+      "source": "Slayt 73 · unloading"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "The Bohr effect'e göre H⁺ artışı Hb + O₂ ↔ HbO₂ + H⁺ tepkimesini nasıl etkiler?",
+      "options": [
+        "Tepkimeyi sola iter, O₂ Hb'den ayrılır",
+        "Tepkimeyi sağa iter, O₂ bağlanması artar",
+        "Tepkimeyi etkilemez",
+        "CO₂'nin Hb'den ayrılmasını sağlar"
+      ],
+      "answer": "Tepkimeyi sola iter, O₂ Hb'den ayrılır",
+      "explanation": "Slayt 74: an increase in H⁺ (a decrease in pH) pushes the reaction to the left, causing O₂ to dissociate from Hb; aktif dokularda H⁺ artışı O₂ salınımını kolaylaştırır.",
+      "source": "Slayt 74 · Bohr effect"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Bohr effect hangi gerçeğe dayanır?",
+      "options": [
+        "O₂ Hb'ye bağlandığında Hb'deki bazı amino asitlerin H⁺ salmasına",
+        "CO₂'nin Hb'nin hem kısmına bağlanmasına",
+        "DPG'nin glycolysis'te üretilmesine",
+        "O₂'nin plazmada çözünmesine"
+      ],
+      "answer": "O₂ Hb'ye bağlandığında Hb'deki bazı amino asitlerin H⁺ salmasına",
+      "explanation": "Slayt 74: based on the fact that when O₂ binds to Hb, certain amino acids in the Hb molecule release H⁺ ions: Hb + O₂ ↔ HbO₂ + H⁺.",
+      "source": "Slayt 74 · Bohr effect"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "The Carbamino effect için hangisi doğrudur?",
+      "options": [
+        "PCO₂ artışı Hb + CO₂ ↔ HbCO₂ tepkimesini sağa iter; HbCO₂ Hb'nin O₂ affinity'sini azaltır",
+        "PCO₂ artışı Hb'nin O₂ affinity'sini artırır",
+        "CO₂ taşınmasıyla ilgisi yoktur",
+        "H⁺'nin Hb'ye bağlanmasıdır"
+      ],
+      "answer": "PCO₂ artışı Hb + CO₂ ↔ HbCO₂ tepkimesini sağa iter; HbCO₂ Hb'nin O₂ affinity'sini azaltır",
+      "explanation": "Slayt 76: an increase in PCO₂ pushes the reaction to the right, forming carbaminohemoglobin (HbCO₂); HbCO₂ decreases Hb affinity for O₂; the carbamino effect is one method of transporting CO₂ in the blood.",
+      "source": "Slayt 76 · carbamino effect"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Slayt 75 şekline göre Hb'nin O₂ affinity'sini artıran koşul hangisidir?",
+      "options": [
+        "20 °C ve pH 7,60",
+        "43 °C ve pH 7,20",
+        "37 °C ve pH 7,40",
+        "43 °C ve pH 7,60"
+      ],
+      "answer": "20 °C ve pH 7,60",
+      "explanation": "Slayt 75: (a) 20 °C increased affinity, 37 °C vücut sıcaklığı, 43 °C decreased affinity; (b) pH 7,60 increased affinity, 7,40 normal, 7,20 decreased affinity.",
+      "source": "Slayt 75 · şekil"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Slayt 78'e göre egzersizde Hb'nin daha çok O₂ bırakmasının nedeni nedir?",
+      "options": [
+        "↑ vücut ısısı, ↑ H⁺ (↓ pH) ve ↑ PCO₂'nin hepsinin bulunması ve her birinin Hb'nin O₂ affinity'sini azaltması",
+        "Egzersizde pH'ın yükselmesi",
+        "Egzersizde vücut ısısının düşmesi",
+        "Egzersizde PCO₂'nin düşmesi"
+      ],
+      "answer": "↑ vücut ısısı, ↑ H⁺ (↓ pH) ve ↑ PCO₂'nin hepsinin bulunması ve her birinin Hb'nin O₂ affinity'sini azaltması",
+      "explanation": "Slayt 78: these factors are all present during exercise: ↑ body temperature, ↑ H⁺ ions (↓ pH), ↑ arterial PCO₂ — hepsi ↓ Hb affinity for O₂.",
+      "source": "Slayt 78 · egzersiz"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Slayt 77 şekline göre aynı %80 saturation için sağa kaymış (rightward shift) eğride ne gerekir?",
+      "options": [
+        "Normale göre daha yüksek PO₂",
+        "Normale göre daha düşük PO₂",
+        "Aynı PO₂",
+        "PO₂'den bağımsızdır"
+      ],
+      "answer": "Normale göre daha yüksek PO₂",
+      "explanation": "Slayt 77: %80 saturation'da leftward shift (increased affinity) en düşük, rightward shift (decreased affinity) en yüksek PO₂'de görülür.",
+      "source": "Slayt 77 · şekil"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Slayt 86'ya göre PCO₂, H⁺, sıcaklık ve 2,3-DPG'nin artması dissociation curve'ü nasıl etkiler?",
+      "options": [
+        "Eğriyi sağa kaydırır",
+        "Eğriyi sola kaydırır",
+        "Eğriyi değiştirmez",
+        "Eğriyi doğrusal yapar"
+      ],
+      "answer": "Eğriyi sağa kaydırır",
+      "explanation": "Slayt 86 (Gill Sans MT ile): 'An increase in any of these factors causes the dissociation curve to shift to the right.' (blood PCO₂, H⁺ concentration, temperature, 2,3-diphosphoglycerate)",
+      "source": "Slayt 86 · shift to the right"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Dissociation curve'ün sağa kayması ne anlama gelir?",
+      "options": [
+        "Herhangi bir PO₂'de Hb'nin O₂ affinity'si daha azdır",
+        "Herhangi bir PO₂'de Hb'nin O₂ affinity'si daha fazladır",
+        "Hb hiç O₂ bağlamaz",
+        "PO₂ yükselir"
+      ],
+      "answer": "Herhangi bir PO₂'de Hb'nin O₂ affinity'si daha azdır",
+      "explanation": "Slayt 87 (kalın): shifting to the right means that at any given PO₂, hemoglobin has less affinity for oxygen; decrease in these factors → shift to the left → greater affinity.",
+      "source": "Slayt 87 · sağa ve sola kayma"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Slayt 95'e göre dissociation curve'ü SOLA kaydıran (increases Hb affinity for O₂) faktör hangisidir?",
+      "options": [
+        "Hb F",
+        "2,3-DPG ↑",
+        "Exercise",
+        "CO₂ ↑"
+      ],
+      "answer": "Hb F",
+      "explanation": "Slayt 95 (kırmızı 'The factors can cause such a shift:'; turuncu): Left shift (increases Hb affinity for O₂): Hb F, pH ↑, CO₂ ↓, Temp. ↓. Right shift (reduces Hb affinity for O₂): pH ↓, CO₂ ↑, Temp. ↑, 2,3-DPG ↑, Exercise.",
+      "source": "Slayt 95 · curve shift"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Slayt 95'te Right shift (reduces Hb affinity for O₂) listesinde yer ALMAYAN hangisidir?",
+      "options": [
+        "Hb F",
+        "pH ↓",
+        "Temp. ↑",
+        "Exercise"
+      ],
+      "answer": "Hb F",
+      "explanation": "Slayt 95: Right shift — pH ↓, CO₂ ↑, Temp. ↑, 2,3-DPG ↑, Exercise (yeşil). Hb F left shift'tedir (increases Hb affinity for O₂).",
+      "source": "Slayt 95 · curve shift"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Slayt 95'te yeşil renkle vurgulanan 'Exercise' hangi kaymaya neden olur?",
+      "options": [
+        "Right shift (reduces Hb affinity for O₂)",
+        "Left shift (increases Hb affinity for O₂)",
+        "Kayma yapmaz",
+        "Eğriyi yukarı kaydırır, affinity değişmez"
+      ],
+      "answer": "Right shift (reduces Hb affinity for O₂)",
+      "explanation": "Slayt 95: Exercise, Right shift ( reduces Hb affinity for O₂ ) listesindedir; Slayt 78: egzersizde ısı, H⁺ ve PCO₂ artar.",
+      "source": "Slayt 95 · curve shift"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Slayt 95'e göre hangi eşleştirme YANLIŞTIR?",
+      "options": [
+        "Temp. ↓ — right shift",
+        "pH ↑ — left shift",
+        "CO₂ ↑ — right shift",
+        "2,3-DPG ↑ — right shift"
+      ],
+      "answer": "Temp. ↓ — right shift",
+      "explanation": "Slayt 95: Left shift: Hb F, pH ↑, CO₂ ↓, Temp. ↓; Right shift: pH ↓, CO₂ ↑, Temp. ↑, 2,3-DPG ↑, Exercise. Temp. ↓ sola kaydırır.",
+      "source": "Slayt 95 · curve shift"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Slayt 94 şekline göre sağa kaymaya neden olan koşullar hangisinde doğru verilmiştir?",
+      "options": [
+        "Lower pH, increased temperature, more 2,3-DPG, increased levels of CO₂",
+        "Higher pH, lower temperature, less 2,3-DPG",
+        "Hb F ve düşük CO₂",
+        "Yalnız yüksek pH"
+      ],
+      "answer": "Lower pH, increased temperature, more 2,3-DPG, increased levels of CO₂",
+      "explanation": "Slayt 94 şekli: Right shift — lower pH, increased temperature, more 2,3-DPG, increased levels of CO₂.",
+      "source": "Slayt 94 · şekil"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Doku kapiller kanında PCO₂, H⁺ ve sıcaklığın arteriyel kandan yüksek olmasının nedenlerinden hangisi YANLIŞTIR?",
+      "options": [
+        "Sıcaklık artışı dokudan kana giren CO₂ yüzündendir",
+        "PCO₂ dokudan kana giren CO₂ yüzünden artar",
+        "H⁺ yüksek PCO₂ ve lactic acid gibi metabolik asitler yüzünden artar",
+        "Sıcaklık doku metabolizmasının ürettiği ısı yüzünden artar"
+      ],
+      "answer": "Sıcaklık artışı dokudan kana giren CO₂ yüzündendir",
+      "explanation": "Slayt 88–89: PCO₂ dokudan giren CO₂, H⁺ yüksek PCO₂ ve lactic acid gibi asitler, sıcaklık ise doku metabolizmasının ürettiği ısı yüzünden artar.",
+      "source": "Slayt 88, 89 · doku kapilleri"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Metabolik aktivitesi artmış dokuya O₂ sunumunu artıran yerel mekanizma hangisidir?",
+      "options": [
+        "Aktif dokuda PCO₂, H⁺ ve sıcaklığın artması, Hb'nin aynı PO₂'de daha çok O₂ bırakması",
+        "Aktif dokuda PO₂'nin yükselmesi",
+        "Aktif dokuda Hb'nin O₂ affinity'sinin artması",
+        "Aktif dokuda DPG'nin azalması"
+      ],
+      "answer": "Aktif dokuda PCO₂, H⁺ ve sıcaklığın artması, Hb'nin aynı PO₂'de daha çok O₂ bırakması",
+      "explanation": "Slayt 89–90: the more metabolically active a tissue is, the greater its PCO₂, H⁺ concentration, and temperature; at any given PO₂ hemoglobin releases more oxygen — another local mechanism that increases oxygen delivery.",
+      "source": "Slayt 89, 90 · yerel mekanizma"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "CO₂ ve H⁺ hemoglobinin O₂ affinity'sini hangi mekanizmayla değiştirir?",
+      "options": [
+        "Globin kısmına bağlanıp molekülün konformasyonunu değiştirerek (allosteric modulation)",
+        "Hem demirini oksitleyerek",
+        "Hb'yi parçalayarak",
+        "Eritrosit zarını geçirgen yaparak"
+      ],
+      "answer": "Globin kısmına bağlanıp molekülün konformasyonunu değiştirerek (allosteric modulation)",
+      "explanation": "Slayt 91: carbon dioxide and hydrogen ions do so by combining with the globin portion of hemoglobin and altering the conformation of the hemoglobin molecule; these effects are a form of allosteric modulation.",
+      "source": "Slayt 91 · allosteric modulation"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "DPG (2,3-diphosphoglycerate) için hangisi YANLIŞTIR?",
+      "options": [
+        "Tüm hücrelerde eritrositlerdeki kadar yüksek miktarda bulunur",
+        "Eritrositlerde glycolysis sırasında üretilir",
+        "Hb'ye geri dönüşümlü bağlanıp O₂ affinity'sini allosterik olarak düşürür",
+        "Artışı dokuda O₂ salınımını artırır"
+      ],
+      "answer": "Tüm hücrelerde eritrositlerdeki kadar yüksek miktarda bulunur",
+      "explanation": "Slayt 92: erythrocytes contain large quantities of DPG, which is present in only trace amounts in other cells; glycolysis'te üretilir, Hb'ye bağlanıp affinity'yi düşürür, O₂ unloading'i artırır.",
+      "source": "Slayt 92 · DPG"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "Yüksek irtifada DPG artışının yararı nedir?",
+      "options": [
+        "Kan PO₂'si düşükken doku kapillerlerinde O₂ salınımını artırır",
+        "Hb'nin O₂ affinity'sini artırır",
+        "Solunum hızını düşürür",
+        "Kan pH'ını yükseltir"
+      ],
+      "answer": "Kan PO₂'si düşükken doku kapillerlerinde O₂ salınımını artırır",
+      "explanation": "Slayt 93: DPG artışını yetersiz O₂ sunumu olan durumlar tetikler; increase in DPG is important during exposure to high altitude when the PO₂ of the blood is decreased because DPG increases the unloading of oxygen in the tissue capillaries.",
+      "source": "Slayt 93 · yüksek irtifa"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "İstirahatte metabolizmanın dakikada ürettiği CO₂ miktarı ne kadardır?",
+      "options": [
+        "≈200 ml/dk",
+        "≈250 ml/dk",
+        "≈1000 ml/dk",
+        "≈20 ml/dk"
+      ],
+      "answer": "≈200 ml/dk",
+      "explanation": "Slayt 96 (kalın 'Transport of Carbon Dioxide in Blood'): in a resting person, metabolism generates about 200 ml of carbon dioxide per minute.",
+      "source": "Slayt 96 · transport of CO₂"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "Kana giren CO₂'nin yüzde kaçı plazma ve eritrositlerde çözünmüş olarak taşınır?",
+      "options": [
+        "%10",
+        "%30",
+        "%60",
+        "%98,5"
+      ],
+      "answer": "%10",
+      "explanation": "Slayt 97: CO₂ suda O₂'den çok daha çözünür olsa da only 10 percent of the carbon dioxide entering the blood dissolves in the plasma and erythrocytes.",
+      "source": "Slayt 97 · çözünmüş CO₂"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Kana giren CO₂'nin %30'u hangi biçimde taşınır?",
+      "options": [
+        "Hb'nin amino gruplarıyla carbamino hemoglobin olarak",
+        "Bicarbonate iyonu olarak",
+        "Plazmada çözünmüş olarak",
+        "Carboxyhemoglobin olarak hem demirine bağlı"
+      ],
+      "answer": "Hb'nin amino gruplarıyla carbamino hemoglobin olarak",
+      "explanation": "Slayt 98 (kalın): another 30 percent of the CO₂ molecules react reversibly with the amino groups of hemoglobin to form carbamino hemoglobin (CO₂ + Hb ⇌ HbCO₂).",
+      "source": "Slayt 98 · carbamino hemoglobin"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Doku kapillerlerinde carbamino hemoglobin oluşumunu kolaylaştıran özellik hangisidir?",
+      "options": [
+        "Deoxyhemoglobin'in CO₂ affinity'sinin oxyhemoglobin'den fazla olması",
+        "Oxyhemoglobin'in CO₂ affinity'sinin daha fazla olması",
+        "Dokuda PCO₂'nin düşük olması",
+        "Carbonic anhydrase'ın plazmada bulunması"
+      ],
+      "answer": "Deoxyhemoglobin'in CO₂ affinity'sinin oxyhemoglobin'den fazla olması",
+      "explanation": "Slayt 98: this reaction is aided by the fact that deoxyhemoglobin, formed as blood flows through the tissue capillaries, has a greater affinity for carbon dioxide than does oxyhemoglobin.",
+      "source": "Slayt 98 · deoxyhemoglobin"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "Kana giren CO₂'nin %60'ı ne olur?",
+      "options": [
+        "Bicarbonate iyonlarına (HCO₃⁻) dönüşür",
+        "Plazmada çözünür",
+        "Carbamino hemoglobin oluşturur",
+        "Alveollerde hemen atılır"
+      ],
+      "answer": "Bicarbonate iyonlarına (HCO₃⁻) dönüşür",
+      "explanation": "Slayt 99: the remaining 60 percent of the CO₂ molecules entering the blood in the tissues is converted to bicarbonate ions: CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺.",
+      "source": "Slayt 99 · bicarbonate"
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "question": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ denkleminde hız sınırlayıcı basamak ve onu hızlandıran enzim hangisidir?",
+      "options": [
+        "İlk tepkime (CO₂ + H₂O → H₂CO₃); carbonic anhydrase",
+        "İkinci tepkime (H₂CO₃ → HCO₃⁻ + H⁺); carbonic anhydrase",
+        "İlk tepkime; 2,3-DPG",
+        "İkinci tepkime; lactate dehydrogenase"
+      ],
+      "answer": "İlk tepkime (CO₂ + H₂O → H₂CO₃); carbonic anhydrase",
+      "explanation": "Slayt 99 (Gill Sans MT ile): 'The first reaction in equation is rate-limiting and is very slow unless catalyzed by the enzyme carbonic anhydrase.'",
+      "source": "Slayt 99 · carbonic anhydrase"
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "question": "Slayt 96 şekline göre dokuda eritrositte oluşan HCO₃⁻ plazmaya geçerken eritrosite hangi iyon girer?",
+      "options": [
+        "Cl⁻",
+        "Na⁺",
+        "K⁺",
+        "H⁺"
+      ],
+      "answer": "Cl⁻",
+      "explanation": "Slayt 96 şekli: eritrositte CA ile oluşan HCO₃⁻ plazmaya çıkar, Cl⁻ eritrosite girer; akciğerde (Slayt 100) tersi olur.",
+      "source": "Slayt 96 · şekil"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "question": "Akciğer kapillerlerinde CO₂ ile ilgili hangisi doğrudur?",
+      "options": [
+        "Kan PCO₂'si alveolden yüksektir; HCO₃⁻ + H⁺ → H₂CO₃ → CO₂ + H₂O ve HbCO₂ → Hb + CO₂ olur, CO₂ alveollere difüze olur",
+        "Alveol PCO₂'si kandan yüksektir, CO₂ kana geçer",
+        "HCO₃⁻ plazmaya çıkar, Cl⁻ eritrosite girer",
+        "HbCO₂ oluşumu artar"
+      ],
+      "answer": "Kan PCO₂'si alveolden yüksektir; HCO₃⁻ + H⁺ → H₂CO₃ → CO₂ + H₂O ve HbCO₂ → Hb + CO₂ olur, CO₂ alveollere difüze olur",
+      "explanation": "Slayt 100–101: blood PCO₂ is higher than alveolar PCO₂ → net diffusion of CO₂ from blood into alveoli; HCO₃⁻ ve H⁺ birleşip H₂CO₃ → CO₂ + H₂O; HbCO₂ → Hb + CO₂. Slayt 100 şekli: HCO₃⁻ eritrosite girer, Cl⁻ çıkar.",
+      "source": "Slayt 100, 101 · akciğer"
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "question": "Hipoventilasyonda ya da CO₂ atılımını engelleyen akciğer hastalığında ne gelişir?",
+      "options": [
+        "Respiratory acidosis (arteriyel PCO₂ ve H⁺ ↑)",
+        "Respiratory alkalosis (arteriyel PCO₂ ve H⁺ ↓)",
+        "Metabolik alkaloz",
+        "Arteriyel H⁺ değişmez"
+      ],
+      "answer": "Respiratory acidosis (arteriyel PCO₂ ve H⁺ ↑)",
+      "explanation": "Slayt 102 (kalın eğik): increased arterial H⁺ concentration due to carbon dioxide retention is termed respiratory acidosis; hyperventilation would lower both PCO₂ and H⁺, producing respiratory alkalosis.",
+      "source": "Slayt 102 · respiratory acidosis"
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "question": "Hiperventilasyon arteriyel PCO₂ ve H⁺'yi nasıl etkiler?",
+      "options": [
+        "İkisini de düşürür → respiratory alkalosis",
+        "İkisini de yükseltir → respiratory acidosis",
+        "PCO₂'yi yükseltir, H⁺'yi düşürür",
+        "Etkilemez"
+      ],
+      "answer": "İkisini de düşürür → respiratory alkalosis",
+      "explanation": "Slayt 102: hyperventilation would lower the arterial values of both PCO₂ and H⁺ concentration, producing respiratory alkalosis.",
+      "source": "Slayt 102 · respiratory alkalosis"
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "question": "Fetal hemoglobin için hangisi doğrudur?",
+      "options": [
+        "O₂ affinity'si daha yüksektir; plasentada O₂ alımını artırır",
+        "O₂ affinity'si daha düşüktür",
+        "Dissociation curve'ü sağa kaydırır",
+        "Fetal arteriyel PO₂ yeni doğandan yüksektir"
+      ],
+      "answer": "O₂ affinity'si daha yüksektir; plasentada O₂ alımını artırır",
+      "explanation": "Slayt 103 (kalın): fetus has a unique form of hemoglobin called fetal hemoglobin, which has a higher affinity for oxygen; plasentada O₂ alımı artar; fetal arteriyel PO₂ yeni doğandan düşük olsa da yeterli O₂ sağlanır. Slayt 95: Hb F left shift.",
+      "source": "Slayt 103 · fetal hemoglobin"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Table 13-8 (1 L arteriyel kan)",
+      "back": "3 ml çözünmüş (%1,5) + 197 ml Hb'ye bağlı (%98,5) = 200 ml O₂",
+      "source": "Slayt 69"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Dokuya dakikada O₂",
+      "back": "5 L/dk × 200 ml/L = 1000 ml O₂/dk",
+      "source": "Slayt 69"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Eğri neden sigmoid",
+      "back": "Hb'de 4 alt birim; bağlanma sıralı, her biri sonrakini kolaylaştırır",
+      "source": "Slayt 71"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Arter ↔ ven saturation",
+      "back": "PO₂ 100 → %98 ↔ PO₂ 40 → %75",
+      "source": "Slayt 72"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Eğrinin dik ↔ düz kısmı",
+      "back": "10–60 mmHg ↔ 70–100 mmHg; 60 mmHg'de %90",
+      "source": "Slayt 80, 81"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Plateau = safety factor",
+      "back": "PO₂ 100 → 60: O₂ yalnız %10 azalır",
+      "source": "Slayt 83"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "%100 O₂ / hiperventilasyon",
+      "back": "Sağlıklıda çok az ek O₂; Hb zaten doymuş",
+      "source": "Slayt 84, 85"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Bohr effect",
+      "back": "H⁺ ↑ (pH ↓) → Hb + O₂ ↔ HbO₂ + H⁺ sola → O₂ ayrılır",
+      "source": "Slayt 74"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Carbamino effect",
+      "back": "PCO₂ ↑ → HbCO₂ → O₂ affinity ↓; CO₂ taşıma yolu",
+      "source": "Slayt 76"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Left shift",
+      "back": "Affinity ↑: Hb F · pH ↑ · CO₂ ↓ · Temp ↓",
+      "source": "Slayt 95"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Right shift",
+      "back": "Affinity ↓: pH ↓ · CO₂ ↑ · Temp ↑ · 2,3-DPG ↑ · Exercise",
+      "source": "Slayt 86, 95"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "Allosteric modulation",
+      "back": "CO₂ ve H⁺ globin kısmına bağlanıp konformasyonu değiştirir",
+      "source": "Slayt 91"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "DPG",
+      "back": "Eritrositte glycolysis ürünü; affinity ↓; yüksek irtifada ↑",
+      "source": "Slayt 92, 93"
+    },
+    {
+      "id": "c14",
+      "type": "card",
+      "front": "CO₂ taşınması",
+      "back": "%10 çözünmüş · %30 carbamino hemoglobin · %60 bicarbonate",
+      "source": "Slayt 97–99"
+    },
+    {
+      "id": "c15",
+      "type": "card",
+      "front": "Carbonic anhydrase",
+      "back": "CO₂ + H₂O → H₂CO₃ (hız sınırlayıcı ilk tepkime)",
+      "source": "Slayt 99"
+    },
+    {
+      "id": "c16",
+      "type": "card",
+      "front": "Respiratory acidosis ↔ alkalosis",
+      "back": "Hipoventilasyon: PCO₂ ve H⁺ ↑ ↔ hiperventilasyon: ikisi ↓",
+      "source": "Slayt 102"
+    },
+    {
+      "id": "c17",
+      "type": "card",
+      "front": "Fetal hemoglobin",
+      "back": "O₂ affinity daha yüksek; plasentada O₂ alımı ↑",
+      "source": "Slayt 103"
+    }
+  ]
+}

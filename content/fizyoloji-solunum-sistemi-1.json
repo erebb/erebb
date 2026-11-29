@@ -1,0 +1,655 @@
+{
+  "name": "Solunum Sistemi 1 · Fonksiyonlar, solunum yolları, alveoller",
+  "lesson": [
+    {
+      "title": "Fonksiyonlar ve bölümler",
+      "body": "**The Respiratory System** (solunum sistemi) — Slayt 2'deki beş fonksiyon renkli yazılmış:\n\n| Fonksiyon | Nasıl |\n|---|---|\n| **Gas exchange** | O₂ kana girer, CO₂ kandan ayrılır |\n| **Regulation of blood pH** | Kanın **CO₂ düzeyi değiştirilerek** pH ayarlanır |\n| **Voice production** | Havanın **vocal folds** (ses telleri) üzerinden geçmesi ses ve konuşmayı oluşturur |\n| **Olfaction** | Havadaki moleküller **nasal cavity**'ye çekilince koku alınır |\n| **Protection** | Mikroorganizmaların **girişini önleyerek ve onları uzaklaştırarak** korur |\n\n| Bölüm | Yapılar |\n|---|---|\n| **Upper tract** | Nose, pharynx ve ilişkili yapılar |\n| **Lower tract** | **Larynx**, trachea, bronchi, lungs |\n\n### Slayt 4 şeklindeki yapılar\n\n| Yapı | Görevi |\n|---|---|\n| Nasal cavity | Havayı **filtreler, ısıtır ve nemlendirir** |\n| Pharynx (throat) | Hava, besin ve sıvı için **ortak geçit** |\n| Epiglottis | Yutkunma sırasında larynx'i örter |\n| Larynx (voice box) | Ses üretimi |\n| Trachea (windpipe) | Ana hava yolu |\n| Bronchi | Dallanan hava yolları |\n| Alveoli | Gaz değişimi için hava kesecikleri |\n| Pleural membranes | Akciğerleri örter, göğüs boşluğunu döşer |\n| Intercostal muscle | Solunumda kaburgaları hareket ettirir |\n| Diaphragm | Solunumun iskelet kası |\n\n- Temel işlev: hücrelerin kullanacağı **O₂'yi almak** ve hücrelerin ürettiği **CO₂'yi atmak**.\n- **Pathway of air** (havanın yolu): nasal cavities (ya da oral cavity) → pharynx → trachea → **primary bronchi** (sağ ve sol) → **secondary bronchi** → **tertiary bronchi** → bronchioles → **alveoli** (gaz değişiminin yeri).\n\n! Slayt 2–5'te renkli olanlar: beş fonksiyon, upper/lower tract ve \"Pathway of air\" sırası.",
+      "source": "Slayt 1–5"
+    },
+    {
+      "title": "Conducting zone ve respiratory zone",
+      "body": "- **Conducting zone:** havayı gaz değişimi yerine taşıyan yollar; havayı **filtreler, nemlendirir ve ısıtır**.\n- **Respiratory zone:** **gaz değişiminin yeri**; **respiratory bronchioles, alveolar ducts, alveolar sacs**'tan oluşur.\n\n### Slayt 7 tablosu\n\n| Zone | Bölüm | Sayı | Cilia | Smooth muscle | Cartilage |\n|---|---|---|---|---|---|\n| Conducting | Trachea | 1 | Var | Var | Var |\n| Conducting | Bronchi | 2 → 4 → 8 | Var | Var | **Yamalı (patchy)** |\n| Conducting | Bronchioles | – | Var | Var | **Yok** |\n| Respiratory | Respiratory bronchioles | – | **Bazı** | **Bazı** | Yok |\n| Respiratory | Alveolar ducts | – | **Yok** | Bazı | Yok |\n| Respiratory | Alveolar sacs | **6 × 10⁸** | Yok | Yok | Yok |\n\n- Slayt 8 (Fig. 20-5): **terminal bronchiole'de alveol yoktur**; alveoller respiratory bronchiole'den itibaren başlar.\n- **Conducting airways:** kıkırdak içeren, respiratory bronchiole içermeyen bronşlar; gazı hava yollarından alveollere taşır.\n- Bu bölge **150 mL'den fazla** (normal bir soluğun **≈%30**'u) hacimdedir, gaz değişimine katılmaz ve **anatomic dead space**'i oluşturur.\n\n! Tablo soruları: kıkırdak bronchioles'te biter; cilia alveolar ducts'ta yok; smooth muscle alveolar sacs'ta yok; alveolar sacs sayısı 6 × 10⁸.",
+      "source": "Slayt 6–9"
+    },
+    {
+      "title": "Alveoller ve pneumocytes",
+      "body": "- Her alveolün çapı yaklaşık **200 μm**. (Alveol sayısı destede çelişkili: Slayt 10'da \"her akciğerde ≈300 milyon\", Slayt 46'da \"akciğerlerde ≈300 milyon\" yazıyor; bu sayı sorulmuyor.)\n- Alveol duvarları **elastic fibers** ile çevrili ve **type I ve type II pneumocytes** (alveolar epithelial cells) ile döşelidir.\n- Normalde type I ve type II hücreler **1:1 oranında** bulunur.\n\n| | Type I | Type II |\n|---|---|---|\n| Yüzey alanı | **%96–98** | **%2–4** |\n| Şekil ve yer | İnce sitoplazmalı, yassı (squamous) | **Küçük, kübik**; alveolün **\"köşelerinde\"** |\n| Ana görev | **Gaz değişiminin birincil yeri** | **Pulmonary surfactant sentezi** (alveol sıvısında yüzey gerilimini düşürür) |\n| Ek özellik | Bazal membranı kapiller endotelle **kaynaşmıştır** → difüzyon mesafesi en aza iner | Hasar ve type I hücre ölümünden sonra **çoğalıp type I'e farklanır** → **alveol yapısının rejenerasyonu** |\n\n- **The thin cytoplasm of type I cells is ideal for optimal gas diffusion.**\n- Slayt 13: O₂ ve CO₂ değişimi alveollerde hızlı ve etkin olur, çünkü **alveol duvarları incedir ve difüzyon için geniş bir yüzey alanı (surface area) vardır.**\n- Slayt 13 şekli: **respiratory membrane** = alveolar epithelium + **kaynaşmış bazal laminalar** + capillary endothelium; ayrıca alveolar pores ve macrophage.\n- Slayt 11 şekli: respiratory bronchiole duvarında ciliated cell, **clara cell**, smooth muscle; alveolde type I/type II pneumocyte ve **free alveolar macrophage**.\n\n! Sayıca 1:1, ama yüzey alanının %96–98'i type I. Surfactant'ı type II yapar; rejenerasyonu type II sağlar.",
+      "source": "Slayt 10–14"
+    },
+    {
+      "title": "Akciğerin kan akımı",
+      "body": "Akciğerin **iki ayrı kan dolaşımı** vardır:\n\n| Dolaşım | Kaynak ve görev |\n|---|---|\n| **Pulmonary circulation** | **Sağ ventrikülden** deoksijenize kanı gaz değişim birimlerine getirir (CO₂ atılır, O₂ alınır); kan **sol atriuma** döner ve vücuda dağıtılır |\n| **Bronchial circulation** | **Aortadan** çıkar; akciğer **parankimini besler** |\n\n- Slayt 16 (Fig. 20-8): pulmonary artery, bronchial artery, **bronchomotor nerve**, **vasomotor nerves**, lymphatics ve pulmonary vein'in hava yollarıyla ilişkisi.",
+      "source": "Slayt 15, 16"
+    },
+    {
+      "title": "Solunumun basamakları",
+      "body": "**Respiration includes** (Slayt 17):\n\n| Basamak | Anlamı |\n|---|---|\n| **Pulmonary ventilation** | Havanın akciğere girip çıkması; alveollerdeki gazların sürekli yenilenmesi |\n| **External respiration** | Alveollerde **kan ile hava** arasında gaz değişimi (O₂ kana, CO₂ havaya) |\n| **Transport of respiratory gases** | Akciğerler ile hücreler arasında; **kardiyovasküler sistem** yapar, taşıyıcı sıvı **kan** |\n| **Internal respiration** | Kapillerlerde **kan ile doku hücreleri** arasında gaz değişimi (O₂ dokuya, CO₂ kana) |\n\nSlayt 18 (Figure 13-6, steps of respiration): **(1) ventilation → (2) gas exchange (alveol–kan) → (3) gas transport → (4) gas exchange (kan–hücre) → (5) cellular respiration.**",
+      "source": "Slayt 17, 18"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "The Respiratory System'in Slayt 2'de sayılan fonksiyonlarından hangisi DEĞİLDİR?",
+      "options": [
+        "Hormon salgılama",
+        "Gas exchange",
+        "Regulation of blood pH",
+        "Olfaction"
+      ],
+      "answer": "Hormon salgılama",
+      "explanation": "Slayt 2 (renkli): respiratory system'in fonksiyonları gas exchange, regulation of blood pH, voice production, olfaction ve protection'dır. Hormon salgılama sayılmaz.",
+      "source": "Slayt 1, 2 · fonksiyonlar"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Solunum sistemi kanın pH'ını nasıl düzenler (regulation of blood pH)?",
+      "options": [
+        "Kanın CO₂ düzeyini değiştirerek",
+        "Kana bikarbonat salgılayarak",
+        "Böbrekten H⁺ atarak",
+        "Kanın O₂ düzeyini sabitleyerek"
+      ],
+      "answer": "Kanın CO₂ düzeyini değiştirerek",
+      "explanation": "Slayt 2: Regulation of blood pH — kanın karbondioksit düzeyi değiştirilerek pH değişir (altered by changing blood carbon dioxide levels).",
+      "source": "Slayt 2 · regulation of blood pH"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Voice production için hangisi doğrudur?",
+      "options": [
+        "Havanın vocal folds üzerinden geçmesi ses ve konuşmayı oluşturur",
+        "Havadaki moleküllerin nasal cavity'ye çekilmesiyle olur",
+        "O₂'nin kana girmesiyle olur",
+        "Mikroorganizmaların uzaklaştırılmasıyla olur"
+      ],
+      "answer": "Havanın vocal folds üzerinden geçmesi ses ve konuşmayı oluşturur",
+      "explanation": "Slayt 2: Voice production — movement of air past vocal folds makes sound and speech. Moleküllerin nasal cavity'ye çekilmesi olfaction'dır.",
+      "source": "Slayt 2 · voice production"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Olfaction (koku alma) slayta göre nasıl gerçekleşir?",
+      "options": [
+        "Havadaki moleküller nasal cavity'ye çekildiğinde",
+        "Hava vocal folds üzerinden geçtiğinde",
+        "Kanın CO₂ düzeyi değiştiğinde",
+        "Alveollerde gaz değişimi olduğunda"
+      ],
+      "answer": "Havadaki moleküller nasal cavity'ye çekildiğinde",
+      "explanation": "Slayt 2: Olfaction — smell occurs when airborne molecules drawn into nasal cavity.",
+      "source": "Slayt 2 · olfaction"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Respiratory system'in protection fonksiyonu hangisidir?",
+      "options": [
+        "Mikroorganizmaların girişini önleyerek ve onları uzaklaştırarak koruma",
+        "Kanın pH'ını sabit tutma",
+        "Ses üretme",
+        "Kana O₂ verme"
+      ],
+      "answer": "Mikroorganizmaların girişini önleyerek ve onları uzaklaştırarak koruma",
+      "explanation": "Slayt 2: Protection — against microorganisms by preventing entry and removing them.",
+      "source": "Slayt 2 · protection"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Gas exchange fonksiyonunda ne olur?",
+      "options": [
+        "O₂ kana girer, CO₂ kandan ayrılır",
+        "CO₂ kana girer, O₂ kandan ayrılır",
+        "Kanın pH'ı değişmez",
+        "Yalnız nasal cavity'de olur"
+      ],
+      "answer": "O₂ kana girer, CO₂ kandan ayrılır",
+      "explanation": "Slayt 2: Gas exchange — oxygen enters blood and carbon dioxide leaves.",
+      "source": "Slayt 2 · gas exchange"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Respiratory system divisions için hangisi doğrudur?",
+      "options": [
+        "Larynx lower tract'a aittir",
+        "Pharynx lower tract'a aittir",
+        "Trachea upper tract'a aittir",
+        "Nose lower tract'a aittir"
+      ],
+      "answer": "Larynx lower tract'a aittir",
+      "explanation": "Slayt 3 (renkli): Upper tract — nose, pharynx ve ilişkili yapılar; Lower tract — larynx, trachea, bronchi, lungs.",
+      "source": "Slayt 3 · divisions"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Upper tract hangi yapılardan oluşur?",
+      "options": [
+        "Nose, pharynx ve ilişkili yapılar",
+        "Larynx, trachea, bronchi",
+        "Bronchi ve lungs",
+        "Trachea ve alveoli"
+      ],
+      "answer": "Nose, pharynx ve ilişkili yapılar",
+      "explanation": "Slayt 3: Upper tract — nose, pharynx and associated structures. Larynx, trachea, bronchi ve lungs lower tract'tır.",
+      "source": "Slayt 3 · upper tract"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Slayt 4 şekline göre havayı filtreleyen, ısıtan ve nemlendiren yapı hangisidir?",
+      "options": [
+        "Nasal cavity",
+        "Pharynx",
+        "Larynx",
+        "Trachea"
+      ],
+      "answer": "Nasal cavity",
+      "explanation": "Slayt 4 şekli: Nasal cavity — filters, warms, and moistens air. Pharynx ortak geçit, larynx ses üretimi, trachea ana hava yoludur.",
+      "source": "Slayt 4 · şekil"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Slayt 4 şeklinde yapı–görev eşleştirmelerinden hangisi YANLIŞTIR?",
+      "options": [
+        "Epiglottis — ses üretimi",
+        "Pharynx — hava, besin ve sıvı için ortak geçit",
+        "Diaphragm — solunumun iskelet kası",
+        "Larynx — ses üretimi (voice box)"
+      ],
+      "answer": "Epiglottis — ses üretimi",
+      "explanation": "Slayt 4 şekli: Epiglottis yutkunma sırasında larynx'i örter; ses üretimi larynx'in (voice box) görevidir.",
+      "source": "Slayt 4 · şekil"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Pathway of air (havanın yolu) sırası hangisinde doğru verilmiştir?",
+      "options": [
+        "Nasal cavity → pharynx → trachea → primary bronchi → secondary bronchi → tertiary bronchi → bronchioles → alveoli",
+        "Nasal cavity → larynx → pharynx → bronchi → trachea → alveoli",
+        "Pharynx → nasal cavity → trachea → bronchioles → bronchi → alveoli",
+        "Nasal cavity → pharynx → trachea → bronchioles → primary bronchi → alveoli"
+      ],
+      "answer": "Nasal cavity → pharynx → trachea → primary bronchi → secondary bronchi → tertiary bronchi → bronchioles → alveoli",
+      "explanation": "Slayt 5 (kırmızı 'Pathway of air:'): nasal cavities (veya oral cavity) > pharynx > trachea > primary bronchi (sağ ve sol) > secondary bronchi > tertiary bronchi > bronchioles > alveoli (gaz değişiminin yeri).",
+      "source": "Slayt 5 · pathway of air"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Pathway of air'de gaz değişiminin yapıldığı son durak hangisidir?",
+      "options": [
+        "Alveoli",
+        "Bronchioles",
+        "Tertiary bronchi",
+        "Trachea"
+      ],
+      "answer": "Alveoli",
+      "explanation": "Slayt 5 (kırmızı 'Pathway of air:'): yol bronchioles'ten sonra alveoli ile biter; alveoli site of gas exchange'dir.",
+      "source": "Slayt 5 · pathway of air"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Respiratory zone hangi yapılardan oluşur?",
+      "options": [
+        "Respiratory bronchioles, alveolar ducts, alveolar sacs",
+        "Trachea, bronchi, bronchioles",
+        "Nasal cavity, pharynx, larynx",
+        "Primary, secondary, tertiary bronchi"
+      ],
+      "answer": "Respiratory bronchioles, alveolar ducts, alveolar sacs",
+      "explanation": "Slayt 6: Respiratory zone — gaz değişiminin yeri; respiratory bronchioles, alveolar ducts ve alveolar sacs'tan oluşur.",
+      "source": "Slayt 6 · respiratory zone"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Conducting zone için hangisi doğrudur?",
+      "options": [
+        "Havayı gaz değişimi yerine taşır; filtreler, nemlendirir ve ısıtır",
+        "Gaz değişiminin yapıldığı yerdir",
+        "Alveolar ducts ve alveolar sacs'tan oluşur",
+        "Surfactant salgılar"
+      ],
+      "answer": "Havayı gaz değişimi yerine taşır; filtreler, nemlendirir ve ısıtır",
+      "explanation": "Slayt 6: Conducting zone — respiratory passages that carry air to the site of gas exchange; filters, humidifies and warms air.",
+      "source": "Slayt 6 · conducting zone"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Slayt 7 tablosuna göre cartilage (kıkırdak) hangi bölümde ilk kez tamamen kaybolur?",
+      "options": [
+        "Bronchioles",
+        "Bronchi",
+        "Respiratory bronchioles",
+        "Alveolar sacs"
+      ],
+      "answer": "Bronchioles",
+      "explanation": "Slayt 7 tablosu: trachea'da cartilage var, bronchi'de yamalı (patchy), bronchioles'ten itibaren yok.",
+      "source": "Slayt 7 · tablo"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Slayt 7 tablosuna göre bronchi'de cartilage nasıldır?",
+      "options": [
+        "Yamalı (patchy)",
+        "Tam halkalar halinde, trachea ile aynı",
+        "Yok",
+        "Yalnız sol bronşta var"
+      ],
+      "answer": "Yamalı (patchy)",
+      "explanation": "Slayt 7 tablosu: Bronchi — cilia yes, smooth muscle yes, cartilage patchy.",
+      "source": "Slayt 7 · tablo"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Slayt 7 tablosuna göre cilia bulunmayan ama smooth muscle'ın bir kısmının bulunduğu bölüm hangisidir?",
+      "options": [
+        "Alveolar ducts",
+        "Respiratory bronchioles",
+        "Bronchioles",
+        "Alveolar sacs"
+      ],
+      "answer": "Alveolar ducts",
+      "explanation": "Slayt 7 tablosu: alveolar ducts — cilia no, smooth muscle some, cartilage no. Respiratory bronchioles'te cilia 'some'; alveolar sacs'ta smooth muscle da yok.",
+      "source": "Slayt 7 · tablo"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Slayt 7 tablosuna göre hangi bilgi YANLIŞTIR?",
+      "options": [
+        "Bronchioles'te cartilage vardır",
+        "Trachea'da cilia, smooth muscle ve cartilage vardır",
+        "Respiratory bronchioles'te bazı cilia ve bazı smooth muscle vardır",
+        "Alveolar sacs'ta cilia, smooth muscle ve cartilage yoktur"
+      ],
+      "answer": "Bronchioles'te cartilage vardır",
+      "explanation": "Slayt 7 tablosu: bronchioles — cilia yes, smooth muscle yes, cartilage no.",
+      "source": "Slayt 7 · tablo"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Slayt 7 tablosunda alveolar sacs sayısı kaç olarak verilmiştir?",
+      "options": [
+        "6 × 10⁸",
+        "300",
+        "6 × 10⁶",
+        "8"
+      ],
+      "answer": "6 × 10⁸",
+      "explanation": "Slayt 7 tablosu: alveolar sacs number 6 × 10⁸; trachea 1, bronchi 2 → 4 → 8.",
+      "source": "Slayt 7 · tablo"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Slayt 8'deki elektron mikroskobu görüntüsüne (Fig. 20-5) göre hangisi doğrudur?",
+      "options": [
+        "Terminal bronchiole'de alveol yoktur",
+        "Terminal bronchiole alveollerle kaplıdır",
+        "Respiratory bronchiole'de alveol yoktur",
+        "Alveoller trachea'dan itibaren başlar"
+      ],
+      "answer": "Terminal bronchiole'de alveol yoktur",
+      "explanation": "Slayt 8, Figure 20-5: 'Note the absence of alveoli in the terminal bronchiole.' Alveoller respiratory bronchiole üzerinde görülür.",
+      "source": "Slayt 8 · şekil"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Conducting airways'in oluşturduğu anatomic dead space için slayttaki bilgi hangisidir?",
+      "options": [
+        "150 mL'den fazla (normal bir soluğun ≈%30'u), gaz değişimine katılmaz",
+        "Normal bir soluğun ≈%70'i kadardır ve gaz değişimine katılır",
+        "Yalnız alveollerden oluşur",
+        "Kıkırdak içermeyen yapılardan oluşur"
+      ],
+      "answer": "150 mL'den fazla (normal bir soluğun ≈%30'u), gaz değişimine katılmaz",
+      "explanation": "Slayt 9: kıkırdak içeren, respiratory bronchiole içermeyen bronşlar conducting airways'tir; bu alan 150 mL'den fazla (≈normal soluğun %30'u), gaz değişimine katılmaz ve anatomic dead space'i oluşturur.",
+      "source": "Slayt 9 · conducting airways"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Slayt 10'a göre bir alveolün çapı yaklaşık ne kadardır?",
+      "options": [
+        "≈200 μm",
+        "≈2 μm",
+        "≈5 μm",
+        "≈2 mm"
+      ],
+      "answer": "≈200 μm",
+      "explanation": "Slayt 10: the diameter of each alveolus is approximately 200 μm. (≈5 μm pulmoner kapillerin çapıdır, Slayt 52.)",
+      "source": "Slayt 10 · alveoller"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Normal koşullarda type I ve type II pneumocyte'lerin sayıca oranı nedir?",
+      "options": [
+        "1:1",
+        "1:10",
+        "10:1",
+        "96:4"
+      ],
+      "answer": "1:1",
+      "explanation": "Slayt 10 (kalın): under normal conditions type I and type II cells exist in a 1:1 ratio. %96–98 ise type I'in kapladığı yüzey alanıdır (Slayt 12).",
+      "source": "Slayt 10 · 1:1 ratio"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Type I hücre (type I pneumocyte) için hangisi doğrudur?",
+      "options": [
+        "Alveol yüzeyinin %96–98'ini kaplar ve gaz değişiminin birincil yeridir",
+        "Alveol yüzeyinin %2–4'ünü kaplar",
+        "Surfactant sentezler",
+        "Hasardan sonra çoğalarak type II'ye farklanır"
+      ],
+      "answer": "Alveol yüzeyinin %96–98'ini kaplar ve gaz değişiminin birincil yeridir",
+      "explanation": "Slayt 12 (kalın): type I cell alveol yüzey alanının %96–98'ini kaplar ve gaz değişiminin birincil yeridir; ince sitoplazması optimal gaz difüzyonu için idealdir.",
+      "source": "Slayt 12 · type I"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Type I hücrelerde gaz difüzyon mesafesini en aza indiren yapı özelliği hangisidir?",
+      "options": [
+        "Bazal membranının kapiller endotelle kaynaşmış olması",
+        "Kübik ve kalın sitoplazmalı olması",
+        "Alveol köşelerinde bulunması",
+        "Cilia taşıması"
+      ],
+      "answer": "Bazal membranının kapiller endotelle kaynaşmış olması",
+      "explanation": "Slayt 12: type I hücrelerin bazal membranı ile kapiller endotel kaynaşmıştır; bu difüzyon mesafesini en aza indirir ve gaz değişimini kolaylaştırır.",
+      "source": "Slayt 12 · type I"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Type II epithelial cell için hangisi YANLIŞTIR?",
+      "options": [
+        "Alveol yüzeyinin %96–98'ini kaplar",
+        "Küçük ve kübiktir, alveolün köşelerinde bulunur",
+        "Pulmonary surfactant sentezler",
+        "Hasardan sonra çoğalıp type I hücrelere farklanır"
+      ],
+      "answer": "Alveol yüzeyinin %96–98'ini kaplar",
+      "explanation": "Slayt 12: type II hücre küçük, kübik, köşelerde ve yüzeyin yalnız %2–4'ünü kaplar; surfactant sentezler ve hasardan sonra type I'e farklanarak rejenerasyonu sağlar. %96–98 type I içindir.",
+      "source": "Slayt 12 · type II"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Type I hücre ölümüyle sonuçlanan bir hasardan sonra alveol yapısının rejenerasyonundan hangi hücre sorumludur?",
+      "options": [
+        "Type II cell",
+        "Type I cell",
+        "Alveolar macrophage",
+        "Clara cell"
+      ],
+      "answer": "Type II cell",
+      "explanation": "Slayt 12 (kalın): hasar ve type I hücre ölümüne yanıt olarak type II hücre çoğalır ve type I hücrelere farklanır; 'responsible for regeneration of the alveolar structure subsequent to injury.'",
+      "source": "Slayt 12 · rejenerasyon"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Pulmonary surfactant'ı sentezleyen ve alveol sıvısındaki surface tension'ı düşüren hücre hangisidir?",
+      "options": [
+        "Type II cell",
+        "Type I cell",
+        "Endothelial cell",
+        "Ciliated cell"
+      ],
+      "answer": "Type II cell",
+      "explanation": "Slayt 12 (kalın): Type II cells synthesize pulmonary surfactant, which reduces surface tension in the alveolar fluid.",
+      "source": "Slayt 12 · surfactant"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Slayt 13'e göre alveollerde O₂ ve CO₂ değişiminin hızlı ve etkin olmasının nedeni nedir?",
+      "options": [
+        "Alveol duvarlarının ince olması ve difüzyon için geniş bir surface area bulunması",
+        "Alveol duvarlarının kalın ve kıkırdaklı olması",
+        "Alveollerde smooth muscle bulunması",
+        "Kanın alveollerde yavaş akması"
+      ],
+      "answer": "Alveol duvarlarının ince olması ve difüzyon için geniş bir surface area bulunması",
+      "explanation": "Slayt 13 (lacivert): exchange of O₂ and CO₂ between alveolar gas and pulmonary capillary blood can occur rapidly and efficiently across the alveoli because alveolar walls are thin and have a large surface area for diffusion.",
+      "source": "Slayt 13 · surface area"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Slayt 13 şekline göre respiratory membrane hangi katmanlardan oluşur?",
+      "options": [
+        "Alveolar epithelium, kaynaşmış bazal laminalar ve capillary endothelium",
+        "Yalnız capillary endothelium",
+        "Smooth muscle ve cartilage",
+        "Visceral pleura ve parietal pleura"
+      ],
+      "answer": "Alveolar epithelium, kaynaşmış bazal laminalar ve capillary endothelium",
+      "explanation": "Slayt 13 şekli (d): respiratory membrane = alveolar epithelium + fused basal laminas of the alveolar epithelium and the capillary endothelium + capillary endothelium.",
+      "source": "Slayt 13 · respiratory membrane"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Slayt 11 şeklinde respiratory bronchiole ve alveol duvarında gösterilmeyen hücre hangisidir?",
+      "options": [
+        "Chondrocyte",
+        "Clara cell",
+        "Type II pneumocyte",
+        "Free alveolar macrophage"
+      ],
+      "answer": "Chondrocyte",
+      "explanation": "Slayt 11 şeklinde ciliated cell, clara cell, smooth muscle, type I ve type II pneumocyte ve free alveolar macrophage gösterilir. Respiratory bronchiole'de kıkırdak yoktur (Slayt 7).",
+      "source": "Slayt 11 · şekil"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Bronchial circulation için hangisi doğrudur?",
+      "options": [
+        "Aortadan çıkar ve akciğer parankimini besler",
+        "Sağ ventrikülden deoksijenize kanı alveollere getirir",
+        "Kanı sol atriuma döndürerek gaz değişimini sağlar",
+        "Yalnız lenf taşır"
+      ],
+      "answer": "Aortadan çıkar ve akciğer parankimini besler",
+      "explanation": "Slayt 15: the bronchial circulation arises from the aorta and provides nourishment to the lung parenchyma. Sağ ventrikülden gelen dolaşım pulmonary circulation'dır.",
+      "source": "Slayt 15 · bronchial circulation"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "Pulmonary circulation için hangisi doğrudur?",
+      "options": [
+        "Sağ ventrikülden deoksijenize kanı gaz değişim birimlerine getirir; kan sol atriuma döner",
+        "Aortadan çıkar ve parankimi besler",
+        "Sol ventrikülden oksijenli kanı akciğere getirir",
+        "Kanı sağ atriuma döndürür"
+      ],
+      "answer": "Sağ ventrikülden deoksijenize kanı gaz değişim birimlerine getirir; kan sol atriuma döner",
+      "explanation": "Slayt 15: the pulmonary circulation brings deoxygenated blood from the right ventricle to the gas-exchanging units ... before blood is returned to the left atrium.",
+      "source": "Slayt 15 · pulmonary circulation"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Slayt 16 şeklinde (Fig. 20-8) bronchial artery ile birlikte bronşa eşlik eden sinir hangisidir?",
+      "options": [
+        "Bronchomotor nerve",
+        "Phrenic nerve",
+        "Vagus nerve",
+        "Vasomotor nerves"
+      ],
+      "answer": "Bronchomotor nerve",
+      "explanation": "Slayt 16, Figure 20-8: bronchus üzerinde bronchial artery ve bronchomotor nerve; pulmonary artery ve pulmonary vein boyunca vasomotor nerves ve lymphatics gösterilir.",
+      "source": "Slayt 16 · şekil"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "Alveollerde kan ile hava arasındaki gaz değişimine ne denir?",
+      "options": [
+        "External respiration",
+        "Internal respiration",
+        "Pulmonary ventilation",
+        "Cellular respiration"
+      ],
+      "answer": "External respiration",
+      "explanation": "Slayt 17: External respiration — gas exchange between blood and air at alveoli. Internal respiration kapillerlerde kan ile doku hücreleri arasındadır.",
+      "source": "Slayt 17 · respiration"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Internal respiration için hangisi doğrudur?",
+      "options": [
+        "Kapillerlerde kan ile doku hücreleri arasında gaz değişimidir",
+        "Alveollerde kan ile hava arasında gaz değişimidir",
+        "Havanın akciğere girip çıkmasıdır",
+        "Gazların kanla taşınmasıdır"
+      ],
+      "answer": "Kapillerlerde kan ile doku hücreleri arasında gaz değişimidir",
+      "explanation": "Slayt 17: Internal respiration — gas exchange in capillaries between blood and tissue cells; O₂ dokuya, CO₂ kana difüze olur.",
+      "source": "Slayt 17 · internal respiration"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Transport of respiratory gases basamağı için hangisi doğrudur?",
+      "options": [
+        "Kardiyovasküler sistem yapar; taşıyıcı sıvı kandır",
+        "Alveollerde gerçekleşir",
+        "Solunum kasları yapar",
+        "Lenf sistemi yapar"
+      ],
+      "answer": "Kardiyovasküler sistem yapar; taşıyıcı sıvı kandır",
+      "explanation": "Slayt 17: Transport of respiratory gases — between the lungs and the cells of the body; performed by the cardiovascular system; blood is the transporting fluid.",
+      "source": "Slayt 17 · transport"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "Figure 13-6'daki solunum basamaklarının sırası hangisidir?",
+      "options": [
+        "Ventilation → gas exchange → gas transport → gas exchange → cellular respiration",
+        "Gas exchange → ventilation → cellular respiration → gas transport",
+        "Ventilation → gas transport → cellular respiration → gas exchange",
+        "Cellular respiration → gas transport → ventilation → gas exchange"
+      ],
+      "answer": "Ventilation → gas exchange → gas transport → gas exchange → cellular respiration",
+      "explanation": "Slayt 18, Figure 13-6 (steps of respiration): (1) ventilation, (2) gas exchange (alveol–kan), (3) gas transport, (4) gas exchange (kan–hücre), (5) cellular respiration.",
+      "source": "Slayt 18 · steps of respiration"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Respiratory system'in 5 fonksiyonu",
+      "back": "Gas exchange · regulation of blood pH · voice production · olfaction · protection",
+      "source": "Slayt 2"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Regulation of blood pH",
+      "back": "Kanın CO₂ düzeyi değiştirilerek",
+      "source": "Slayt 2"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Upper ↔ lower tract",
+      "back": "Nose, pharynx ↔ larynx, trachea, bronchi, lungs",
+      "source": "Slayt 3"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Pathway of air",
+      "back": "Nasal cavity → pharynx → trachea → primary → secondary → tertiary bronchi → bronchioles → alveoli",
+      "source": "Slayt 5"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Conducting ↔ respiratory zone",
+      "back": "Taşır, filtreler, ısıtır, nemlendirir ↔ respiratory bronchioles, alveolar ducts, alveolar sacs (gaz değişimi)",
+      "source": "Slayt 6"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Cartilage (Slayt 7)",
+      "back": "Trachea var · bronchi patchy · bronchioles'ten itibaren yok",
+      "source": "Slayt 7"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Cilia ve smooth muscle (Slayt 7)",
+      "back": "Alveolar ducts: cilia yok, smooth muscle some · alveolar sacs: ikisi de yok",
+      "source": "Slayt 7"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Anatomic dead space (Slayt 9)",
+      "back": "Conducting airways; >150 mL, soluğun ≈%30'u; gaz değişimi yok",
+      "source": "Slayt 9"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Alveol çapı",
+      "back": "≈200 μm; duvarı elastic fibers ve type I/II pneumocytes",
+      "source": "Slayt 10"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Type I ↔ type II",
+      "back": "%96–98 yüzey, gaz değişimi ↔ %2–4, kübik, köşelerde, surfactant + rejenerasyon; sayıca 1:1",
+      "source": "Slayt 10, 12"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Pulmonary ↔ bronchial circulation",
+      "back": "Sağ ventrikül → alveol → sol atrium ↔ aortadan, parankimi besler",
+      "source": "Slayt 15"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "External ↔ internal respiration",
+      "back": "Alveolde kan–hava ↔ kapillerde kan–doku",
+      "source": "Slayt 17"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "Steps of respiration (Fig. 13-6)",
+      "back": "Ventilation → gas exchange → transport → gas exchange → cellular respiration",
+      "source": "Slayt 18"
+    }
+  ]
+}

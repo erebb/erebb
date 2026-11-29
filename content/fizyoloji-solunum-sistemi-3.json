@@ -1,0 +1,739 @@
+{
+  "name": "Solunum Sistemi 3 · Gaz değişimi, respiratory membrane, kısmi basınçlar",
+  "lesson": [
+    {
+      "title": "Exchange of gases in alveoli and tissues",
+      "body": "- **Alveolar ventilation solunumun yalnız ilk basamağıdır.** O₂ alveol zarlarını geçip pulmoner kapillerlere girer, kanla dokulara taşınır, doku kapillerlerinden çıkıp ekstrasellüler sıvıya geçer ve sonunda plazma zarlarını geçerek hücreye girer. **CO₂ aynı yolu tersine izler.**\n\n| Süreç | Anlamı |\n|---|---|\n| **External respiration** | Hava ile kan arasında O₂/CO₂ değişimi; alveol ve kapillerlerin duvarları **çok ince** ve **çok sayıda** olduğu için etkin; toplam yüzey alanı **≈75 m²** |\n| **Internal respiration** | Kan ile dokular arasında O₂/CO₂ değişimi |\n| **Cellular respiration** | O₂'nin **ATP üretiminde** kullanılması; CO₂ atık ürün |\n\n- **Steady state:** vücut hücrelerinin tükettiği O₂ hacmi = aynı sürede akciğerde kana eklenen O₂ hacmi; hücrelerin CO₂ üretim hızı = akciğerden CO₂ atılma hızı.\n- Kalbin pompaladığı kan O₂ ve CO₂'yi akciğer ile dokular arasında taşır; ama alveol–kan ve kan–hücre arasındaki **net hareketi difüzyon** sağlar.",
+      "source": "Slayt 45–49"
+    },
+    {
+      "title": "Respiratory membrane",
+      "body": "| No | Katman |\n|---|---|\n| 1 | Alveolü döşeyen ve **surfactant** içeren **sıvı tabakası** (alveol sıvısının surface tension'ını düşürür) |\n| 2 | İnce epitel hücrelerinden oluşan **alveolar epithelium** |\n| 3 | **Epithelial basement membrane** |\n| 4 | Alveol epiteli ile kapiller zar arasındaki **ince interstitial space** |\n| 5 | Birçok yerde epitel bazal membranıyla **kaynaşan capillary basement membrane** |\n| 6 | **Capillary endothelial membrane** |\n\n- Katman çok olsa da respiratory membrane'in kalınlığı bazı yerlerde **0,2 μm**, ortalama **≈0,6 μm** (hücre çekirdekleri hariç).\n- Pulmoner kapillerlerin ortalama çapı **≈5 μm** → eritrositler **sıkışarak** geçer.\n- Eritrosit zarı genellikle kapiller duvarına **değer** → O₂ ve CO₂ önemli miktarda plazma geçmek zorunda kalmaz → **difüzyon hızlanır**.\n\n### Gazın zardan geçiş hızını belirleyen faktörler (Slayt 54)\n- Zarın **thickness** (kalınlığı)\n- Zarın **surface area** (yüzey alanı)\n- Gazın zar maddesindeki **diffusion coefficient**\n- Zarın iki tarafı arasındaki **partial pressure difference**",
+      "source": "Slayt 50–54"
+    },
+    {
+      "title": "Partial pressure, Henry's law, çözünürlük",
+      "body": "- Suda ya da dokuda çözünmüş gazlar da basınç uygular, çünkü çözünmüş moleküller rastgele hareket eder ve kinetik enerjileri vardır.\n- Bir gazın çözeltideki partial pressure'ı yalnız **konsantrasyonuna** değil, gazın **solubility coefficient**'ına da bağlıdır. Az çözünen gazda **daha az çözünmüş molekülle yüksek partial pressure** oluşur.\n- **Henry's law:** **Partial pressure = Concentration of dissolved gas / Solubility coefficient**\n- Bir sıvı aynı partial pressure'daki iki gaza maruz kalırsa dengede iki gazın sıvıdaki **partial pressures'ı aynı**, **concentrations'ı farklı** olur (çözünürlüklerine göre).\n\n### Solubility coefficients (vücut sıcaklığında; 1 atm = 760 mm Hg)\n| Gaz | Coefficient |\n|---|---|\n| Oxygen | 0,024 |\n| **Carbon dioxide** | **0,57** |\n| Carbon monoxide | 0,018 |\n| Nitrogen | 0,012 |\n| Helium | 0,008 |\n\n- **Bu tablodan CO₂'nin O₂'den 20 kattan daha fazla çözünür olduğu görülür. Bu yüzden (aynı konsantrasyonda) CO₂'nin partial pressure'ı O₂'ninkinin yirmide birinden azdır.** (Slayt 57, farklı fontla)\n\n! Henry's law: P = konsantrasyon / çözünürlük. CO₂ en çözünür gaz (0,57); helium en az (0,008).",
+      "source": "Slayt 55–57"
+    },
+    {
+      "title": "Alveol havası, Dalton's law, kısmi basınçlar",
+      "body": "**Alveolar air does not have the same concentrations of gases as atmospheric air.** Nedenleri:\n1. Alveol havası her solukta atmosfer havasıyla yalnız **kısmen** yenilenir.\n2. O₂ alveol havasından pulmoner kana **sürekli emilir**.\n3. CO₂ pulmoner kandan alveollere **sürekli difüze olur**.\n4. Solunum yollarına giren kuru atmosfer havası alveollere ulaşmadan **nemlendirilir**.\n\n### Slayt 59 tablosu (mm Hg)\n| Gaz | Atmospheric air | Humidified air | Alveolar air | Expired air |\n|---|---|---|---|---|\n| N₂ | 597,0 (%78,62) | 563,4 | 569,0 | 566,0 |\n| O₂ | 159,0 (%20,84) | 149,3 | 104,0 | 120,0 |\n| CO₂ | 0,3 (%0,04) | 0,3 | **40,0 (%5,3)** | 27,0 (%3,6) |\n| H₂O | 3,7 | **47,0** | 47,0 | 47,0 |\n| Toplam | 760,0 | 760,0 | 760,0 | 760,0 |\n\n### Dalton's Law of Partial Pressure\n- Karışımdaki her gaz **diğerlerinden bağımsız** difüze olur; O₂ CO₂ difüzyonunu engellemez, CO₂ de O₂'yi.\n- Her gaz kendi **partial pressure gradient**'ıyla orantılı hızda dengeye kadar difüze olur → akciğer ve dokularda **iki yönlü gaz trafiği** mümkün olur.\n- Karışımın toplam basıncı = her gazın basınçlarının toplamı: **P_air = P_N₂ + P_O₂ + P_H₂O**.\n\n### Havanın bileşenleri (Slayt 61)\n- Gaz değişimi **partial pressure gradients** boyunca **basit difüzyonla** olur; gaz **yüksek basınçtan düşük basınca** difüze olur.\n- Deniz seviyesinde atmosfer basıncı **760 mmHg**.\n\n| Gaz | Oran | Partial pressure |\n|---|---|---|\n| Nitrogen | **%78** | 596 mmHg |\n| Oxygen | **%21** | **160 mmHg** |\n| Carbon dioxide | **%0,04** | **0,3 mmHg** |\n\n! Alveolar PO₂ destede çelişkili: metin (Slayt 62, 63) 100 mmHg, Slayt 59 tablosu 104, şekiller (Slayt 62, 67) 105 mmHg. Bu değer sorulmuyor.",
+      "source": "Slayt 58–61"
+    },
+    {
+      "title": "Akciğerde ve dokuda gaz değişimi",
+      "body": "- **The alveolar PO₂ and PCO₂ determine the systemic arterial PO₂ and PCO₂.** Normal alveolar PCO₂ = **40 mmHg**.\n- **Gas exchange in the lungs** respiratory membrane boyunca difüzyonla olur:\n  - **Oxygen diffuses from the alveolar air into the blood** — pulmoner kapillere gelen kanda PO₂ = **40 mmHg**.\n  - **Carbon dioxide diffuses from the pulmonary capillary blood into the alveolar air** — pulmoner kapiller PCO₂ = **46 mmHg**, alveol PCO₂ = **40 mmHg**.\n- **Gas exchange in respiring tissue:** sistemik kapillerlerdeki partial pressures dokunun **metabolik aktivitesine** bağlıdır.\n\n| | PO₂ (mmHg) | PCO₂ (mmHg) |\n|---|---|---|\n| Air | 160 | 0,3 |\n| Systemic arteries (pulmoner ven kanı) | **100** | **40** |\n| Systemic veins (pulmoner arter kanı) | **40** | **46** |\n| Doku hücreleri (Slayt 64, 67) | **≤ 40 (< 40)**; mitokondride **< 5** | **> 46** |\n\n- Slayt 66 şekli: dokuda CO₂ eritrosite girer, **carbonic anhydrase (CA)** ile H₂CO₃ → HCO₃⁻ + H⁺; HCO₃⁻ plazmaya çıkarken **Cl⁻ içeri girer**; akciğerde tersine döner ve CO₂ alveole geçer.\n\n### Figure 13-19 · dakikada O₂ ve CO₂ alışverişi (istirahat)\n| | O₂ | CO₂ |\n|---|---|---|\n| Alveole giren / çıkan hava | **840 / 590 ml/dk** | Atılan **200 ml/dk** |\n| Kana geçen / kandan çıkan | **250 ml O₂/dk** | **200 ml CO₂/dk** |\n| Arteriyel kanda (dakikada) | **1000 ml O₂** | **2600 ml CO₂** |\n| Venöz kanda (dakikada) | **750 ml O₂** | **2800 ml CO₂** |\n| Hücrelerin kullandığı / ürettiği | 250 ml O₂ | 200 ml CO₂ |\n\n- Alveolar ventilation **4 L/dk**, cardiac output **5 L/dk**. Değerler litre başına değil, **dakikada cardiac output'la taşınan** miktarlardır: arteriyel kanda **200 ml O₂/L** (1000 ml / 5 L).",
+      "source": "Slayt 62–68"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Slayt 45'e göre alveolar ventilation solunum sürecinde hangi yeri tutar?",
+      "options": [
+        "Yalnız ilk basamaktır; O₂ daha sonra kapillere, kana, dokuya ve hücreye geçmelidir",
+        "Son basamaktır",
+        "Gaz değişiminin kendisidir",
+        "Cellular respiration ile aynıdır"
+      ],
+      "answer": "Yalnız ilk basamaktır; O₂ daha sonra kapillere, kana, dokuya ve hücreye geçmelidir",
+      "explanation": "Slayt 45 (kalın 'Exchange of Gases in Alveoli and Tissues'): alveolar ventilation is only the first step; O₂ alveol zarlarını geçip pulmoner kapillere girmeli, kanla taşınmalı, doku kapillerinden çıkıp ekstrasellüler sıvıya geçmeli ve hücreye girmelidir; CO₂ aynı yolu tersine izler.",
+      "source": "Slayt 45 · exchange of gases"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Slayt 46'ya göre external respiration'ın etkin olmasının nedeni nedir?",
+      "options": [
+        "Alveol ve kapillerlerin duvarlarının çok ince ve sayılarının çok fazla olması (toplam yüzey ≈75 m²)",
+        "Alveollerde smooth muscle bulunması",
+        "Kanın alveollerde depolanması",
+        "Alveollerin kıkırdakla desteklenmesi"
+      ],
+      "answer": "Alveol ve kapillerlerin duvarlarının çok ince ve sayılarının çok fazla olması (toplam yüzey ≈75 m²)",
+      "explanation": "Slayt 46: external respiration efficient because alveoli and capillaries have very thin walls & are very abundant (toplam yüzey alanı ≈75 m²).",
+      "source": "Slayt 46 · external respiration"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Slayt 46'ya göre alveollerin toplam yüzey alanı yaklaşık ne kadardır?",
+      "options": [
+        "≈75 m²",
+        "≈7,5 m²",
+        "≈750 m²",
+        "≈0,75 m²"
+      ],
+      "answer": "≈75 m²",
+      "explanation": "Slayt 46: total surface area of about 75 m².",
+      "source": "Slayt 46 · yüzey alanı"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "O₂'nin ATP üretiminde kullanıldığı ve CO₂'nin atık olarak oluştuğu süreç hangisidir?",
+      "options": [
+        "Cellular respiration",
+        "External respiration",
+        "Internal respiration",
+        "Pulmonary ventilation"
+      ],
+      "answer": "Cellular respiration",
+      "explanation": "Slayt 46 (kalın): Cellular respiration — oxygen use to produce ATP, carbon dioxide as waste. Internal respiration kan ile dokular arasındaki değişimdir.",
+      "source": "Slayt 46 · cellular respiration"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Steady state'te hangisi doğrudur?",
+      "options": [
+        "Hücrelerin tükettiği O₂ hacmi, aynı sürede akciğerde kana eklenen O₂ hacmine eşittir",
+        "Hücrelerin ürettiği CO₂ akciğerden atılandan fazladır",
+        "Kana eklenen O₂ tüketilenden iki kat fazladır",
+        "CO₂ üretimi ile atılımı ilişkisizdir"
+      ],
+      "answer": "Hücrelerin tükettiği O₂ hacmi, aynı sürede akciğerde kana eklenen O₂ hacmine eşittir",
+      "explanation": "Slayt 48: in the steady state, the volume of oxygen consumed by the body cells is equal to the volume of oxygen added to the blood in the lungs; CO₂ üretim hızı da akciğerden atılma hızına eşittir.",
+      "source": "Slayt 48 · steady state"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Alveol ile kan ve kan ile hücreler arasında O₂ ve CO₂'nin net hareketinden sorumlu olan nedir?",
+      "options": [
+        "Difüzyon",
+        "Kalbin pompası",
+        "Aktif taşıma",
+        "Surfactant"
+      ],
+      "answer": "Difüzyon",
+      "explanation": "Slayt 49: kalbin pompaladığı kan O₂ ve CO₂'yi taşır, ama diffusion is responsible for the net movement of these molecules between the alveoli and blood, and between the blood and the cells.",
+      "source": "Slayt 49 · difüzyon"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Respiratory membrane'in alveol tarafındaki ilk katmanı hangisidir?",
+      "options": [
+        "Alveolü döşeyen ve surfactant içeren sıvı tabakası",
+        "Capillary endothelial membrane",
+        "Interstitial space",
+        "Capillary basement membrane"
+      ],
+      "answer": "Alveolü döşeyen ve surfactant içeren sıvı tabakası",
+      "explanation": "Slayt 50: 1) a layer of fluid lining the alveolus and containing surfactant that reduces the surface tension of the alveolar fluid; 2) alveolar epithelium; 3) epithelial basement membrane.",
+      "source": "Slayt 50 · respiratory membrane"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Respiratory membrane'in katmanlarından hangisi DEĞİLDİR?",
+      "options": [
+        "Smooth muscle tabakası",
+        "Epithelial basement membrane",
+        "İnce interstitial space",
+        "Capillary endothelial membrane"
+      ],
+      "answer": "Smooth muscle tabakası",
+      "explanation": "Slayt 50–51: altı katman — surfactant'lı sıvı tabakası, alveolar epithelium, epithelial basement membrane, interstitial space, capillary basement membrane, capillary endothelial membrane. Smooth muscle yoktur.",
+      "source": "Slayt 50, 51 · respiratory membrane"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Respiratory membrane'de birçok yerde alveol epiteli bazal membranıyla kaynaşan katman hangisidir?",
+      "options": [
+        "Capillary basement membrane",
+        "Capillary endothelial membrane",
+        "Sıvı ve surfactant tabakası",
+        "Alveolar epithelium"
+      ],
+      "answer": "Capillary basement membrane",
+      "explanation": "Slayt 51: 5) a capillary basement membrane that in many places fuses with the alveolar epithelial basement membrane.",
+      "source": "Slayt 51 · respiratory membrane"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Respiratory membrane'in ortalama kalınlığı ne kadardır?",
+      "options": [
+        "≈0,6 μm (bazı yerlerde 0,2 μm)",
+        "≈5 μm",
+        "≈200 μm",
+        "≈6 mm"
+      ],
+      "answer": "≈0,6 μm (bazı yerlerde 0,2 μm)",
+      "explanation": "Slayt 52: overall thickness of the respiratory membrane in some areas is as little as 0.2 micrometer, and it averages about 0.6 micrometer, except where there are cell nuclei.",
+      "source": "Slayt 52 · kalınlık"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Pulmoner kapillerlerin ortalama çapı ve bunun sonucu hangisidir?",
+      "options": [
+        "≈5 μm; eritrositler sıkışarak geçer",
+        "≈200 μm; eritrositler serbestçe yüzer",
+        "≈0,6 μm; eritrosit geçemez",
+        "≈50 μm; plazma kalınlaşır"
+      ],
+      "answer": "≈5 μm; eritrositler sıkışarak geçer",
+      "explanation": "Slayt 52: the average diameter of the pulmonary capillaries is only about 5 micrometers, which means that red blood cells must squeeze through them.",
+      "source": "Slayt 52 · kapiller çapı"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Eritrosit zarının kapiller duvarına değmesi difüzyonu nasıl etkiler?",
+      "options": [
+        "O₂ ve CO₂ önemli miktarda plazma geçmek zorunda kalmadığı için difüzyonu hızlandırır",
+        "Difüzyonu yavaşlatır",
+        "Yalnız CO₂ difüzyonunu durdurur",
+        "Etkisi yoktur"
+      ],
+      "answer": "O₂ ve CO₂ önemli miktarda plazma geçmek zorunda kalmadığı için difüzyonu hızlandırır",
+      "explanation": "Slayt 52: the red blood cell membrane usually touches the capillary wall, so oxygen and carbon dioxide need not pass through significant amounts of plasma ... This, too, increases the rapidity of diffusion.",
+      "source": "Slayt 52 · eritrosit"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Bir gazın zardan geçiş hızını belirleyen faktörlerden hangisi slaytta sayılmaz?",
+      "options": [
+        "Gazın rengi",
+        "Zarın thickness'ı",
+        "Zarın surface area'sı",
+        "İki taraf arasındaki partial pressure difference"
+      ],
+      "answer": "Gazın rengi",
+      "explanation": "Slayt 54 (kalın eğik): thickness of the membrane, surface area of the membrane, diffusion coefficient of the gas in the substance of the membrane ve partial pressure difference.",
+      "source": "Slayt 54 · difüzyon faktörleri"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Slayt 54'te sayılan faktörlerden hangisi zara değil, gazın zar maddesindeki davranışına ait bir özelliktir?",
+      "options": [
+        "Diffusion coefficient",
+        "Thickness",
+        "Surface area",
+        "Zarın iki tarafı arasındaki partial pressure difference"
+      ],
+      "answer": "Diffusion coefficient",
+      "explanation": "Slayt 54: thickness ve surface area zarın özellikleridir; diffusion coefficient 'of the gas in the substance of the membrane' yani gazın zar maddesindeki difüzyon katsayısıdır; partial pressure difference iki taraf arasındaki farktır.",
+      "source": "Slayt 54 · diffusion coefficient"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Henry's law'a göre partial pressure nasıl hesaplanır?",
+      "options": [
+        "Concentration of dissolved gas / Solubility coefficient",
+        "Solubility coefficient / Concentration of dissolved gas",
+        "Concentration × Solubility coefficient",
+        "Toplam basınç – su buharı basıncı"
+      ],
+      "answer": "Concentration of dissolved gas / Solubility coefficient",
+      "explanation": "Slayt 55 (Henry's law): Partial pressure = Concentration of dissolved gas / Solubility coefficient.",
+      "source": "Slayt 55 · Henry's law"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Bir gazın çözeltideki partial pressure'ı için hangisi doğrudur?",
+      "options": [
+        "Yalnız konsantrasyonuna değil solubility coefficient'ına da bağlıdır; az çözünen gaz az molekülle yüksek basınç oluşturur",
+        "Yalnız konsantrasyonuna bağlıdır",
+        "Çözünen gazlar basınç uygulamaz",
+        "Çok çözünen gaz daha yüksek partial pressure oluşturur"
+      ],
+      "answer": "Yalnız konsantrasyonuna değil solubility coefficient'ına da bağlıdır; az çözünen gaz az molekülle yüksek basınç oluşturur",
+      "explanation": "Slayt 55: the partial pressure of a gas in a solution is determined not only by its concentration but also by the solubility coefficient; high partial pressure will develop with fewer dissolved molecules.",
+      "source": "Slayt 55 · partial pressure"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Bir sıvı aynı partial pressure'daki iki farklı gaza maruz kalırsa dengede ne olur?",
+      "options": [
+        "Sıvıdaki partial pressures aynı, concentrations farklı olur",
+        "Concentrations aynı, partial pressures farklı olur",
+        "Her ikisi de aynı olur",
+        "Gazlardan biri hiç çözünmez"
+      ],
+      "answer": "Sıvıdaki partial pressures aynı, concentrations farklı olur",
+      "explanation": "Slayt 56: at equilibrium the partial pressures of the two gases will be identical in the liquid, but the concentrations of the gases in the liquid will differ, depending upon their solubilities.",
+      "source": "Slayt 56 · çözünürlük"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Slayt 57 tablosuna göre vücut sıcaklığında solubility coefficient'ı en yüksek olan gaz hangisidir?",
+      "options": [
+        "Carbon dioxide (0,57)",
+        "Oxygen (0,024)",
+        "Carbon monoxide (0,018)",
+        "Nitrogen (0,012)"
+      ],
+      "answer": "Carbon dioxide (0,57)",
+      "explanation": "Slayt 57 tablosu: O₂ 0,024; CO₂ 0,57; CO 0,018; N₂ 0,012; He 0,008.",
+      "source": "Slayt 57 · tablo"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Slayt 57'deki tablo yorumuna göre hangisi doğrudur?",
+      "options": [
+        "CO₂, O₂'den 20 kattan daha fazla çözünür; aynı konsantrasyonda CO₂'nin partial pressure'ı O₂'ninkinin yirmide birinden azdır",
+        "O₂, CO₂'den 20 kat daha çözünürdür",
+        "Aynı konsantrasyonda CO₂'nin partial pressure'ı O₂'nin 20 katıdır",
+        "CO₂ ve O₂ eşit çözünür"
+      ],
+      "answer": "CO₂, O₂'den 20 kattan daha fazla çözünür; aynı konsantrasyonda CO₂'nin partial pressure'ı O₂'ninkinin yirmide birinden azdır",
+      "explanation": "Slayt 57 (Gill Sans MT ile): 'From this table, one can see that carbon dioxide is more than 20 times as soluble as oxygen. Therefore, the partial pressure of carbon dioxide (for a given concentration) is less than one-twentieth that exerted by oxygen.'",
+      "source": "Slayt 57 · CO₂ çözünürlüğü"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Slayt 57 tablosunda solubility coefficient'ı en düşük gaz hangisidir?",
+      "options": [
+        "Helium (0,008)",
+        "Nitrogen (0,012)",
+        "Carbon monoxide (0,018)",
+        "Oxygen (0,024)"
+      ],
+      "answer": "Helium (0,008)",
+      "explanation": "Slayt 57 tablosu: helium 0,008 en düşüktür.",
+      "source": "Slayt 57 · tablo"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Slayt 57'de solubility coefficient'lar hangi koşulda verilmiştir?",
+      "options": [
+        "Basınç atmosfer (1 atm = 760 mm Hg), konsantrasyon her hacim suda çözünen gaz hacmi olarak; vücut sıcaklığında",
+        "Basınç kPa, oda sıcaklığında",
+        "Deniz seviyesinin altında",
+        "0 °C'de"
+      ],
+      "answer": "Basınç atmosfer (1 atm = 760 mm Hg), konsantrasyon her hacim suda çözünen gaz hacmi olarak; vücut sıcaklığında",
+      "explanation": "Slayt 57: when partial pressure is expressed in atmospheres (1 atmosphere pressure equals 760 mm Hg) and concentration in volume of gas dissolved in each volume of water ... at body temperature.",
+      "source": "Slayt 57 · koşullar"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Alveol havasının atmosfer havasıyla aynı gaz konsantrasyonlarına sahip olmamasının nedenlerinden hangisi DEĞİLDİR?",
+      "options": [
+        "Alveol havasının her solukta tamamen yenilenmesi",
+        "O₂'nin alveol havasından pulmoner kana sürekli emilmesi",
+        "CO₂'nin pulmoner kandan alveollere sürekli difüze olması",
+        "Kuru atmosfer havasının alveollere ulaşmadan nemlendirilmesi"
+      ],
+      "answer": "Alveol havasının her solukta tamamen yenilenmesi",
+      "explanation": "Slayt 58–59 (kalın 'Alveolar air does not have the same concentrations of gases as atmospheric air'): alveol havası her solukta yalnız kısmen yenilenir; O₂ sürekli emilir; CO₂ sürekli difüze olur; hava nemlendirilir.",
+      "source": "Slayt 58, 59 · alveol havası"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Slayt 59 tablosuna göre nemlendirilmiş (humidified) havada su buharı basıncı kaç mm Hg'dir?",
+      "options": [
+        "47,0 mm Hg",
+        "3,7 mm Hg",
+        "0,3 mm Hg",
+        "104,0 mm Hg"
+      ],
+      "answer": "47,0 mm Hg",
+      "explanation": "Slayt 59 tablosu: H₂O atmosfer havasında 3,7; humidified, alveolar ve expired air'de 47,0 mm Hg.",
+      "source": "Slayt 59 · tablo"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Slayt 59 tablosuna göre alveol havasında PCO₂ ve oranı nedir?",
+      "options": [
+        "40,0 mm Hg (%5,3)",
+        "0,3 mm Hg (%0,04)",
+        "27,0 mm Hg (%3,6)",
+        "47,0 mm Hg (%6,2)"
+      ],
+      "answer": "40,0 mm Hg (%5,3)",
+      "explanation": "Slayt 59 tablosu: CO₂ — atmospheric 0,3 (%0,04), humidified 0,3, alveolar 40,0 (%5,3), expired 27,0 (%3,6).",
+      "source": "Slayt 59 · tablo"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Slayt 59 tablosuna göre expired air (verilen hava) için hangisi doğrudur?",
+      "options": [
+        "PO₂ 120 mm Hg, PCO₂ 27 mm Hg",
+        "PO₂ 159 mm Hg, PCO₂ 0,3 mm Hg",
+        "PO₂ 149,3 mm Hg, PCO₂ 40 mm Hg",
+        "PO₂ 40 mm Hg, PCO₂ 46 mm Hg"
+      ],
+      "answer": "PO₂ 120 mm Hg, PCO₂ 27 mm Hg",
+      "explanation": "Slayt 59 tablosu: expired air O₂ 120,0 (%15,7), CO₂ 27,0 (%3,6), H₂O 47,0.",
+      "source": "Slayt 59 · tablo"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Dalton's Law of Partial Pressure için hangisi YANLIŞTIR?",
+      "options": [
+        "O₂, CO₂ difüzyonunu engeller",
+        "Karışımdaki her gaz diğerlerinden bağımsız difüze olur",
+        "Karışımın toplam basıncı tek tek gaz basınçlarının toplamıdır",
+        "Her gaz kendi partial pressure gradient'ıyla orantılı hızda difüze olur"
+      ],
+      "answer": "O₂, CO₂ difüzyonunu engeller",
+      "explanation": "Slayt 60: each gas in a mixture tends to diffuse independently; oxygen does not interfere with carbon dioxide diffusion or vice versa; toplam basınç bireysel basınçların toplamıdır (P_air = P_N₂ + P_O₂ + P_H₂O).",
+      "source": "Slayt 60 · Dalton's law"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Slayt 60'a göre gazların bağımsız difüzyonu neye olanak tanır?",
+      "options": [
+        "Akciğer ve dokularda iki yönlü gaz trafiğine",
+        "Yalnız O₂'nin tek yönlü hareketine",
+        "Gazların kanda depolanmasına",
+        "Surfactant salgısına"
+      ],
+      "answer": "Akciğer ve dokularda iki yönlü gaz trafiğine",
+      "explanation": "Slayt 60: each gas diffuses at a rate proportional to its partial pressure gradient until it reaches equilibrium; this allows for two-way traffic of gases in the lungs and in the body tissues.",
+      "source": "Slayt 60 · Dalton's law"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Slayt 61'e göre deniz seviyesinde atmosfer basıncı ve havadaki O₂ oranı nedir?",
+      "options": [
+        "760 mmHg; %21 (≈160 mmHg)",
+        "760 mmHg; %78 (596 mmHg)",
+        "100 mmHg; %21",
+        "760 mmHg; %0,04 (0,3 mmHg)"
+      ],
+      "answer": "760 mmHg; %21 (≈160 mmHg)",
+      "explanation": "Slayt 61 (kalın): atmospheric pressure (at sea level) = 760 mmHg; nitrogen %78 596 mmHg; oxygen %21 160 mmHg; carbon dioxide %0,04 0,3 mmHg.",
+      "source": "Slayt 61 · havanın bileşenleri"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Slayt 61'e göre havadaki CO₂ oranı ve partial pressure'ı nedir?",
+      "options": [
+        "%0,04; 0,3 mmHg",
+        "%21; 160 mmHg",
+        "%5,3; 40 mmHg",
+        "%78; 596 mmHg"
+      ],
+      "answer": "%0,04; 0,3 mmHg",
+      "explanation": "Slayt 61 (kalın): Carbon Dioxide = %0,04, 0,3 mmHg.",
+      "source": "Slayt 61 · havanın bileşenleri"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Gaz değişimi hangi mekanizmayla olur?",
+      "options": [
+        "Partial pressure gradients boyunca basit difüzyonla; yüksek basınçtan düşük basınca",
+        "Aktif taşımayla; düşük basınçtan yüksek basınca",
+        "Kolaylaştırılmış difüzyonla; konsantrasyondan bağımsız",
+        "Osmozla"
+      ],
+      "answer": "Partial pressure gradients boyunca basit difüzyonla; yüksek basınçtan düşük basınca",
+      "explanation": "Slayt 61 (kalın): gas exchange occurs by simple diffusion along partial pressure gradients; gas diffuses from area of higher pressure to lower pressure.",
+      "source": "Slayt 61 · difüzyon"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Sistemik arteriyel PO₂ ve PCO₂'yi ne belirler?",
+      "options": [
+        "Alveolar PO₂ ve PCO₂",
+        "Venöz PO₂ ve PCO₂",
+        "Doku hücrelerinin PO₂'si",
+        "Atmosferdeki N₂ basıncı"
+      ],
+      "answer": "Alveolar PO₂ ve PCO₂",
+      "explanation": "Slayt 62 (kalın): the alveolar PO₂ and PCO₂ determine the systemic arterial PO₂ and PCO₂.",
+      "source": "Slayt 62 · alveolar PO₂ ve PCO₂"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Akciğerde gaz değişimi sırasında O₂ hangi yönde difüze olur?",
+      "options": [
+        "Alveol havasından kana",
+        "Kandan alveol havasına",
+        "Kandan doku hücrelerine",
+        "Pleural boşluktan kana"
+      ],
+      "answer": "Alveol havasından kana",
+      "explanation": "Slayt 63 (kırmızı): Oxygen diffuses from the alveolar air into the blood; pulmoner kapillere gelen kanda PO₂ = 40 mmHg.",
+      "source": "Slayt 63 · gas exchange in the lungs"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "Akciğerde CO₂ difüzyonu için hangisi doğrudur?",
+      "options": [
+        "CO₂ pulmoner kapiller kandan (PCO₂ 46) alveol havasına (PCO₂ 40) difüze olur",
+        "CO₂ alveol havasından kana difüze olur",
+        "Pulmoner kapiller PCO₂ 40, alveol PCO₂ 46'dır",
+        "CO₂ akciğerde difüze olmaz"
+      ],
+      "answer": "CO₂ pulmoner kapiller kandan (PCO₂ 46) alveol havasına (PCO₂ 40) difüze olur",
+      "explanation": "Slayt 63 (kırmızı): Carbon dioxide diffuses from the pulmonary capillary blood into the alveolar air; pulmonary capillaries PCO₂ = 46 mmHg, alveolar air PCO₂ = 40 mmHg.",
+      "source": "Slayt 63 · gas exchange in the lungs"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Akciğer kapillerlerine gelen (pulmoner arter) kanın PO₂ ve PCO₂ değerleri hangisidir?",
+      "options": [
+        "PO₂ 40 mmHg, PCO₂ 46 mmHg",
+        "PO₂ 100 mmHg, PCO₂ 40 mmHg",
+        "PO₂ 160 mmHg, PCO₂ 0,3 mmHg",
+        "PO₂ 5 mmHg, PCO₂ 60 mmHg"
+      ],
+      "answer": "PO₂ 40 mmHg, PCO₂ 46 mmHg",
+      "explanation": "Slayt 63: pulmonary capillaries PO₂ = 40 mmHg, PCO₂ = 46 mmHg (Slayt 67 şeklinde pulmonary arteries tarafı).",
+      "source": "Slayt 63, 67 · kısmi basınçlar"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "Sistemik kapillerlerdeki gaz partial pressures neye bağlıdır?",
+      "options": [
+        "Dokunun metabolik aktivitesine",
+        "Atmosfer basıncına",
+        "Akciğerin rezidüel hacmine",
+        "Surfactant miktarına"
+      ],
+      "answer": "Dokunun metabolik aktivitesine",
+      "explanation": "Slayt 65 (kalın 'Gas Exchange in Respiring Tissue'): gas partial pressures in systemic capillaries depends on the metabolic activity of the tissue.",
+      "source": "Slayt 65 · respiring tissue"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Slayt 65'e göre sistemik arter ve ven kanı değerlerinden hangisi YANLIŞTIR?",
+      "options": [
+        "Systemic veins PCO₂ = 40 mmHg",
+        "Systemic arteries PO₂ = 100 mmHg",
+        "Systemic veins PO₂ = 40 mmHg",
+        "Systemic arteries PCO₂ = 40 mmHg"
+      ],
+      "answer": "Systemic veins PCO₂ = 40 mmHg",
+      "explanation": "Slayt 65 (kalın): systemic arteries PO₂ 100, PCO₂ 40; systemic veins PO₂ 40, PCO₂ 46 mmHg.",
+      "source": "Slayt 65 · respiring tissue"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Slayt 67 şekline göre doku hücrelerinde partial pressures nasıldır?",
+      "options": [
+        "PO₂ < 40 mmHg (mitokondride < 5 mmHg), PCO₂ > 46 mmHg",
+        "PO₂ 100 mmHg, PCO₂ 40 mmHg",
+        "PO₂ 160 mmHg, PCO₂ 0,3 mmHg",
+        "PO₂ > 46 mmHg, PCO₂ < 40 mmHg"
+      ],
+      "answer": "PO₂ < 40 mmHg (mitokondride < 5 mmHg), PCO₂ > 46 mmHg",
+      "explanation": "Slayt 67 şekli (cells): PO₂ < 40 mmHg (mitochondrial PO₂ < 5 mmHg), PCO₂ > 46 mmHg. Slayt 64: doku PO₂ ≤ 40 mmHg.",
+      "source": "Slayt 64, 67 · doku"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "Slayt 66 şekline göre dokuda eritrosite giren CO₂ ile ilgili hangisi doğrudur?",
+      "options": [
+        "Carbonic anhydrase ile H₂CO₃ oluşur, HCO₃⁻ plazmaya çıkarken Cl⁻ eritrosite girer",
+        "CO₂ eritrositte O₂'ye dönüşür",
+        "HCO₃⁻ eritrosite girerken Cl⁻ çıkar",
+        "Carbonic anhydrase plazmada çalışır ve Cl⁻ değişimi olmaz"
+      ],
+      "answer": "Carbonic anhydrase ile H₂CO₃ oluşur, HCO₃⁻ plazmaya çıkarken Cl⁻ eritrosite girer",
+      "explanation": "Slayt 66 şekli (a): doku CO₂'si (PCO₂ 46) eritrosite girer; CA ile CO₂ + H₂O → H₂CO₃ → HCO₃⁻ + H⁺; H⁺ Hb'ye bağlanır (Hb·H); HCO₃⁻ plazmaya çıkarken Cl⁻ içeri girer. (b) akciğerde süreç tersine döner.",
+      "source": "Slayt 66 · şekil"
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "question": "Figure 13-19'a göre istirahatte dakikada akciğer kapillerlerinde kana geçen O₂ miktarı ne kadardır?",
+      "options": [
+        "250 ml O₂/dk",
+        "840 ml O₂/dk",
+        "1000 ml O₂/dk",
+        "200 ml O₂/dk"
+      ],
+      "answer": "250 ml O₂/dk",
+      "explanation": "Slayt 68, Figure 13-19: alveollere 840 ml/dk O₂ girer, 590 ml/dk çıkar; 250 ml O₂ kana geçer (750 → 1000 ml O₂); dokuda 250 ml O₂ hücrelere verilir.",
+      "source": "Slayt 68 · Figure 13-19"
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "question": "Figure 13-19'da arteriyel ve venöz kanın dakikada taşıdığı O₂ miktarları hangisidir?",
+      "options": [
+        "Arteriyel 1000 ml O₂, venöz 750 ml O₂",
+        "Arteriyel 750 ml O₂, venöz 1000 ml O₂",
+        "Arteriyel 840 ml O₂, venöz 590 ml O₂",
+        "Arteriyel 2600 ml O₂, venöz 2800 ml O₂"
+      ],
+      "answer": "Arteriyel 1000 ml O₂, venöz 750 ml O₂",
+      "explanation": "Slayt 68, Figure 13-19: lung capillaries 750 → 1000 ml O₂; tissue capillaries 1000 → 750 ml O₂ (cardiac output 5 L/dk).",
+      "source": "Slayt 68 · Figure 13-19"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "question": "Figure 13-19'a göre dakikada atılan CO₂ ve arteriyel–venöz CO₂ miktarları hangisidir?",
+      "options": [
+        "200 ml CO₂/dk atılır; venöz 2800, arteriyel 2600 ml CO₂",
+        "250 ml CO₂/dk atılır; venöz 2600, arteriyel 2800 ml CO₂",
+        "840 ml CO₂/dk atılır",
+        "200 ml CO₂/dk atılır; venöz 750, arteriyel 1000 ml CO₂"
+      ],
+      "answer": "200 ml CO₂/dk atılır; venöz 2800, arteriyel 2600 ml CO₂",
+      "explanation": "Slayt 68, Figure 13-19: hücreler 200 ml CO₂ üretir; tissue capillaries 2600 → 2800 ml CO₂; lung capillaries 2800 → 2600 ml CO₂; 200 ml/dk CO₂ havaya verilir.",
+      "source": "Slayt 68 · Figure 13-19"
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "question": "Figure 13-19'da 1 L arteriyel kandaki O₂ hacmi ne kadardır?",
+      "options": [
+        "200 ml O₂/L (1000 ml O₂ / 5 L)",
+        "1000 ml O₂/L",
+        "250 ml O₂/L",
+        "40 ml O₂/L"
+      ],
+      "answer": "200 ml O₂/L (1000 ml O₂ / 5 L)",
+      "explanation": "Slayt 68, Figure 13-19 açıklaması: değerler litre başına değil, cardiac output (5 L) ile dakikada taşınan miktarlardır; the volume of oxygen in 1 L of arterial blood is 200 ml O₂/L — that is, 1000 ml O₂/5 L.",
+      "source": "Slayt 68 · Figure 13-19"
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "question": "Figure 13-19'da verilen alveolar ventilation ve cardiac output değerleri hangisidir?",
+      "options": [
+        "Alveolar ventilation 4 L/dk, cardiac output 5 L/dk",
+        "Alveolar ventilation 5 L/dk, cardiac output 4 L/dk",
+        "Alveolar ventilation 6 L/dk, cardiac output 5 L/dk",
+        "İkisi de 250 ml/dk"
+      ],
+      "answer": "Alveolar ventilation 4 L/dk, cardiac output 5 L/dk",
+      "explanation": "Slayt 68, Figure 13-19: alveolar ventilation = 4 L/min; cardiac output = 5 L/min.",
+      "source": "Slayt 68 · Figure 13-19"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "External · internal · cellular respiration",
+      "back": "Hava–kan · kan–doku · O₂ ile ATP üretimi, CO₂ atık",
+      "source": "Slayt 46"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Alveol toplam yüzey alanı",
+      "back": "≈75 m²",
+      "source": "Slayt 46"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Steady state",
+      "back": "Tüketilen O₂ = akciğerde kana eklenen O₂; üretilen CO₂ = atılan CO₂",
+      "source": "Slayt 48"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "Respiratory membrane (6 katman)",
+      "back": "Surfactant'lı sıvı · alveolar epithelium · epithelial BM · interstitial space · capillary BM · capillary endothelium",
+      "source": "Slayt 50, 51"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Respiratory membrane kalınlığı",
+      "back": "Ortalama ≈0,6 μm (en ince 0,2 μm); kapiller çapı ≈5 μm",
+      "source": "Slayt 52"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Difüzyon hızını belirleyenler",
+      "back": "Thickness · surface area · diffusion coefficient · partial pressure difference",
+      "source": "Slayt 54"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Henry's law",
+      "back": "Partial pressure = dissolved gas concentration / solubility coefficient",
+      "source": "Slayt 55"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Solubility coefficients",
+      "back": "O₂ 0,024 · CO₂ 0,57 · CO 0,018 · N₂ 0,012 · He 0,008",
+      "source": "Slayt 57"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "CO₂ ↔ O₂ çözünürlüğü",
+      "back": "CO₂ >20 kat çözünür; aynı konsantrasyonda PCO₂ < PO₂'nin 1/20'si",
+      "source": "Slayt 57"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Alveol havası neden farklı (4)",
+      "back": "Kısmi yenilenme · O₂ emilimi · CO₂ difüzyonu · nemlendirme",
+      "source": "Slayt 58, 59"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Dalton's law",
+      "back": "Her gaz bağımsız difüze olur; toplam basınç = kısmi basınçlar toplamı",
+      "source": "Slayt 60"
+    },
+    {
+      "id": "c12",
+      "type": "card",
+      "front": "Havanın bileşenleri",
+      "back": "760 mmHg · N₂ %78 · O₂ %21 (160) · CO₂ %0,04 (0,3)",
+      "source": "Slayt 61"
+    },
+    {
+      "id": "c13",
+      "type": "card",
+      "front": "Arter ↔ ven kanı",
+      "back": "PO₂ 100 / PCO₂ 40 ↔ PO₂ 40 / PCO₂ 46",
+      "source": "Slayt 63, 65"
+    },
+    {
+      "id": "c14",
+      "type": "card",
+      "front": "Doku hücresi",
+      "back": "PO₂ < 40 (mitokondri < 5) · PCO₂ > 46",
+      "source": "Slayt 67"
+    },
+    {
+      "id": "c15",
+      "type": "card",
+      "front": "Figure 13-19",
+      "back": "Kana 250 ml O₂/dk, atılan 200 ml CO₂/dk; arteriyel 200 ml O₂/L; CO 5 L/dk; V_A 4 L/dk",
+      "source": "Slayt 68"
+    }
+  ]
+}

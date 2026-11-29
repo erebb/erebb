@@ -1,0 +1,547 @@
+{
+  "name": "Solunum Sistemi 5 · Solunumun düzenlenmesi",
+  "lesson": [
+    {
+      "title": "Regulation of respiration",
+      "body": "**Regulation of Respiration** — solunumu iki sistem kontrol eder:\n\n| Sistem | Merkez |\n|---|---|\n| **Automatic response (involuntary)** | **Medulla oblongata, pons** |\n| **Voluntary response** | **Cerebral cortex** |\n\n- Slayt 104 şekli: pons'ta **pneumotaxic** ve **apneustic center**, medulla'da **expiratory** ve **inspiratory center**.\n- Slayt 105 şekli (breathing control centers stimulated by):\n  1. Kanda **CO₂ artışı** → **CSF'nin pH'ını düşürerek** medulla merkezlerine doğrudan etki eder.\n  2. **Aortic body**'deki O₂ sensöründen gelen, **O₂ düşüşünü** bildiren sinir impulsu.\n  - Merkezlerden çıkan impulslar **phrenic nerves** (diyafram) ve **intercostal nerves** (intercostal kaslar) ile inspirasyon kaslarını kasar.",
+      "source": "Slayt 104, 105"
+    },
+    {
+      "title": "Neural regulation of respiration",
+      "body": "- Diyafram ve intercostal kaslar **iskelet kasıdır**; sinir uyarmadıkça kasılmazlar → solunum tamamen motor sinirlerin **döngüsel uyarısına** bağlıdır.\n- Bu sinirlerin hasarı solunum kaslarının **paralizisi ve ölümle** sonuçlanır (yapay solunum yapılmazsa).\n- **İnspirasyon**, spinal motor sinirlerde diyafram gibi inspirasyon kaslarına giden **aksiyon potansiyeli patlamasıyla** başlar; potansiyeller durunca kaslar gevşer ve **ekspirasyon elastik akciğerlerin recoil'iyle** olur.\n- Kontrol başlıca **medulla oblongata**'daki nöronlardadır (**medullary respiratory center**).\n- **Dorsal respiratory group (DRG):** başlıca **inspirasyonda** ateşlenir; diyafram ve inspiratory intercostal kasları aktive eden spinal motor nöronlara girdi verir. Slayt 108 şekli: **ventral respiratory group** = ekspirasyon ve inspirasyon; afferentler **vagus ve glossopharyngeal** sinirlerle gelir.\n\n| Pons merkezi | Yer | Görev |\n|---|---|---|\n| **Apneustic center** | **Alt pons** | Medullary inspiratory nöronlara giden pons çıktısının büyük kaynağı (çıktıyı ince ayarlar, inspirasyonu inhibe ederek sonlandırmaya yardım edebilir) |\n| **Pneumotaxic center** | **Üst pons** | Apneustic center'ın aktivitesini **modüle eder** (şekilde: inhibe eder) |\n\n- Medulla ve pons'taki solunum sinirleri **üst beyin merkezlerinden** de girdi alır → **konuşma, dalış, duygular ve ağrı** sırasında solunum deseni istemli kontrol edilir.\n- **Hering-Breuer reflex:** hava yolu düz kas tabakasındaki **pulmonary stretch receptors**, **büyük akciğer şişmesiyle** aktive olur; afferent impulslar medullary inspiratory nöronları **inhibe eder** → inspirasyon için başka bir **kesme (cutoff) sinyali**.\n- **Arterial chemoreceptors:** arteriyel O₂ düşünce ya da CO₂ veya H⁺ artınca solunumun **hızını ve derinliğini artırır**.",
+      "source": "Slayt 106–112"
+    },
+    {
+      "title": "Chemical regulation: chemoreceptors",
+      "body": "İstirahatte ventilasyonun otomatik kontrolü için en önemli girdiler: **peripheral (arterial) chemoreceptors** ve **central chemoreceptors**.\n\n| | Peripheral chemoreceptors | Central chemoreceptors |\n|---|---|---|\n| Yer | **Common carotid arter çatallanması (carotid bodies)** ve **aortic arch (aortic bodies)** | **Medulla** |\n| Uyaran | Başlıca **arteriyel PO₂ düşüşü** ve **arteriyel H⁺ artışı** | **Beyin ekstrasellüler sıvısındaki H⁺ artışı** (başlıca kan PCO₂ değişiminden) |\n| Not | Arterial **baroreceptors**'a çok yakın ama onlardan **farklı**; arteriyel kanla yakın temas; **carotid bodies beyne O₂ sunumunu izlemek için** stratejik yerde | Peripheral gibi medullary inspiratory nöronlara **uyarıcı** girdi verir |\n\n### Control by PO₂\n- Deneyde arteriyel PCO₂ sabit tutulur, yalnız PO₂ değiştirilir.\n- Arteriyel PO₂ **60 mmHg**'ye inene kadar ventilasyon **çok az** artar; bunun altında her düşüş ventilasyonda **belirgin refleks artış** yapar.\n- Bu refleks **peripheral chemoreceptors** aracılığıyladır: düşük PO₂ reseptör deşarjını artırır → afferent aksiyon potansiyelleri medullary inspiratory nöronları uyarır.\n- Slayt 119 akışı: ↓ inspired PO₂ → ↓ alveolar PO₂ → ↓ arterial PO₂ → **peripheral chemoreceptors ↑ firing** → (medullary respiratory neurons) → respiratory muscles ↑ → **↑ ventilation** → alveolar ve arterial PO₂ normale döner.\n\n### Control by PCO₂\n- Solunan havaya CO₂ eklemek alveolar ve dolayısıyla arteriyel PCO₂'yi yükseltir.\n- **Arteriyel PCO₂'deki çok küçük bir artış bile ventilasyonda belirgin refleks artış** yapar. Refleksler küçük PCO₂ **artışlarını**, eşdeğer **azalışlardan çok daha güçlü** önler.\n- Fizyolojik rol: **emphysema** gibi bir bozuklukta CO₂ birikirse PCO₂ artışı ventilasyonu uyarır → CO₂ atılır; PCO₂ normalin altına inerse ventilasyon uyarısı azalır → metabolik CO₂ birikir → PCO₂ normale döner. Böylece arteriyel PCO₂ **≈40 mmHg**'de sabitlenir.\n- PCO₂'nin ventilasyonu refleks kontrol edebilmesi büyük ölçüde **eşlik eden H⁺ değişikliğine** bağlıdır (CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺). **Hem peripheral hem central chemoreceptors** bu refleksleri başlatır; peripheral olanlar PCO₂ artışından doğan **arteriyel H⁺ artışıyla** uyarılır.\n\n### Negatif feedback (Slayt 125)\n↓ ventilasyon → **↑ arteriyel PCO₂** → **central chemoreceptors (medulla)** ve **peripheral chemoreceptors (aortic ve carotid bodies)** → **respiratory center (medulla)** → spinal motor nöronlar → solunum kasları → **↑ ventilasyon** (negatif feedback).\n\n### Slayt 126 şekli: solunum merkezlerine girdiler\n| Girdi | Etki |\n|---|---|\n| Higher brain centers (cerebral cortex — istemli kontrol) | ± |\n| Diğer reseptörler (örn. ağrı) ve duygusal uyaranlar (hypothalamus üzerinden) | ± |\n| Peripheral chemoreceptors (O₂ ↓, CO₂ ↑, H⁺ ↑) | + |\n| Central chemoreceptors (CO₂ ↑, H⁺ ↑) | + |\n| Kas ve eklem reseptörleri | + |\n| **Stretch receptors in lungs** | **–** |\n| **Irritant receptors** | **–** |\n\n! Central chemoreceptors O₂ düşüşüne değil, beyin sıvısındaki H⁺'ye (kan PCO₂'sinden) yanıt verir; O₂ düşüşünü peripheral chemoreceptors algılar (60 mmHg altı).",
+      "source": "Slayt 113–126"
+    }
+  ],
+  "items": [
+    {
+      "id": "q01",
+      "type": "mcq",
+      "question": "Regulation of Respiration'a göre solunumun otomatik (involuntary) kontrolü hangi yapılardadır?",
+      "options": [
+        "Medulla oblongata ve pons",
+        "Cerebral cortex",
+        "Cerebellum",
+        "Hypothalamus ve thalamus"
+      ],
+      "answer": "Medulla oblongata ve pons",
+      "explanation": "Slayt 104 (kırmızı 'Regulation of Respiration'): two systems control breathing: automatic response (involuntary) — medulla oblongata, pons; voluntary response — cerebral cortex.",
+      "source": "Slayt 104 · regulation of respiration"
+    },
+    {
+      "id": "q02",
+      "type": "mcq",
+      "question": "Solunumun istemli (voluntary) kontrolünü hangi yapı sağlar?",
+      "options": [
+        "Cerebral cortex",
+        "Medulla oblongata",
+        "Pons",
+        "Spinal cord"
+      ],
+      "answer": "Cerebral cortex",
+      "explanation": "Slayt 104 (kırmızı 'Regulation of Respiration'): voluntary response — cerebral cortex.",
+      "source": "Slayt 104 · regulation of respiration"
+    },
+    {
+      "id": "q03",
+      "type": "mcq",
+      "question": "Slayt 104 şeklinde pons'ta gösterilen solunum merkezleri hangileridir?",
+      "options": [
+        "Pneumotaxic ve apneustic center",
+        "Inspiratory ve expiratory center",
+        "Carotid ve aortic bodies",
+        "Dorsal ve ventral respiratory group"
+      ],
+      "answer": "Pneumotaxic ve apneustic center",
+      "explanation": "Slayt 104 şekli: pons'ta pneumotaxic ve apneustic center, medulla'da expiratory ve inspiratory center.",
+      "source": "Slayt 104 · şekil"
+    },
+    {
+      "id": "q04",
+      "type": "mcq",
+      "question": "Slayt 105 şekline göre kandaki CO₂ artışı medulla merkezlerini nasıl uyarır?",
+      "options": [
+        "CSF'nin pH'ını düşürerek doğrudan etki eder",
+        "Aortic body üzerinden sinir impulsuyla",
+        "CSF'nin pH'ını yükselterek",
+        "Phrenic nerve üzerinden"
+      ],
+      "answer": "CSF'nin pH'ını düşürerek doğrudan etki eder",
+      "explanation": "Slayt 105 şekli: breathing control centers stimulated by CO₂ increase in blood (acts directly on medulla centers by causing a drop in pH of CSF) ve nerve impulse from O₂ sensor (aortic body) indicating O₂ decrease.",
+      "source": "Slayt 105 · şekil"
+    },
+    {
+      "id": "q05",
+      "type": "mcq",
+      "question": "Slayt 105 şekline göre solunum merkezlerinden diyaframa impuls götüren sinir hangisidir?",
+      "options": [
+        "Phrenic nerves",
+        "Intercostal nerves",
+        "Vagus",
+        "Glossopharyngeal"
+      ],
+      "answer": "Phrenic nerves",
+      "explanation": "Slayt 105 şekli: nerve impulses trigger contraction of inspiratory muscles — phrenic nerves → diaphragm; intercostal nerves → intercostal muscles.",
+      "source": "Slayt 105 · şekil"
+    },
+    {
+      "id": "q06",
+      "type": "mcq",
+      "question": "Diyafram ve intercostal kaslara giden motor sinirlerin hasarı neden ölüme yol açabilir?",
+      "options": [
+        "Bu kaslar iskelet kasıdır ve sinir uyarmadıkça kasılmaz; solunum kasları paralize olur",
+        "Bu kaslar düz kastır ve kendiliğinden kasılır",
+        "Sinir hasarı yalnız ekspirasyonu durdurur",
+        "Akciğerler sinirsiz de genişler"
+      ],
+      "answer": "Bu kaslar iskelet kasıdır ve sinir uyarmadıkça kasılmaz; solunum kasları paralize olur",
+      "explanation": "Slayt 106 (kalın 'Neural Regulation of Respiration'): diaphragm and intercostal muscles are skeletal muscles and do not contract unless the nerves stimulate them; destruction of these nerves results in paralysis of the respiratory muscles and death, unless artificial respiration.",
+      "source": "Slayt 106 · neural regulation"
+    },
+    {
+      "id": "q07",
+      "type": "mcq",
+      "question": "Slayt 107'ye göre normal ekspirasyon nasıl olur?",
+      "options": [
+        "Aksiyon potansiyelleri durur, inspirasyon kasları gevşer ve elastik akciğerler recoil eder",
+        "Ekspirasyon kaslarına aksiyon potansiyeli patlaması gider",
+        "Diyafram kasılır",
+        "Pons aksiyon potansiyeli üretir"
+      ],
+      "answer": "Aksiyon potansiyelleri durur, inspirasyon kasları gevşer ve elastik akciğerler recoil eder",
+      "explanation": "Slayt 107: inspiration is initiated by a burst of action potentials in the spinal motor nerves; then the action potentials cease, the inspiratory muscles relax, and expiration occurs as the elastic lungs recoil.",
+      "source": "Slayt 107 · ekspirasyon"
+    },
+    {
+      "id": "q08",
+      "type": "mcq",
+      "question": "Dorsal respiratory group (DRG) için hangisi doğrudur?",
+      "options": [
+        "Medulla'dadır; başlıca inspirasyonda ateşlenir ve diyafram ile inspiratory intercostal kasların motor nöronlarına girdi verir",
+        "Pons'tadır ve yalnız ekspirasyonda ateşlenir",
+        "Cerebral cortex'tedir",
+        "Carotid bodies'de bulunur"
+      ],
+      "answer": "Medulla'dadır; başlıca inspirasyonda ateşlenir ve diyafram ile inspiratory intercostal kasların motor nöronlarına girdi verir",
+      "explanation": "Slayt 108 (kalın): medullary respiratory center'ın bileşeni; the neurons of the dorsal respiratory group (DRG) primarily fire during inspiration and have input to the spinal motor neurons of the diaphragm and inspiratory intercostal muscles.",
+      "source": "Slayt 108 · DRG"
+    },
+    {
+      "id": "q09",
+      "type": "mcq",
+      "question": "Slayt 108 şekline göre hem ekspirasyon hem inspirasyonla ilgili grup hangisidir?",
+      "options": [
+        "Ventral respiratory group",
+        "Dorsal respiratory group",
+        "Pneumotaxic center",
+        "Apneustic center"
+      ],
+      "answer": "Ventral respiratory group",
+      "explanation": "Slayt 108 şekli: dorsal respiratory group (inspiration); ventral respiratory group (expiration and inspiration); pneumotaxic center apneustic center'ı inhibe eder.",
+      "source": "Slayt 108 · şekil"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Pons'taki merkezlerle ilgili hangisi doğrudur?",
+      "options": [
+        "Apneustic center alt pons'ta; pneumotaxic center üst pons'ta ve apneustic center'ı modüle eder",
+        "Apneustic center üst pons'ta, pneumotaxic center alt pons'tadır",
+        "Her ikisi de medulla'dadır",
+        "Pneumotaxic center inspirasyonu başlatan tek merkezdir"
+      ],
+      "answer": "Apneustic center alt pons'ta; pneumotaxic center üst pons'ta ve apneustic center'ı modüle eder",
+      "explanation": "Slayt 109 (kalın): an area of the lower pons called the apneustic center is the major source of this output, whereas an area of the upper pons called the pneumotaxic center modulates the activity of the apneustic center.",
+      "source": "Slayt 109 · pons merkezleri"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Pons'tan medullary inspiratory nöronlara gelen girdinin işlevi nedir?",
+      "options": [
+        "Çıktıyı ince ayarlar ve inspiratory nöronları inhibe ederek inspirasyonu sonlandırmaya yardım edebilir",
+        "İnspirasyonu sürekli uzatır",
+        "Yalnız istemli solunumu sağlar",
+        "Kemoreseptörleri uyarır"
+      ],
+      "answer": "Çıktıyı ince ayarlar ve inspiratory nöronları inhibe ederek inspirasyonu sonlandırmaya yardım edebilir",
+      "explanation": "Slayt 109: this input fine-tunes the output of the medullary inspiratory neurons and may help terminate inspiration by inhibiting them.",
+      "source": "Slayt 109 · pons"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Konuşma, dalış, duygular ve ağrı sırasında solunum deseninin değişmesini ne sağlar?",
+      "options": [
+        "Medulla ve pons'taki solunum sinirlerinin üst beyin merkezlerinden aldığı sinaptik girdi",
+        "Hering-Breuer reflex",
+        "Peripheral chemoreceptors",
+        "Surfactant"
+      ],
+      "answer": "Medulla ve pons'taki solunum sinirlerinin üst beyin merkezlerinden aldığı sinaptik girdi",
+      "explanation": "Slayt 110: the respiratory nerves in the medulla and pons also receive synaptic input from higher centers of the brain such that the pattern of respiration is controlled voluntarily during speaking, diving, and even with emotions and pain.",
+      "source": "Slayt 110 · üst merkezler"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Hering-Breuer reflex için hangisi doğrudur?",
+      "options": [
+        "Büyük akciğer şişmesiyle aktive olan pulmonary stretch receptors medullary inspiratory nöronları inhibe eder",
+        "Düşük PO₂ ile aktive olan carotid bodies inspirasyonu başlatır",
+        "CSF pH'ı düşünce central chemoreceptors uyarılır",
+        "Stretch receptors inspirasyonu uzatır"
+      ],
+      "answer": "Büyük akciğer şişmesiyle aktive olan pulmonary stretch receptors medullary inspiratory nöronları inhibe eder",
+      "explanation": "Slayt 111 (kalın): another cutoff signal for inspiration comes from pulmonary stretch receptors (hava yolu düz kas tabakasında), activated by a large lung inflation; afferent impulslar medullary inspiratory neurons'ı inhibe eder — Hering-Breuer reflex.",
+      "source": "Slayt 111 · Hering-Breuer"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Pulmonary stretch receptors nerede bulunur?",
+      "options": [
+        "Hava yolu düz kas tabakasında",
+        "Carotid arter çatallanmasında",
+        "Medulla'da",
+        "Alveolar epitelde type II hücreler arasında"
+      ],
+      "answer": "Hava yolu düz kas tabakasında",
+      "explanation": "Slayt 111: pulmonary stretch receptors, which lie in the airway smooth muscle layer and are activated by a large lung inflation.",
+      "source": "Slayt 111 · stretch receptors"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Slayt 112'ye göre arterial chemoreceptors solunumun hızını ve derinliğini hangi durumda artırır?",
+      "options": [
+        "Arteriyel O₂ düştüğünde ya da arteriyel CO₂ veya H⁺ arttığında",
+        "Arteriyel O₂ arttığında",
+        "Arteriyel CO₂ düştüğünde",
+        "Kan pH'ı yükseldiğinde"
+      ],
+      "answer": "Arteriyel O₂ düştüğünde ya da arteriyel CO₂ veya H⁺ arttığında",
+      "explanation": "Slayt 112: the rate and depth of respiration can be increased when the levels of arterial oxygen decrease, or when arterial carbon dioxide or hydrogen ion concentration increases.",
+      "source": "Slayt 112 · arterial chemoreceptors"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "İstirahatte ventilasyonun otomatik kontrolü için medullary inspiratory nöronlara en önemli girdiler hangileridir?",
+      "options": [
+        "Peripheral (arterial) chemoreceptors ve central chemoreceptors",
+        "Kas ve eklem reseptörleri",
+        "Cerebral cortex ve hypothalamus",
+        "Irritant receptors ve stretch receptors"
+      ],
+      "answer": "Peripheral (arterial) chemoreceptors ve central chemoreceptors",
+      "explanation": "Slayt 113 (kalın 'Chemical Regulation of Respiration'): the most important inputs for the automatic control of ventilation at rest come from peripheral (arterial) chemoreceptors and central chemoreceptors.",
+      "source": "Slayt 113 · chemical regulation"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Peripheral chemoreceptors nerede bulunur?",
+      "options": [
+        "Common carotid arter çatallanmasında (carotid bodies) ve aortic arch'ta (aortic bodies)",
+        "Medulla'da",
+        "Pons'ta",
+        "Alveol duvarında"
+      ],
+      "answer": "Common carotid arter çatallanmasında (carotid bodies) ve aortic arch'ta (aortic bodies)",
+      "explanation": "Slayt 114 (kalın): the peripheral chemoreceptors, located high in the neck at the bifurcation of the common carotid arteries and on the arch of the aorta, are called the carotid bodies and aortic bodies, respectively.",
+      "source": "Slayt 114 · peripheral chemoreceptors"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Peripheral chemoreceptors başlıca hangi uyaranlarla uyarılır?",
+      "options": [
+        "Arteriyel PO₂ düşüşü ve arteriyel H⁺ artışı",
+        "Arteriyel PO₂ artışı",
+        "Beyin ekstrasellüler sıvısında H⁺ azalması",
+        "Kan basıncı artışı"
+      ],
+      "answer": "Arteriyel PO₂ düşüşü ve arteriyel H⁺ artışı",
+      "explanation": "Slayt 115 (kalın): the peripheral chemoreceptors are composed of specialized receptor cells stimulated mainly by a decrease in the arterial PO₂ and an increase in the arterial H⁺ concentration.",
+      "source": "Slayt 115 · peripheral chemoreceptors"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Carotid bodies için hangisi doğrudur?",
+      "options": [
+        "Arterial baroreceptors'a yakın ama onlardan farklıdır; beyne O₂ sunumunu izlemek için stratejik yerdedir",
+        "Baroreceptors ile aynı yapıdır",
+        "Medulla'da bulunur",
+        "Yalnız CSF'deki H⁺'ye yanıt verir"
+      ],
+      "answer": "Arterial baroreceptors'a yakın ama onlardan farklıdır; beyne O₂ sunumunu izlemek için stratejik yerdedir",
+      "explanation": "Slayt 115: in both locations they are quite close to, but distinct from, the arterial baroreceptors; the carotid bodies in particular are strategically located to monitor oxygen supply to the brain.",
+      "source": "Slayt 115 · carotid bodies"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "Central chemoreceptors için hangisi doğrudur?",
+      "options": [
+        "Medulla'dadır; beyin ekstrasellüler sıvısındaki H⁺ artışıyla uyarılır, bu değişiklik başlıca kan PCO₂'sinden kaynaklanır",
+        "Aortic arch'tadır ve PO₂ düşüşüyle uyarılır",
+        "Medullary inspiratory nöronları inhibe eder",
+        "Carotid arter çatallanmasındadır"
+      ],
+      "answer": "Medulla'dadır; beyin ekstrasellüler sıvısındaki H⁺ artışıyla uyarılır, bu değişiklik başlıca kan PCO₂'sinden kaynaklanır",
+      "explanation": "Slayt 116 (kalın): the central chemoreceptors are located in the medulla and provide excitatory synaptic input to the medullary inspiratory neurons; stimulated by an increase in the H⁺ concentration of the brain's extracellular fluid, resulting mainly from changes in blood PCO₂.",
+      "source": "Slayt 116 · central chemoreceptors"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Control by PO₂ deneyinde ventilasyonda belirgin refleks artış arteriyel PO₂ hangi değerin altına inince başlar?",
+      "options": [
+        "60 mmHg",
+        "100 mmHg",
+        "40 mmHg",
+        "90 mmHg"
+      ],
+      "answer": "60 mmHg",
+      "explanation": "Slayt 118 (kalın eğik 'Control by PO₂'): little increase in ventilation is observed until arterial PO₂ is lowered to 60 mmHg; beyond this point, any further reduction causes a marked reflex increase in ventilation.",
+      "source": "Slayt 117, 118 · control by PO₂"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Control by PO₂ deneyinde arteriyel PCO₂ neden sabit tutulur?",
+      "options": [
+        "Yalnız PO₂ değişiminin saf etkisini incelemek için",
+        "PCO₂ ölçülemediği için",
+        "PCO₂ ventilasyonu hiç etkilemediği için",
+        "Deneklerin hiperventilasyonunu önlemek için"
+      ],
+      "answer": "Yalnız PO₂ değişiminin saf etkisini incelemek için",
+      "explanation": "Slayt 117: the experiment is performed in a way that keeps arterial PCO₂ constant so that the pure effects of changing only PO₂ can be studied.",
+      "source": "Slayt 117 · deney"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "Düşük arteriyel PO₂'ye ventilasyon yanıtı hangi reseptörler aracılığıyladır?",
+      "options": [
+        "Peripheral chemoreceptors",
+        "Central chemoreceptors",
+        "Pulmonary stretch receptors",
+        "Irritant receptors"
+      ],
+      "answer": "Peripheral chemoreceptors",
+      "explanation": "Slayt 119: this reflex is mediated by the peripheral chemoreceptors; low arterial PO₂ increases receptor discharge → afferent nerve fibers → medullary inspiratory neurons uyarılır.",
+      "source": "Slayt 119 · peripheral chemoreceptors"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Slayt 119 akış şemasında ↓ arterial PO₂'den sonraki basamak hangisidir?",
+      "options": [
+        "Peripheral chemoreceptors ↑ firing",
+        "Central chemoreceptors ↑ firing",
+        "Respiratory muscles ↓ contraction",
+        "↓ Ventilation"
+      ],
+      "answer": "Peripheral chemoreceptors ↑ firing",
+      "explanation": "Slayt 119 şekli: ↓ inspired PO₂ → ↓ alveolar PO₂ → ↓ arterial PO₂ → peripheral chemoreceptors ↑ firing → (medullary respiratory neurons) → respiratory muscles ↑ contractions → ↑ ventilation → PO₂ normale döner.",
+      "source": "Slayt 119 · şekil"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "Control by PCO₂ için hangisi doğrudur?",
+      "options": [
+        "Arteriyel PCO₂'deki çok küçük bir artış bile ventilasyonda belirgin refleks artış yapar",
+        "PCO₂ ancak 60 mmHg'yi geçince ventilasyon artar",
+        "PCO₂ artışı ventilasyonu azaltır",
+        "Refleksler PCO₂ azalışını artışından daha güçlü önler"
+      ],
+      "answer": "Arteriyel PCO₂'deki çok küçük bir artış bile ventilasyonda belirgin refleks artış yapar",
+      "explanation": "Slayt 120–121 (kalın eğik 'Control by PCO₂'): even a very small increase in arterial PCO₂ causes a marked reflex increase in ventilation; refleksler küçük PCO₂ artışlarını eşdeğer azalışlardan çok daha güçlü önler.",
+      "source": "Slayt 120, 121 · control by PCO₂"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Emphysema gibi bir bozuklukta CO₂ birikirse ne olur?",
+      "options": [
+        "Arteriyel PCO₂ artışı ventilasyonu uyarır ve CO₂ atılımını artırır",
+        "Ventilasyon azalır",
+        "Central chemoreceptors inhibe olur",
+        "PCO₂ kendiliğinden düşer"
+      ],
+      "answer": "Arteriyel PCO₂ artışı ventilasyonu uyarır ve CO₂ atılımını artırır",
+      "explanation": "Slayt 122: if a defect in the respiratory system, such as emphysema, causes the body to retain carbon dioxide, the increase in arterial PCO₂ stimulates ventilation; this promotes the elimination of CO₂.",
+      "source": "Slayt 122 · refleksin rolü"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Bu refleks mekanizmalarla arteriyel PCO₂ hangi değere yakın sabitlenir?",
+      "options": [
+        "≈40 mmHg",
+        "≈46 mmHg",
+        "≈60 mmHg",
+        "≈100 mmHg"
+      ],
+      "answer": "≈40 mmHg",
+      "explanation": "Slayt 123: PCO₂ normalin altına inince ventilasyon azalır, metabolik CO₂ birikir; in this manner, the arterial PCO₂ is stabilized near the normal value of 40 mmHg.",
+      "source": "Slayt 122, 123 · PCO₂ 40 mmHg"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "Arteriyel PCO₂ değişikliklerinin ventilasyonu refleks kontrol edebilmesi büyük ölçüde neye bağlıdır?",
+      "options": [
+        "Eşlik eden H⁺ konsantrasyonu değişikliklerine",
+        "PO₂ değişikliklerine",
+        "Sıcaklık değişikliklerine",
+        "Kan basıncı değişikliklerine"
+      ],
+      "answer": "Eşlik eden H⁺ konsantrasyonu değişikliklerine",
+      "explanation": "Slayt 124: the ability of changes in arterial PCO₂ to control ventilation reflexly is largely due to associated changes in H⁺ concentration; both peripheral and central chemoreceptors initiate these reflexes.",
+      "source": "Slayt 124 · H⁺"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "Peripheral chemoreceptors PCO₂ artışına nasıl yanıt verir?",
+      "options": [
+        "PCO₂ artışından doğan arteriyel H⁺ artışıyla uyarılırlar",
+        "Yalnız PO₂ düşüşüne yanıt verirler, PCO₂'den etkilenmezler",
+        "CSF'deki H⁺ ile uyarılırlar",
+        "PCO₂ artışında inhibe olurlar"
+      ],
+      "answer": "PCO₂ artışından doğan arteriyel H⁺ artışıyla uyarılırlar",
+      "explanation": "Slayt 124: the peripheral chemoreceptors are stimulated by the increased arterial H⁺ concentration resulting from the increased PCO₂.",
+      "source": "Slayt 124 · peripheral chemoreceptors"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Slayt 125'teki negatif feedback döngüsünde ↓ ventilasyonun ilk sonucu nedir?",
+      "options": [
+        "↑ arteriyel PCO₂",
+        "↓ arteriyel PCO₂",
+        "↑ arteriyel PO₂",
+        "↓ arteriyel H⁺"
+      ],
+      "answer": "↑ arteriyel PCO₂",
+      "explanation": "Slayt 125: decreased ventilation → ↑ arterial PCO₂ → central (medulla) ve peripheral (aortic ve carotid bodies) chemoreceptors → respiratory center (medulla) → spinal motor neurons → respiratory muscles → increased ventilation.",
+      "source": "Slayt 125 · negative feedback"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Slayt 126 şekline göre solunum merkezlerine inhibitör (–) girdi veren hangisidir?",
+      "options": [
+        "Stretch receptors in lungs ve irritant receptors",
+        "Peripheral chemoreceptors",
+        "Central chemoreceptors",
+        "Kas ve eklem reseptörleri"
+      ],
+      "answer": "Stretch receptors in lungs ve irritant receptors",
+      "explanation": "Slayt 126 şekli: peripheral chemoreceptors (O₂ ↓, CO₂ ↑, H⁺ ↑), central chemoreceptors (CO₂ ↑, H⁺ ↑) ve kas–eklem reseptörleri (+); stretch receptors in lungs ve irritant receptors (–); higher brain centers ve hypothalamus üzerinden ağrı/duygular (±).",
+      "source": "Slayt 126 · şekil"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Slayt 126 şekline göre central chemoreceptors'ı uyaran değişiklikler hangileridir?",
+      "options": [
+        "CO₂ ↑ ve H⁺ ↑",
+        "O₂ ↓, CO₂ ↑ ve H⁺ ↑",
+        "Yalnız O₂ ↓",
+        "Akciğerin gerilmesi"
+      ],
+      "answer": "CO₂ ↑ ve H⁺ ↑",
+      "explanation": "Slayt 126 şekli: central chemoreceptors CO₂ ↑, H⁺ ↑; peripheral chemoreceptors O₂ ↓, CO₂ ↑, H⁺ ↑ ile uyarılır.",
+      "source": "Slayt 126 · şekil"
+    },
+    {
+      "id": "c01",
+      "type": "card",
+      "front": "Automatic ↔ voluntary kontrol",
+      "back": "Medulla oblongata, pons ↔ cerebral cortex",
+      "source": "Slayt 104"
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "front": "Slayt 105: merkezleri uyaranlar",
+      "back": "Kanda CO₂ ↑ (CSF pH ↓) · aortic body'den O₂ ↓ impulsu",
+      "source": "Slayt 105"
+    },
+    {
+      "id": "c03",
+      "type": "card",
+      "front": "Neural regulation",
+      "back": "Solunum kasları iskelet kası; sinir yoksa kasılmaz → paralizi, ölüm",
+      "source": "Slayt 106"
+    },
+    {
+      "id": "c04",
+      "type": "card",
+      "front": "DRG ↔ VRG",
+      "back": "İnspirasyon ↔ ekspirasyon ve inspirasyon (medulla)",
+      "source": "Slayt 108"
+    },
+    {
+      "id": "c05",
+      "type": "card",
+      "front": "Apneustic ↔ pneumotaxic center",
+      "back": "Alt pons, ana çıktı ↔ üst pons, apneustic'i modüle eder",
+      "source": "Slayt 109"
+    },
+    {
+      "id": "c06",
+      "type": "card",
+      "front": "Hering-Breuer reflex",
+      "back": "Büyük şişme → pulmonary stretch receptors → inspiratory nöronlar inhibe",
+      "source": "Slayt 111"
+    },
+    {
+      "id": "c07",
+      "type": "card",
+      "front": "Peripheral chemoreceptors",
+      "back": "Carotid bodies + aortic bodies; PO₂ ↓ ve H⁺ ↑ ile uyarılır",
+      "source": "Slayt 114, 115"
+    },
+    {
+      "id": "c08",
+      "type": "card",
+      "front": "Central chemoreceptors",
+      "back": "Medulla; beyin ECF'sinde H⁺ ↑ (kan PCO₂'sinden)",
+      "source": "Slayt 116"
+    },
+    {
+      "id": "c09",
+      "type": "card",
+      "front": "Control by PO₂",
+      "back": "60 mmHg'nin altında belirgin refleks artış; peripheral chemoreceptors",
+      "source": "Slayt 118, 119"
+    },
+    {
+      "id": "c10",
+      "type": "card",
+      "front": "Control by PCO₂",
+      "back": "Çok küçük artış bile belirgin artış; PCO₂ ≈40 mmHg'de sabit",
+      "source": "Slayt 121, 123"
+    },
+    {
+      "id": "c11",
+      "type": "card",
+      "front": "Slayt 126: (–) girdiler",
+      "back": "Stretch receptors in lungs · irritant receptors",
+      "source": "Slayt 126"
+    }
+  ]
+}
