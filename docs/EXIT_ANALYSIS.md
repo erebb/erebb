@@ -767,3 +767,35 @@ Seri dağılımı: 1 işlem×17, 2×16, 3×4, 4×2, 5×1. %8 tavana BİR kez ula
 Dayanıklılık da kötü: ×2.00'de en iyi 5 işlem çıkarılırsa kâr %67 düşüyor.
 
 **Karar: ikisi de ELENDİ. Config'e dokunulmadı.**
+
+## HİBRİT RR — GERİ ALINDI (denetim sonucu: avantaj bir bug'dan geliyordu)
+
+Hibrit RR (13–17 UTC'de hedef 1:2, dışarıda 1:5) kabul edilmiş ve config'e
+geçirilmişti: 222 işlem / +180.5R / 55.012$ / DD %8.0. Bağımsız denetimde
+(veri, lookahead, maliyet, istatistik, uygulanabilirlik, yeniden-hesap)
+üç cephe ayrı ayrı aynı hataya vardı:
+
+- **Saat atfı hatası**: limit dolumlarında hibrit kararı dolum barının değil,
+  sonraki barın (2–4 bar sonrası) saatiyle veriliyordu. Pencereyi seçen lab
+  ise başka bir saat tanımı kullanmıştı.
+- Saat düzeltilince (fib dahil tüm motorlar): +180.51R → **+167.53R**;
+  baz +166.6R'ye karşı avantaj +13.9R → **+0.9R** (avantajın %93'ü bug).
+  Düzeltilmiş hâlde IS −4.04R kötüleşiyor → lab'ın kendi IS+OOS kuralından geçmez.
+- Mekanizmanın gerekçesi ("NY penceresinde 5R ulaşılmaz") pencere İÇİNDE
+  5 yılda net **−0.02R** katkı veriyordu; kazancın tamamı pencere dışı yan
+  etkilerdendi. Eşleştirilmiş işaret-permütasyon ham p=0.22 (×20 düzeltmeyle 1.0).
+- Çürütücü ajan bulguyu çürütemedi; etkinin %30 EKSİK bildirildiğini ölçtü.
+
+Karar: 121c3c8, 53605b2, 9cf0129 geri alındı. Doğrulama koşusu baz sistemi
+birebir üretti: **213 işlem / +166.60R / IS +92.54 / OOS +74.06 / 47.444$ / DD %10.67**
+(reports/aktif_baz_defter.csv).
+
+Denetimin diğer, hâlâ geçerli bulguları (sistemin kendisi için):
+- Sistem edge'i gerçek: +166.6R, t=4.76; veri gerçek XAUUSD (tatil takvimi,
+  bilinen zirve/dipler dolar hassasiyetinde eşleşiyor).
+- Maliyet modelinde eksikler: limit girişte spread hiç ödenmiyor, gidiş-dönüş
+  bid/ask yok (~−4R), swap yok (111/222 işlem gece taşıyor, ~−11R).
+- 21 gün veri deliği; iki +5R işlem 7 günlük deliğin (2025-09-02..08) içinde TP oldu.
+- DD yalnız KAPALI işlem eğrisinde ölçülüyor; dalgalanan özkaynakta daha yüksek.
+- 4 strateji toplamı tek hesapta; MT5 istemcisinde magic filtresi yok,
+  fib canlı trader'da yok.
