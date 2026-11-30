@@ -1915,17 +1915,9 @@ class RiskManager:
     konfluens-bazlı kesirli pozisyon büyüklüğü (0.5R / 1R).
     """
 
-    def __init__(self, rr: float = 2.0, sl_buffer: float = 0.0005,
-                 hybrid_hours=None, hybrid_rr: float = 0.0):
+    def __init__(self, rr: float = 2.0, sl_buffer: float = 0.0005):
         self.rr             = rr
         self.sl_buffer      = sl_buffer
-        # HIBRIT RR: giris saati hybrid_hours icindeyse hedef hybrid_rr olur.
-        # Gerekce (docs/EXIT_ANALYSIS.md): NY seansi onden-yuklu — ekstremumlarin
-        # %62'si ilk 1/3'te olusur ve asil hareket gunluk range'in %51'i. Stop
-        # ~15$, gunluk range ~30$ iken 5R hedef 75$ uzakta kalir; o pencerede
-        # ulasilmaz. 2R hedef menzil icinde.
-        self.hybrid_hours   = set(hybrid_hours or [])
-        self.hybrid_rr      = float(hybrid_rr or 0.0)
         self.min_risk       = 0.50
         self.max_risk       = 150.0
         self.max_risk_pct   = 2.0
@@ -1933,21 +1925,16 @@ class RiskManager:
     def compute(self, direction: str, entry: float,
                 stop_price: float, equity: float,
                 risk_fraction: float,
-                tp_override: Optional[float] = None,
-                entry_hour: Optional[int] = None) -> Optional[Dict]:
+                tp_override: Optional[float] = None) -> Optional[Dict]:
 
-        rr = self.rr
-        if (self.hybrid_rr > 0 and entry_hour is not None
-                and int(entry_hour) in self.hybrid_hours):
-            rr = self.hybrid_rr
         if direction == 'bull':
             sl   = stop_price * (1.0 - self.sl_buffer)
             risk = abs(entry - sl)
-            tp   = tp_override if tp_override is not None else entry + risk * rr
+            tp   = tp_override if tp_override is not None else entry + risk * self.rr
         else:
             sl   = stop_price * (1.0 + self.sl_buffer)
             risk = abs(sl - entry)
-            tp   = tp_override if tp_override is not None else entry - risk * rr
+            tp   = tp_override if tp_override is not None else entry - risk * self.rr
 
         if not (self.min_risk <= risk <= self.max_risk):
             return None
@@ -2326,18 +2313,6 @@ class BacktestEngine:
         return (qty * (self.cost_spread_usd + 2.0 * self.cost_slippage_usd)
                 + self.cost_commission_pct / 100.0 * qty * (t.entry_price + ep))
 
-    def _entry_hour(self, idx: int):
-        """Giris barinin UTC saati (hibrit RR icin). Emir SONRAKI barin
-        acilisinda dolar -> idx+1. TM run() icinde self._tm'e baglanir;
-        yoksa None doner ve RiskManager varsayilan RR'yi kullanir."""
-        tm = getattr(self, '_tm', None)
-        if tm is None or len(tm) == 0:
-            return None
-        try:
-            return to_naive(tm[min(idx + 1, len(tm) - 1)]).hour
-        except Exception:
-            return None
-
     def _reject_tight_stop(self, entry: float, stop_price: float) -> bool:
         """min_stop_pct kapısı: stop mesafesi giriş fiyatının %X'inden dar mı?
 
@@ -2393,8 +2368,7 @@ class BacktestEngine:
             return None
         r = self.risk.compute(signal.direction, entry,
                               stop_price, equity, (self.uniform_risk_fraction or signal.risk_fraction),
-                              tp_override=tp_override,
-                              entry_hour=self._entry_hour(idx))
+                              tp_override=tp_override)
         if r is None:
             return None
         # Genel kısmi-TP (opt-in): +partial_tp_r R'de kısmi kâr + SL→BE
@@ -2521,9 +2495,6 @@ class BacktestEngine:
         E200 = df5['ema200'].values.astype(float)
         RSI  = df5['rsi'].values.astype(float)
         TM   = df5.index
-        # HIBRIT RR icin: _make_entry_trade metodu TM'e erisemez (yerel
-        # degisken). Giris barinin saatini oradan okuyabilmek icin baglanir.
-        self._tm = TM
 
         bs      = to_naive(backtest_start)
         bt_idx  = np.where(np.array([to_naive(t) >= bs for t in TM]))[0]
@@ -3982,8 +3953,7 @@ class FibBacktestEngine(BacktestEngine):
         r = self.risk.compute(signal.direction, entry,
                               signal.stop_price, equity,
                               (self.uniform_risk_fraction or signal.risk_fraction),
-                              tp_override=tp_override,
-                              entry_hour=self._entry_hour(idx))
+                              tp_override=tp_override)
         if r is None:
             return None
         return Trade(
@@ -4686,8 +4656,7 @@ class LondonBacktestEngine(BacktestEngine):
         if self._reject_tight_stop(entry, signal.stop_price):
             return None
         r = self.risk.compute(direction, entry, signal.stop_price, equity,
-                              (self.uniform_risk_fraction or signal.risk_fraction), tp_override=tp2,
-                              entry_hour=self._entry_hour(idx))
+                              (self.uniform_risk_fraction or signal.risk_fraction), tp_override=tp2)
         if r is None:
             return None
         return Trade(
@@ -5346,8 +5315,7 @@ class QweBacktestEngine(BacktestEngine):
         if self._reject_tight_stop(entry, signal.stop_price):
             return None
         r = self.risk.compute(direction, entry, signal.stop_price, equity,
-                              (self.uniform_risk_fraction or signal.risk_fraction), tp_override=tp2,
-                              entry_hour=self._entry_hour(idx))
+                              (self.uniform_risk_fraction or signal.risk_fraction), tp_override=tp2)
         if r is None:
             return None
         return Trade(
